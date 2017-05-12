@@ -1,5 +1,5 @@
 ## 概要
-
+DeviceConnectシステムについての情報を取得するAPI。
 
 ## 目次
 <table>

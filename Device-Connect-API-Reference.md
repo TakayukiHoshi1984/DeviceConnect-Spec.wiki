@@ -28,7 +28,7 @@
         <tr><td>[[Mediaplayer|Mediaplayer]]</td><td>スマートデバイス上のメディアの再生状態の変更要求を通知するAPI。</td></tr>
         <tr><td>[[MessageHook|MessageHook]]</td><td>メッセージ送受信の機能を提供するAPI。</td></tr>
         <tr><td>[[Notification|Notification]]</td><td>スマートデバイスのノーティフィケーションを操作する機能。</td></tr>
-        <tr><td>[[OmnidirectionalImage|OmnidirectionalImage]]</td><td>全方位パノラマ画像をROI画像へ変換する機能を提供する。&lt;br&gt;※ROI:Region of Imageのこと。</td></tr>
+        <tr><td>[[OmnidirectionalImage|OmnidirectionalImage]]</td><td>全方位パノラマ画像をROI画像へ変換する機能を提供する。<br>※ROI:Region of Imageのこと。</td></tr>
         <tr><td>[[Phone|Phone]]</td><td>周辺機器からスマートフォンの通話機能もしくは通話操作機能を提供するAPI。</td></tr>
         <tr><td>[[PoseEstimation|PoseEstimation]]</td><td>デバイスの姿勢推定のイベントを通知するための機能。</td></tr>
         <tr><td>[[Power|Power]]</td><td>スマートデバイスの電源状態を操作する。</td></tr>
@@ -40,10 +40,10 @@
         <tr><td>[[Setting|Setting]]</td><td>スマートデバイスの各種設定状態の取得および設定機能を提供するプロファイル。</td></tr>
         <tr><td>[[Sphero|Sphero]]</td><td>Spheroに搭載されているセンサーの値を通知するプロファイル。</td></tr>
         <tr><td>[[StressEstimation|StressEstimation]]</td><td>ストレス推定のイベントを通知するプロファイル。</td></tr>
-        <tr><td>[[System|System]]</td><td></td></tr>
+        <tr><td>[[System|System]]</td><td>DeviceConnectシステムについての情報を取得するAPI。</td></tr>
         <tr><td>[[Temperature|Temperature]]</td><td>スマートデバイスの計測または管理している温度を提供するプロファイル。</td></tr>
         <tr><td>[[Touch|Touch]]</td><td>スマートデバイス上でのタッチイベントを通知するプロファイル。</td></tr>
-        <tr><td>[[Tv|Tv]]</td><td>スマートデバイスが持つTV機器を操作する機能を提供するAPI。&lt;br&gt;※TV:television</td></tr>
+        <tr><td>[[Tv|Tv]]</td><td>スマートデバイスが持つTV機器を操作する機能を提供するAPI。<br></td></tr>
         <tr><td>[[Vibration|Vibration]]</td><td>バイブレーション操作機能を提供するプロファイル。</td></tr>
         <tr><td>[[VideoChat|VideoChat]]</td><td>スマートデバイスが持つビデオチャットを操作する機能を提供するプロファイル。</td></tr>
         <tr><td>[[WalkState|WalkState]]</td><td>歩行状態を通知する機能を提供するプロファイル。</td></tr>
