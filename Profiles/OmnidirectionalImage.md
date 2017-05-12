@@ -1,0 +1,136 @@
+## 概要
+全方位パノラマ画像をROI画像へ変換する機能を提供する。<br>※ROI:Region of Imageのこと。
+
+## 目次
+<table>
+    <tbody>
+        <tr><th>API</th><th>概要</th></tr>
+        <tr><td><a href="#put--gotapi-omnidirectionalimage-roi">PUT /gotapi/omnidirectionalImage/roi</a></td><td>ROI画像の受信を開始するAPI。</td></tr>
+        <tr><td><a href="#delete--gotapi-omnidirectionalimage-roi">DELETE /gotapi/omnidirectionalImage/roi</a></td><td>ROI画像の受信を終了する。</td></tr>
+        <tr><td><a href="#put--gotapi-omnidirectionalimage-roi-settings">PUT /gotapi/omnidirectionalImage/roi/settings</a></td><td>ROI画像の設定を変更する。</td></tr>
+    </tbody>
+</table>
+
+
+## <a name="put--gotapi-omnidirectionalimage-roi">PUT /gotapi/omnidirectionalImage/roi</a>
+
+### 種別
+streaming
+
+### 概要
+ROI画像の受信を開始するAPI。
+
+本APIのレスポンスで返されるURIでROI画像を参照できる。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
+        <tr><td>source</td><td>string</td><td>Yes</td><td>全方位パノラマ画像URI。ROI画像に変換する全方位パノラマ画像のURI。</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">uri</td><td>string</td><td>Yes</td><td><b>ROI画像配信サーバURI</b><br>ROI画像を配信するサーバのURIを示す。配信される画像の形式はMotionJPEGとする。</td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0",
+  "uri" : "Dummy Preview URI"
+}</pre>
+
+## <a name="delete--gotapi-omnidirectionalimage-roi">DELETE /gotapi/omnidirectionalImage/roi</a>
+
+### 種別
+streaming
+
+### 概要
+ROI画像の受信を終了する。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
+        <tr><td>uri</td><td>string</td><td>Yes</td><td>ROI画像URI。</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0"
+}</pre>
+
+## <a name="put--gotapi-omnidirectionalimage-roi-settings">PUT /gotapi/omnidirectionalImage/roi/settings</a>
+
+### 種別
+one-shot
+
+### 概要
+ROI画像の設定を変更する。
+
+注1: OpenGLで実装する場合、ワールド座標上の長さ1は実世界上の1メートルに換算する。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
+        <tr><td>uri</td><td>string</td><td>Yes</td><td>ROI画像URI。</td></tr>
+        <tr><td>x</td><td>float</td><td>No</td><td>視点の絶対座標 (x)。ワールド座標上の視点の絶対座標(前後方向)。単位はメートル。（注1）指定なしの場合は 0.0。</td></tr>
+        <tr><td>y</td><td>float</td><td>No</td><td>視点の絶対座標 (y)。ワールド座標上の視点の絶対座標(左右方向)。以下、同上。</td></tr>
+        <tr><td>z</td><td>float</td><td>No</td><td>視点の絶対座標 (z)。ワールド座標上の視点の絶対座標(上下方向)。以下、同上。</td></tr>
+        <tr><td>roll</td><td>float</td><td>No</td><td>視点の回転 (ロール)。ワールド座標系に対する視点の回転(前後方向の軸中心)。単位はdegree。角度の範囲は0.0〜360.0。0.0, 360.0は撮影時の角度とする。指定なしの場合は0.0。配信開始時の視点の向きは全方位パノラマ画像の中央点。回転の順番はroll, pitch, yawの順。</td></tr>
+        <tr><td>pitch</td><td>float</td><td>No</td><td>視点の回転 (ピッチ)。ワールド座標系に対する視点の回転(左右方向の軸中心)。以下、同上。</td></tr>
+        <tr><td>yaw</td><td>float</td><td>No</td><td>視点の回転 (ヨー)。ワールド座標系に対する視点の回転(上下方向の軸中心)。以下、同上。</td></tr>
+        <tr><td>fov</td><td>float</td><td>No</td><td>視点の画角。視点の画角。角度の範囲は0.0〜180.0。単位はdegree。指定なしの場合は90度。</td></tr>
+        <tr><td>sphereSize</td><td>float</td><td>No</td><td>天球の大きさ。天球の大きさを半径で指定。単位はメートル。（注1）指定なしの場合は 1。</td></tr>
+        <tr><td>width</td><td>integer</td><td>No</td><td>ROI画像のサイズ (横)。配信されるROI画像の横サイズ。単位はピクセル。指定なしの場合は600。ステレオ画像生成フラグがtrueの場合、左右それぞれに対しての画像のサイズとして適用される。(よって、ステレオ画像全体としての横幅は 2 * width となる)</td></tr>
+        <tr><td>height</td><td>integer</td><td>No</td><td>ROI画像のサイズ (縦)。配信されるROI画像の縦サイズ。単位はピクセル。指定なしの場合は400。</td></tr>
+        <tr><td>stereo</td><td>boolean</td><td>No</td><td>ステレオ画像生成フラグ。trueの場合、ROI画像がステレオ画像形式で配信されるようになる。(ステレオ画像左右の視点が) 指定なしの場合はfalse。</td></tr>
+        <tr><td>vr</td><td>boolean</td><td>No</td><td>仮想現実モードフラグ。trueの場合、仮想現実モード(ホストデバイスの向きとROIの向きを連動させるモード)をONにする。指定なしの場合はfalse。</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0"
+}</pre>

@@ -1,0 +1,308 @@
+## 概要
+スマートフォンまたは周辺機器から他方のスマートデバイスに対してのファイルディスクリプタ操作機能を提供するAPI。
+
+## 目次
+<table>
+    <tbody>
+        <tr><th>API</th><th>概要</th></tr>
+        <tr><td><a href="#put--gotapi-filedescriptor-close">PUT /gotapi/fileDescriptor/close</a></td><td>スマートデバイスのファイルを閉じるように要求する。</td></tr>
+        <tr><td><a href="#get--gotapi-filedescriptor-onwatchfile">GET /gotapi/fileDescriptor/onWatchFile</a></td><td>スマートデバイスのファイルの更新時間が変化したことを取得する。</td></tr>
+        <tr><td><a href="#put--gotapi-filedescriptor-onwatchfile">PUT /gotapi/fileDescriptor/onWatchFile</a></td><td>スマートデバイスのファイルの更新時間が変化したことを通知するイベントを登録する。</td></tr>
+        <tr><td><a href="#delete--gotapi-filedescriptor-onwatchfile">DELETE /gotapi/fileDescriptor/onWatchFile</a></td><td>スマートデバイスのファイルの更新時間が変化したことを通知するイベントを登録解除する。</td></tr>
+        <tr><td><a href="#get--gotapi-filedescriptor-open">GET /gotapi/fileDescriptor/open</a></td><td>スマートデバイスのファイルを開くように要求する。</td></tr>
+        <tr><td><a href="#get--gotapi-filedescriptor-read">GET /gotapi/fileDescriptor/read</a></td><td>スマートデバイスのファイルを指定したサイズ分取得する。</td></tr>
+        <tr><td><a href="#put--gotapi-filedescriptor-write">PUT /gotapi/fileDescriptor/write</a></td><td>スマートデバイスのファイルへの書き込みを要求する。</td></tr>
+    </tbody>
+</table>
+
+
+## <a name="put--gotapi-filedescriptor-close">PUT /gotapi/fileDescriptor/close</a>
+
+### 種別
+one-shot
+
+### 概要
+スマートデバイスのファイルを閉じるように要求する。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
+        <tr><td>path</td><td>string</td><td>Yes</td><td>ファイルパス。ファイルが存在するパス。ルートはデバイスプラグインごとに異なる。ディレクトリを指定した場合はエラーを返す。</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0"
+}</pre>
+
+## <a name="get--gotapi-filedescriptor-onwatchfile">GET /gotapi/fileDescriptor/onWatchFile</a>
+
+### 種別
+one-shot
+
+### 概要
+スマートデバイスのファイルの更新時間が変化したことを取得する。
+
+プラグイン側でキャッシュしている最新のイベントメッセージを1つ取得する。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0",
+  "file" : {
+    "path" : "Test1.png",
+    "curr" : "2017-01-01T12:34:56+0900",
+    "prev" : "2017-01-01T01:23:45+0900"
+  }
+}</pre>
+
+## <a name="put--gotapi-filedescriptor-onwatchfile">PUT /gotapi/fileDescriptor/onWatchFile</a>
+
+### 種別
+event
+
+### 概要
+スマートデバイスのファイルの更新時間が変化したことを通知するイベントを登録する。
+
+スマートデバイスのファイルへの書き込みが発生した時にイベントが発行される。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
+        <tr><td>interval</td><td>long</td><td>No</td><td>デバイスプラグインがイベントを送信する間隔。</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0"
+}</pre>
+
+### イベント
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="1">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="1">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+    </tbody>
+</table>
+
+### イベントサンプル
+<pre>{
+  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "profile" : "filedescriptor",
+  "attribute" : "onwatchfile",
+  "file" : {
+    "path" : "/dir/file1.txt",
+    "curr" : "2014-05-02 T10:32:10+0900",
+    "prev" : "2014-05-01 T10:32:10+0900"
+  }
+}</pre>
+
+## <a name="delete--gotapi-filedescriptor-onwatchfile">DELETE /gotapi/fileDescriptor/onWatchFile</a>
+
+### 種別
+event
+
+### 概要
+スマートデバイスのファイルの更新時間が変化したことを通知するイベントを登録解除する。
+
+スマートデバイスのファイルへの書き込みが発生した時にイベントが発行される。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0"
+}</pre>
+
+## <a name="get--gotapi-filedescriptor-open">GET /gotapi/fileDescriptor/open</a>
+
+### 種別
+one-shot
+
+### 概要
+スマートデバイスのファイルを開くように要求する。
+
+ここで使用するpathは、File APIで取得できる。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
+        <tr><td>path</td><td>string</td><td>Yes</td><td>ファイルパス。ファイルが存在するパス。ルートはデバイスプラグインごとに異なる。ディレクトリを指定した場合はエラーを返す。</td></tr>
+        <tr><td>flag</td><td>string</td><td>Yes</td><td>フラグ。r : 読み込みのみ<br>rw : 読み込み＆書き込み</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0"
+}</pre>
+
+## <a name="get--gotapi-filedescriptor-read">GET /gotapi/fileDescriptor/read</a>
+
+### 種別
+one-shot
+
+### 概要
+スマートデバイスのファイルを指定したサイズ分取得する。
+
+スマートデバイスのファイルが読み込み完了していない場合には、再度このAPIを呼び出して取得を行う。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
+        <tr><td>path</td><td>string</td><td>Yes</td><td>ファイルパス。ファイルが存在するパス。ルートはデバイスプラグインごとに異なる。ディレクトリを指定した場合はエラーを返す。</td></tr>
+        <tr><td>length</td><td>long</td><td>Yes</td><td>読み込みサイズ。一度の読み込みで取得する最大サイズ。length > 0</td></tr>
+        <tr><td>position</td><td>long</td><td>No</td><td>読み込み開始位置。読み込みファイルの開始位置を指定する。省略された場合には、現在ファイルが読み込んでいる位置から読み込む。position >= 0</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
+        <tr><td colspan="1">size</td><td>integer</td><td>Yes</td><td><b>データサイズ</b><br>読み込んだデータのサイズ</td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">fileData</td><td>string</td><td>Yes</td><td><b>データ</b><br>読み込んだデータをdata URI schemeの形式で設定する</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0",
+  "size" : 100,
+  "fileData" : "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAAAAFCAYAAACNbyblAAAAHElEQVQI12P4//8/w38GIAXDIBKE0DHxgljNBAAO9TXL0Y4OHwAAAABJRU5ErkJggg=="
+}</pre>
+
+## <a name="put--gotapi-filedescriptor-write">PUT /gotapi/fileDescriptor/write</a>
+
+### 種別
+one-shot
+
+### 概要
+スマートデバイスのファイルへの書き込みを要求する。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
+        <tr><td>path</td><td>string</td><td>Yes</td><td>ファイルパス。ファイルが存在するパス。ルートはデバイスプラグインごとに異なる。ディレクトリを指定した場合はエラーを返す。</td></tr>
+        <tr><td>uri</td><td>string</td><td>No</td><td>URI。dataと同時に省略することはできない。両方指定した場合はdataが優先され、uriは無視される。</td></tr>
+        <tr><td>data</td><td>file</td><td>No</td><td>ファイルのbinary。送信するファイルのbinary。uriと同時に省略することはできない。両方指定した場合はdataが優先され、uriは無視される。</td></tr>
+        <tr><td>position</td><td>long</td><td>No</td><td>ファイルオフセット。ファイルの書き込み開始位置を指定する。省略された場合には、現在ファイルが書き込んでいる位置から書き込む。</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0"
+}</pre>

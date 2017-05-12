@@ -1,0 +1,388 @@
+## 概要
+スマートデバイスに対してのファイル操作機能を提供するAPI。
+
+## 目次
+<table>
+    <tbody>
+        <tr><th>API</th><th>概要</th></tr>
+        <tr><td><a href="#get--gotapi-file">GET /gotapi/file</a></td><td>スマートデバイスへの、テキスト（歩数、消費カロリー、睡眠時間などのバイナリーの任意のデータ）や画像、音声、動画（リソースも含む）を受け取る。</td></tr>
+        <tr><td><a href="#post--gotapi-file">POST /gotapi/file</a></td><td>スマートデバイスに対して、テキストや画像、音声、動画（リソースも含む）を渡す。</td></tr>
+        <tr><td><a href="#put--gotapi-file">PUT /gotapi/file</a></td><td>ファイルパスで指定したテキストや画像、音声、動画（リソースも含む）の名前を変更、移動をする。</td></tr>
+        <tr><td><a href="#delete--gotapi-file">DELETE /gotapi/file</a></td><td>ファイルパスで指定したテキストや画像、音声、動画（リソースも含む）を削除する。</td></tr>
+        <tr><td><a href="#get--gotapi-file-directory">GET /gotapi/file/directory</a></td><td>保存されているファイルの一覧を取得する。</td></tr>
+        <tr><td><a href="#post--gotapi-file-directory">POST /gotapi/file/directory</a></td><td>ディレクトリの作成要求を渡す。</td></tr>
+        <tr><td><a href="#put--gotapi-file-directory">PUT /gotapi/file/directory</a></td><td>ディレクトリの名前の変更、移動要求を渡す。</td></tr>
+        <tr><td><a href="#delete--gotapi-file-directory">DELETE /gotapi/file/directory</a></td><td>ディレクトリの削除要求を渡す。</td></tr>
+        <tr><td><a href="#get--gotapi-file-list">GET /gotapi/file/list</a></td><td>保存されているファイルの一覧を取得する。</td></tr>
+    </tbody>
+</table>
+
+
+## <a name="get--gotapi-file">GET /gotapi/file</a>
+
+### 種別
+one-shot
+
+### 概要
+スマートデバイスへの、テキスト（歩数、消費カロリー、睡眠時間などのバイナリーの任意のデータ）や画像、音声、動画（リソースも含む）を受け取る。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
+        <tr><td>path</td><td>string</td><td>Yes</td><td>ファイルパス。ファイル名とパス</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
+        <tr><td colspan="1">mimeType</td><td>string</td><td>Yes</td><td><b>MimeType</b><br>URIデータのMimeType</td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
+        <tr><td colspan="1">uri</td><td>string</td><td>Yes</td><td><b>URI</b><br>ContentProviderのURI<br>このURIからデータを読み込む</td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0",
+  "mimeType" : "image/png",
+  "uri" : "http://localhost:4035/gotapi/files?uri=content%3A%2F%2FTest.png"
+}</pre>
+
+## <a name="post--gotapi-file">POST /gotapi/file</a>
+
+### 種別
+one-shot
+
+### 概要
+スマートデバイスに対して、テキストや画像、音声、動画（リソースも含む）を渡す。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
+        <tr><td>path</td><td>string</td><td>Yes</td><td>ファイルパス。ファイル名とパス</td></tr>
+        <tr><td>mimeType</td><td>string</td><td>No</td><td>MimeType。送信するファイルのMimeType</td></tr>
+        <tr><td>uri</td><td>string</td><td>No</td><td>URI。このURIに送信するデータを格納する。dataと同時に省略することはできない。両方指定した場合はdataが優先され、uriは無視される。</td></tr>
+        <tr><td>data</td><td>file</td><td>No</td><td>ファイルのbinary。送信するファイルのbinary。uriと同時に省略することはできない。両方指定した場合はdataが優先され、uriは無視される。</td></tr>
+        <tr><td>forceOverwrite</td><td>boolean</td><td>No</td><td>上書きフラグ。<br>true : 既にpath名と同じファイルがある場合は上書きされる。<br>false : 既にpath名と同じファイルがある場合は上書きされない。</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0"
+}</pre>
+
+## <a name="put--gotapi-file">PUT /gotapi/file</a>
+
+### 種別
+one-shot
+
+### 概要
+ファイルパスで指定したテキストや画像、音声、動画（リソースも含む）の名前を変更、移動をする。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
+        <tr><td>oldPath</td><td>string</td><td>Yes</td><td>移動前のファイル名を含んだファイルパス。ファイル名を含む。</td></tr>
+        <tr><td>newPath</td><td>string</td><td>Yes</td><td>移動先のファイル名を含んだファイルパス。ファイル名を含まなくても良い。</td></tr>
+        <tr><td>forceOverwrite</td><td>boolean</td><td>No</td><td>上書きフラグ。<br>true : 既にpath名と同じファイルがある場合は上書きされる。<br>false : 既にpath名と同じファイルがある場合は上書きされない。</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0"
+}</pre>
+
+## <a name="delete--gotapi-file">DELETE /gotapi/file</a>
+
+### 種別
+one-shot
+
+### 概要
+ファイルパスで指定したテキストや画像、音声、動画（リソースも含む）を削除する。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
+        <tr><td>path</td><td>string</td><td>Yes</td><td>ファイルパス。ファイル名とパス</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0"
+}</pre>
+
+## <a name="get--gotapi-file-directory">GET /gotapi/file/directory</a>
+
+### 種別
+one-shot
+
+### 概要
+保存されているファイルの一覧を取得する。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
+        <tr><td>path</td><td>string</td><td>No</td><td>パス。検索対象のディレクトリ。省略されたらそのデバイスプラグインのアプリがもつディレクトリのルートディレクトリを指定する。 例)/files/test/</td></tr>
+        <tr><td>mimeType</td><td>string</td><td>No</td><td>MimeType。情報を取得するファイルの種別ごとに区切りたい場合は、mimeTypeを指定する 例)image/png</td></tr>
+        <tr><td>order</td><td>array(string)</td><td>No</td><td>取得ファイルの並び順。取得する一覧のエントリの並び順。昇順はascで、降順はdescを後ろに指定する。並び順として選択する行をカンマ区切りでレスポンスの物理名を選択する。例)updateDate,asc</td></tr>
+        <tr><td>offset</td><td>integer</td><td>No</td><td>取得件数の始まり。取得できるファイル数が多いときに、表示開始位置を指定できる。例)4</td></tr>
+        <tr><td>limit</td><td>integer</td><td>No</td><td>取得件数の制限。取得できるファイル数を制限するときに、その件数を指定できる。例)30</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="2">count</td><td>integer</td><td>Yes</td><td><b>検索結果数</b><br>検索結果のファイル数</td></tr>
+        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
+        <tr><td colspan="2">file</td><td>array(object)</td><td>Yes</td><td><b>検索にヒットしたファイルの情報リスト</b><br>検索にヒットしたファイルの情報を持つオブジェクト(object)の配列。</td></tr>
+        <tr><td></td><td colspan="1">path</td><td>string</td><td>Yes</td><td><b>ファイル名を含めたファイルの存在するパス。</b><br></td></tr>
+        <tr><td></td><td colspan="1">mimeType</td><td>string</td><td>Yes</td><td><b>MimeType</b><br>fileのエンコードするタイプ。</td></tr>
+        <tr><td></td><td colspan="1">fileType</td><td>string</td><td>Yes</td><td><b>ファイルの種別</b><br>0: ファイル<br>1: ディレクトリ</td></tr>
+        <tr><td></td><td colspan="1">fileName</td><td>string</td><td>Yes</td><td><b>ファイルの名前</b><br></td></tr>
+        <tr><td></td><td colspan="1">updateDate</td><td>string</td><td>Yes</td><td><b>更新時間</b><br>RFC 3339</td></tr>
+        <tr><td></td><td colspan="1">fileSize</td><td>integer</td><td>Yes</td><td><b>ファイルのサイズ。</b><br>単位はbyte。</td></tr>
+        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
+        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0",
+  "count" : 2,
+  "file" : [ {
+    "path" : "/test/file1.txt",
+    "fileName" : "file1.txt",
+    "mimeType" : "text/plain",
+    "updateDate" : "2014-05-02 T10:32:10+0900",
+    "fileSize" : 123,
+    "fileType" : 0
+  } ]
+}</pre>
+
+## <a name="post--gotapi-file-directory">POST /gotapi/file/directory</a>
+
+### 種別
+one-shot
+
+### 概要
+ディレクトリの作成要求を渡す。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
+        <tr><td>path</td><td>string</td><td>Yes</td><td>パス。作成するディレクトリのパス</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0"
+}</pre>
+
+## <a name="put--gotapi-file-directory">PUT /gotapi/file/directory</a>
+
+### 種別
+one-shot
+
+### 概要
+ディレクトリの名前の変更、移動要求を渡す。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
+        <tr><td>oldPath</td><td>string</td><td>Yes</td><td>移動前のディレクトリパス。ファイル名を含まない</td></tr>
+        <tr><td>newPath</td><td>string</td><td>Yes</td><td>移動先のディレクトリパス。ファイル名を含まない</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0"
+}</pre>
+
+## <a name="delete--gotapi-file-directory">DELETE /gotapi/file/directory</a>
+
+### 種別
+one-shot
+
+### 概要
+ディレクトリの削除要求を渡す。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
+        <tr><td>path</td><td>string</td><td>Yes</td><td>パス。削除するディレクトリのパス</td></tr>
+        <tr><td>forceRemove</td><td>boolean</td><td>No</td><td>強制削除フラグ。trueが指定された場合には、空ではないディレクトリも削除する。falseが指定された場合には、空でないディレクトリは削除できない。省略された場合には、falseと同じ動作となる。</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0"
+}</pre>
+
+## <a name="get--gotapi-file-list">GET /gotapi/file/list</a>
+
+### 種別
+one-shot
+
+### 概要
+保存されているファイルの一覧を取得する。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
+        <tr><td>path</td><td>string</td><td>No</td><td>パス。検索対象のディレクトリ。省略されたらそのデバイスプラグインのアプリがもつディレクトリのルートディレクトリを指定する。 例)/files/test/</td></tr>
+        <tr><td>mimeType</td><td>string</td><td>No</td><td>MimeType。情報を取得するファイルの種別ごとに区切りたい場合は、mimeTypeを指定する 例)image/png</td></tr>
+        <tr><td>order</td><td>array(string)</td><td>No</td><td>取得ファイルの並び順。取得する一覧のエントリの並び順。昇順はascで、降順はdescを後ろに指定する。並び順として選択する行をカンマ区切りでレスポンスの物理名を選択する。例)updateDate,asc</td></tr>
+        <tr><td>offset</td><td>integer</td><td>No</td><td>取得件数の始まり。取得できるファイル数が多いときに、表示開始位置を指定できる。例)4</td></tr>
+        <tr><td>limit</td><td>integer</td><td>No</td><td>取得件数の制限。取得できるファイル数を制限するときに、その件数を指定できる。例)30</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="2">count</td><td>integer</td><td>Yes</td><td><b>検索結果数</b><br>検索結果のファイル数</td></tr>
+        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
+        <tr><td colspan="2">file</td><td>array(object)</td><td>Yes</td><td><b>検索にヒットしたファイルの情報リスト</b><br>検索にヒットしたファイルの情報を持つオブジェクト(object)の配列。</td></tr>
+        <tr><td></td><td colspan="1">path</td><td>string</td><td>Yes</td><td><b>ファイル名を含めたファイルの存在するパス。</b><br></td></tr>
+        <tr><td></td><td colspan="1">mimeType</td><td>string</td><td>Yes</td><td><b>MimeType</b><br>fileのエンコードするタイプ。</td></tr>
+        <tr><td></td><td colspan="1">fileType</td><td>string</td><td>Yes</td><td><b>ファイルの種別</b><br>0: ファイル<br>1: ディレクトリ</td></tr>
+        <tr><td></td><td colspan="1">fileName</td><td>string</td><td>Yes</td><td><b>ファイルの名前</b><br></td></tr>
+        <tr><td></td><td colspan="1">updateDate</td><td>string</td><td>Yes</td><td><b>更新時間</b><br>RFC 3339</td></tr>
+        <tr><td></td><td colspan="1">fileSize</td><td>integer</td><td>Yes</td><td><b>ファイルのサイズ。</b><br>単位はbyte。</td></tr>
+        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
+        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0",
+  "count" : 2,
+  "file" : [ {
+    "path" : "/test/file1.txt",
+    "fileName" : "file1.txt",
+    "mimeType" : "text/plain",
+    "updateDate" : "2014-05-02 T10:32:10+0900",
+    "fileSize" : 123,
+    "fileType" : 0
+  } ]
+}</pre>

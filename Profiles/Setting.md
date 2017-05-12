@@ -1,0 +1,318 @@
+## 概要
+スマートデバイスの各種設定状態の取得および設定機能を提供するプロファイル。
+
+## 目次
+<table>
+    <tbody>
+        <tr><th>API</th><th>概要</th></tr>
+        <tr><td><a href="#get--gotapi-setting-date">GET /gotapi/setting/date</a></td><td>スマートデバイスの日時を取得する。</td></tr>
+        <tr><td><a href="#put--gotapi-setting-date">PUT /gotapi/setting/date</a></td><td>スマートデバイスの日時の設定依頼を送る。</td></tr>
+        <tr><td><a href="#get--gotapi-setting-display-brightness">GET /gotapi/setting/display/brightness</a></td><td>スマートデバイスのライト明度を取得する。</td></tr>
+        <tr><td><a href="#put--gotapi-setting-display-brightness">PUT /gotapi/setting/display/brightness</a></td><td>スマートデバイスのライト明度の設定依頼を送る。</td></tr>
+        <tr><td><a href="#get--gotapi-setting-display-sleep">GET /gotapi/setting/display/sleep</a></td><td>スマートデバイスの画面消灯設定を取得する。</td></tr>
+        <tr><td><a href="#put--gotapi-setting-display-sleep">PUT /gotapi/setting/display/sleep</a></td><td>スマートデバイスの画面消灯設定依頼を送る。</td></tr>
+        <tr><td><a href="#get--gotapi-setting-sound-volume">GET /gotapi/setting/sound/volume</a></td><td>スマートデバイスの音量を取得する。</td></tr>
+        <tr><td><a href="#put--gotapi-setting-sound-volume">PUT /gotapi/setting/sound/volume</a></td><td>スマートデバイスの音量の設定依頼を送る。</td></tr>
+    </tbody>
+</table>
+
+
+## <a name="get--gotapi-setting-date">GET /gotapi/setting/date</a>
+
+### 種別
+one-shot
+
+### 概要
+スマートデバイスの日時を取得する。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">date</td><td>dateTime</td><td>Yes</td><td>RFC3339形式の日付。 例: 2014-01-01T00:00:00+0900</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0",
+  "date" : "2017-01-01 12:34:56+0900"
+}</pre>
+
+## <a name="put--gotapi-setting-date">PUT /gotapi/setting/date</a>
+
+### 種別
+one-shot
+
+### 概要
+スマートデバイスの日時の設定依頼を送る。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。</td></tr>
+        <tr><td>date</td><td>dateTime</td><td>Yes</td><td>RFC3339形式の日付。 例: 2014-01-01T00:00:00+0900</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0"
+}</pre>
+
+## <a name="get--gotapi-setting-display-brightness">GET /gotapi/setting/display/brightness</a>
+
+### 種別
+one-shot
+
+### 概要
+スマートデバイスのライト明度を取得する。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">level</td><td>float</td><td>Yes</td><td>ディスプレイの輝度を割合で示す 範囲 (0.0 <= level <= 1.0)</td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0",
+  "level" : 0.5
+}</pre>
+
+## <a name="put--gotapi-setting-display-brightness">PUT /gotapi/setting/display/brightness</a>
+
+### 種別
+one-shot
+
+### 概要
+スマートデバイスのライト明度の設定依頼を送る。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。</td></tr>
+        <tr><td>level</td><td>float</td><td>Yes</td><td>ディスプレイの輝度を割合で示す 範囲 (0.0 <= level <= 1.0)</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0"
+}</pre>
+
+## <a name="get--gotapi-setting-display-sleep">GET /gotapi/setting/display/sleep</a>
+
+### 種別
+one-shot
+
+### 概要
+スマートデバイスの画面消灯設定を取得する。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">time</td><td>long</td><td>Yes</td><td>ディスプレイが消灯するまでの時間 (ミリ秒)</td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0",
+  "time" : 120000
+}</pre>
+
+## <a name="put--gotapi-setting-display-sleep">PUT /gotapi/setting/display/sleep</a>
+
+### 種別
+one-shot
+
+### 概要
+スマートデバイスの画面消灯設定依頼を送る。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。</td></tr>
+        <tr><td>time</td><td>long</td><td>Yes</td><td>ディスプレイが消灯するまでの時間 (ミリ秒)</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0"
+}</pre>
+
+## <a name="get--gotapi-setting-sound-volume">GET /gotapi/setting/sound/volume</a>
+
+### 種別
+one-shot
+
+### 概要
+スマートデバイスの音量を取得する。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。</td></tr>
+        <tr><td>kind</td><td>integer</td><td>Yes</td><td>|Value|Description|
+|:-----|:-----|
+|1|Alarm|
+|2|Voice Volume|
+|3|Ring Alert|
+|4|Incoming Mail Alert|
+|5|Media Player|
+|6|Other|</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">level</td><td>float</td><td>Yes</td><td>音量を割合で示す。(0.0 <= level <= 1.0)</td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0",
+  "level" : 1
+}</pre>
+
+## <a name="put--gotapi-setting-sound-volume">PUT /gotapi/setting/sound/volume</a>
+
+### 種別
+one-shot
+
+### 概要
+スマートデバイスの音量の設定依頼を送る。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。</td></tr>
+        <tr><td>kind</td><td>integer</td><td>Yes</td><td>|Value|Description|
+|:-----|:-----|
+|1|Alarm|
+|2|Voice Volume|
+|3|Ring Alert|
+|4|Incoming Mail Alert|
+|5|Media Player|
+|6|Other|</td></tr>
+        <tr><td>level</td><td>float</td><td>Yes</td><td>音量を割合で示す。(0.0 <= level <= 1.0)</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0"
+}</pre>
