@@ -5,13 +5,13 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#post--gotapi-canvas-drawimage">POST /gotapi/canvas/drawImage</a></td><td>デバイスに画像を描画する。</td></tr>
-        <tr><td><a href="#delete--gotapi-canvas-drawimage">DELETE /gotapi/canvas/drawImage</a></td><td>デバイスに描画した画像を削除する。</td></tr>
+        <tr><td><a href="#canvasDrawImagePost">POST /gotapi/canvas/drawImage</a></td><td>デバイスに画像を描画する。</td></tr>
+        <tr><td><a href="#canvasDrawImageDelete">DELETE /gotapi/canvas/drawImage</a></td><td>デバイスに描画した画像を削除する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="post--gotapi-canvas-drawimage">POST /gotapi/canvas/drawImage</a>
+## <a name="canvasDrawImagePost">POST /gotapi/canvas/drawImage</a>
 
 ### 種別
 one-shot
@@ -51,7 +51,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="delete--gotapi-canvas-drawimage">DELETE /gotapi/canvas/drawImage</a>
+## <a name="canvasDrawImageDelete">DELETE /gotapi/canvas/drawImage</a>
 
 ### 種別
 one-shot

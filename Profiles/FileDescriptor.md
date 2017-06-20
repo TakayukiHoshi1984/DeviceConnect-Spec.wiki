@@ -5,18 +5,18 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#put--gotapi-filedescriptor-close">PUT /gotapi/fileDescriptor/close</a></td><td>スマートデバイスのファイルを閉じるように要求する。</td></tr>
-        <tr><td><a href="#get--gotapi-filedescriptor-onwatchfile">GET /gotapi/fileDescriptor/onWatchFile</a></td><td>スマートデバイスのファイルの更新時間が変化したことを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-filedescriptor-onwatchfile">PUT /gotapi/fileDescriptor/onWatchFile</a></td><td>スマートデバイスのファイルの更新時間が変化したことを通知するイベントを登録する。</td></tr>
-        <tr><td><a href="#delete--gotapi-filedescriptor-onwatchfile">DELETE /gotapi/fileDescriptor/onWatchFile</a></td><td>スマートデバイスのファイルの更新時間が変化したことを通知するイベントを登録解除する。</td></tr>
-        <tr><td><a href="#get--gotapi-filedescriptor-open">GET /gotapi/fileDescriptor/open</a></td><td>スマートデバイスのファイルを開くように要求する。</td></tr>
-        <tr><td><a href="#get--gotapi-filedescriptor-read">GET /gotapi/fileDescriptor/read</a></td><td>スマートデバイスのファイルを指定したサイズ分取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-filedescriptor-write">PUT /gotapi/fileDescriptor/write</a></td><td>スマートデバイスのファイルへの書き込みを要求する。</td></tr>
+        <tr><td><a href="#fileDescriptorClosePut">PUT /gotapi/fileDescriptor/close</a></td><td>スマートデバイスのファイルを閉じるように要求する。</td></tr>
+        <tr><td><a href="#fileDescriptorOnWatchFileGet">GET /gotapi/fileDescriptor/onWatchFile</a></td><td>スマートデバイスのファイルの更新時間が変化したことを取得する。</td></tr>
+        <tr><td><a href="#fileDescriptorOnWatchFilePut">PUT /gotapi/fileDescriptor/onWatchFile</a></td><td>スマートデバイスのファイルの更新時間が変化したことを通知するイベントを登録する。</td></tr>
+        <tr><td><a href="#fileDescriptorOnWatchFileDelete">DELETE /gotapi/fileDescriptor/onWatchFile</a></td><td>スマートデバイスのファイルの更新時間が変化したことを通知するイベントを登録解除する。</td></tr>
+        <tr><td><a href="#fileDescriptorOpenGet">GET /gotapi/fileDescriptor/open</a></td><td>スマートデバイスのファイルを開くように要求する。</td></tr>
+        <tr><td><a href="#fileDescriptorReadGet">GET /gotapi/fileDescriptor/read</a></td><td>スマートデバイスのファイルを指定したサイズ分取得する。</td></tr>
+        <tr><td><a href="#fileDescriptorWritePut">PUT /gotapi/fileDescriptor/write</a></td><td>スマートデバイスのファイルへの書き込みを要求する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="put--gotapi-filedescriptor-close">PUT /gotapi/fileDescriptor/close</a>
+## <a name="fileDescriptorClosePut">PUT /gotapi/fileDescriptor/close</a>
 
 ### 種別
 one-shot
@@ -51,7 +51,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-filedescriptor-onwatchfile">GET /gotapi/fileDescriptor/onWatchFile</a>
+## <a name="fileDescriptorOnWatchFileGet">GET /gotapi/fileDescriptor/onWatchFile</a>
 
 ### 種別
 one-shot
@@ -92,7 +92,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-filedescriptor-onwatchfile">PUT /gotapi/fileDescriptor/onWatchFile</a>
+## <a name="fileDescriptorOnWatchFilePut">PUT /gotapi/fileDescriptor/onWatchFile</a>
 
 ### 種別
 event
@@ -152,7 +152,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-filedescriptor-onwatchfile">DELETE /gotapi/fileDescriptor/onWatchFile</a>
+## <a name="fileDescriptorOnWatchFileDelete">DELETE /gotapi/fileDescriptor/onWatchFile</a>
 
 ### 種別
 event
@@ -188,7 +188,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-filedescriptor-open">GET /gotapi/fileDescriptor/open</a>
+## <a name="fileDescriptorOpenGet">GET /gotapi/fileDescriptor/open</a>
 
 ### 種別
 one-shot
@@ -226,7 +226,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-filedescriptor-read">GET /gotapi/fileDescriptor/read</a>
+## <a name="fileDescriptorReadGet">GET /gotapi/fileDescriptor/read</a>
 
 ### 種別
 one-shot
@@ -269,7 +269,7 @@ one-shot
   "fileData" : "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAAAAFCAYAAACNbyblAAAAHElEQVQI12P4//8/w38GIAXDIBKE0DHxgljNBAAO9TXL0Y4OHwAAAABJRU5ErkJggg=="
 }</pre>
 
-## <a name="put--gotapi-filedescriptor-write">PUT /gotapi/fileDescriptor/write</a>
+## <a name="fileDescriptorWritePut">PUT /gotapi/fileDescriptor/write</a>
 
 ### 種別
 one-shot

@@ -5,25 +5,25 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get--gotapi-airconditioner">GET /gotapi/airConditioner</a></td><td>スマートデバイスの電源状態を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-airconditioner">PUT /gotapi/airConditioner</a></td><td>スマートデバイスの電源を点ける。</td></tr>
-        <tr><td><a href="#delete--gotapi-airconditioner">DELETE /gotapi/airConditioner</a></td><td>スマートデバイスの電源を消す。</td></tr>
-        <tr><td><a href="#get--gotapi-airconditioner-airflow">GET /gotapi/airConditioner/airFlow</a></td><td>スマートデバイスの風量設定値を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-airconditioner-airflow">PUT /gotapi/airConditioner/airFlow</a></td><td>スマートデバイスの風量設定値を設定する。</td></tr>
-        <tr><td><a href="#get--gotapi-airconditioner-enlproperty">GET /gotapi/airConditioner/enlProperty</a></td><td>スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティの設定内容を取得する（必須プロパティのみ）。</td></tr>
-        <tr><td><a href="#put--gotapi-airconditioner-enlproperty">PUT /gotapi/airConditioner/enlProperty</a></td><td>スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティに設定を行う（必須プロパティのみ）。</td></tr>
-        <tr><td><a href="#get--gotapi-airconditioner-modesetting">GET /gotapi/airConditioner/modeSetting</a></td><td>スマートデバイスの運転モード設定を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-airconditioner-modesetting">PUT /gotapi/airConditioner/modeSetting</a></td><td>スマートデバイスの運転モード設定を設定する。</td></tr>
-        <tr><td><a href="#get--gotapi-airconditioner-powersaving">GET /gotapi/airConditioner/powerSaving</a></td><td>スマートデバイスの節電動作設定を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-airconditioner-powersaving">PUT /gotapi/airConditioner/powerSaving</a></td><td>スマートデバイスの節電動作設定を設定する。</td></tr>
-        <tr><td><a href="#get--gotapi-airconditioner-roomtemperature">GET /gotapi/airConditioner/roomTemperature</a></td><td>スマートデバイスの室温計測値を取得する。</td></tr>
-        <tr><td><a href="#get--gotapi-airconditioner-temperature">GET /gotapi/airConditioner/temperature</a></td><td>スマートデバイスの温度設定値を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-airconditioner-temperature">PUT /gotapi/airConditioner/temperature</a></td><td>スマートデバイスの温度設定値を設定する。</td></tr>
+        <tr><td><a href="#airConditionerGet">GET /gotapi/airConditioner</a></td><td>スマートデバイスの電源状態を取得する。</td></tr>
+        <tr><td><a href="#airConditionerPut">PUT /gotapi/airConditioner</a></td><td>スマートデバイスの電源を点ける。</td></tr>
+        <tr><td><a href="#airConditionerDelete">DELETE /gotapi/airConditioner</a></td><td>スマートデバイスの電源を消す。</td></tr>
+        <tr><td><a href="#airConditionerAirFlowGet">GET /gotapi/airConditioner/airFlow</a></td><td>スマートデバイスの風量設定値を取得する。</td></tr>
+        <tr><td><a href="#airConditionerAirFlowPut">PUT /gotapi/airConditioner/airFlow</a></td><td>スマートデバイスの風量設定値を設定する。</td></tr>
+        <tr><td><a href="#airConditionerEnlPropertyGet">GET /gotapi/airConditioner/enlProperty</a></td><td>スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティの設定内容を取得する（必須プロパティのみ）。</td></tr>
+        <tr><td><a href="#airConditionerEnlPropertyPut">PUT /gotapi/airConditioner/enlProperty</a></td><td>スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティに設定を行う（必須プロパティのみ）。</td></tr>
+        <tr><td><a href="#airConditionerModeSettingGet">GET /gotapi/airConditioner/modeSetting</a></td><td>スマートデバイスの運転モード設定を取得する。</td></tr>
+        <tr><td><a href="#airConditionerModeSettingPut">PUT /gotapi/airConditioner/modeSetting</a></td><td>スマートデバイスの運転モード設定を設定する。</td></tr>
+        <tr><td><a href="#airConditionerPowerSavingGet">GET /gotapi/airConditioner/powerSaving</a></td><td>スマートデバイスの節電動作設定を取得する。</td></tr>
+        <tr><td><a href="#airConditionerPowerSavingPut">PUT /gotapi/airConditioner/powerSaving</a></td><td>スマートデバイスの節電動作設定を設定する。</td></tr>
+        <tr><td><a href="#airConditionerRoomTemperatureGet">GET /gotapi/airConditioner/roomTemperature</a></td><td>スマートデバイスの室温計測値を取得する。</td></tr>
+        <tr><td><a href="#airConditionerTemperatureGet">GET /gotapi/airConditioner/temperature</a></td><td>スマートデバイスの温度設定値を取得する。</td></tr>
+        <tr><td><a href="#airConditionerTemperaturePut">PUT /gotapi/airConditioner/temperature</a></td><td>スマートデバイスの温度設定値を設定する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="get--gotapi-airconditioner">GET /gotapi/airConditioner</a>
+## <a name="airConditionerGet">GET /gotapi/airConditioner</a>
 
 ### 種別
 one-shot
@@ -59,7 +59,7 @@ one-shot
   "powerstatus" : "OFF"
 }</pre>
 
-## <a name="put--gotapi-airconditioner">PUT /gotapi/airConditioner</a>
+## <a name="airConditionerPut">PUT /gotapi/airConditioner</a>
 
 ### 種別
 one-shot
@@ -93,7 +93,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="delete--gotapi-airconditioner">DELETE /gotapi/airConditioner</a>
+## <a name="airConditionerDelete">DELETE /gotapi/airConditioner</a>
 
 ### 種別
 one-shot
@@ -127,7 +127,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-airconditioner-airflow">GET /gotapi/airConditioner/airFlow</a>
+## <a name="airConditionerAirFlowGet">GET /gotapi/airConditioner/airFlow</a>
 
 ### 種別
 one-shot
@@ -165,7 +165,7 @@ one-shot
   "airflow" : "0.0"
 }</pre>
 
-## <a name="put--gotapi-airconditioner-airflow">PUT /gotapi/airConditioner/airFlow</a>
+## <a name="airConditionerAirFlowPut">PUT /gotapi/airConditioner/airFlow</a>
 
 ### 種別
 one-shot
@@ -201,7 +201,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-airconditioner-enlproperty">GET /gotapi/airConditioner/enlProperty</a>
+## <a name="airConditionerEnlPropertyGet">GET /gotapi/airConditioner/enlProperty</a>
 
 ### 種別
 one-shot
@@ -248,7 +248,7 @@ one-shot
   } ]
 }</pre>
 
-## <a name="put--gotapi-airconditioner-enlproperty">PUT /gotapi/airConditioner/enlProperty</a>
+## <a name="airConditionerEnlPropertyPut">PUT /gotapi/airConditioner/enlProperty</a>
 
 ### 種別
 one-shot
@@ -288,7 +288,7 @@ one-shot
   "value" : "49"
 }</pre>
 
-## <a name="get--gotapi-airconditioner-modesetting">GET /gotapi/airConditioner/modeSetting</a>
+## <a name="airConditionerModeSettingGet">GET /gotapi/airConditioner/modeSetting</a>
 
 ### 種別
 one-shot
@@ -324,7 +324,7 @@ one-shot
   "modesetting" : "Automatic"
 }</pre>
 
-## <a name="put--gotapi-airconditioner-modesetting">PUT /gotapi/airConditioner/modeSetting</a>
+## <a name="airConditionerModeSettingPut">PUT /gotapi/airConditioner/modeSetting</a>
 
 ### 種別
 one-shot
@@ -359,7 +359,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-airconditioner-powersaving">GET /gotapi/airConditioner/powerSaving</a>
+## <a name="airConditionerPowerSavingGet">GET /gotapi/airConditioner/powerSaving</a>
 
 ### 種別
 one-shot
@@ -395,7 +395,7 @@ one-shot
   "powersaving" : "Normal"
 }</pre>
 
-## <a name="put--gotapi-airconditioner-powersaving">PUT /gotapi/airConditioner/powerSaving</a>
+## <a name="airConditionerPowerSavingPut">PUT /gotapi/airConditioner/powerSaving</a>
 
 ### 種別
 one-shot
@@ -430,7 +430,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-airconditioner-roomtemperature">GET /gotapi/airConditioner/roomTemperature</a>
+## <a name="airConditionerRoomTemperatureGet">GET /gotapi/airConditioner/roomTemperature</a>
 
 ### 種別
 one-shot
@@ -466,7 +466,7 @@ one-shot
   "roomtemperature" : "25"
 }</pre>
 
-## <a name="get--gotapi-airconditioner-temperature">GET /gotapi/airConditioner/temperature</a>
+## <a name="airConditionerTemperatureGet">GET /gotapi/airConditioner/temperature</a>
 
 ### 種別
 one-shot
@@ -502,7 +502,7 @@ one-shot
   "temperature" : "20"
 }</pre>
 
-## <a name="put--gotapi-airconditioner-temperature">PUT /gotapi/airConditioner/temperature</a>
+## <a name="airConditionerTemperaturePut">PUT /gotapi/airConditioner/temperature</a>
 
 ### 種別
 one-shot

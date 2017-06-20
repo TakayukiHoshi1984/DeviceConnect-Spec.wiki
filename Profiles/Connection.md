@@ -5,37 +5,37 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get--gotapi-connection-ble">GET /gotapi/connection/ble</a></td><td>スマートデバイスのBLE機能有効状態(ON/OFF)を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-connection-ble">PUT /gotapi/connection/ble</a></td><td>スマートデバイスのBLE機能有効状態を有効に設定する。</td></tr>
-        <tr><td><a href="#delete--gotapi-connection-ble">DELETE /gotapi/connection/ble</a></td><td>スマートデバイスのBLE機能有効状態を無効に設定する。</td></tr>
-        <tr><td><a href="#get--gotapi-connection-bluetooth">GET /gotapi/connection/bluetooth</a></td><td>スマートデバイスのBluetooth機能有効状態(ON/OFF)を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-connection-bluetooth">PUT /gotapi/connection/bluetooth</a></td><td>スマートデバイスのBluetooth機能有効状態を有効に設定する。</td></tr>
-        <tr><td><a href="#delete--gotapi-connection-bluetooth">DELETE /gotapi/connection/bluetooth</a></td><td>スマートデバイスのBluetooth機能有効状態を無効に設定する。</td></tr>
-        <tr><td><a href="#put--gotapi-connection-bluetooth-discoverable">PUT /gotapi/connection/bluetooth/discoverable</a></td><td>スマートデバイスのBluetooth検索可能状態を有効に設定する。</td></tr>
-        <tr><td><a href="#delete--gotapi-connection-bluetooth-discoverable">DELETE /gotapi/connection/bluetooth/discoverable</a></td><td>スマートデバイスのBluetooth検索可能状態を無効に設定する。</td></tr>
-        <tr><td><a href="#get--gotapi-connection-nfc">GET /gotapi/connection/nfc</a></td><td>スマートデバイスのNFC機能有効状態(ON/OFF)を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-connection-nfc">PUT /gotapi/connection/nfc</a></td><td>スマートデバイスのNFC機能有効状態を有効に設定する。</td></tr>
-        <tr><td><a href="#delete--gotapi-connection-nfc">DELETE /gotapi/connection/nfc</a></td><td>スマートデバイスのNFC機能有効状態を無効に設定する。</td></tr>
-        <tr><td><a href="#get--gotapi-connection-onblechange">GET /gotapi/connection/onBleChange</a></td><td>スマートデバイスのBLE機能有効状態(ON/OFF)の変化を通知するイベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-connection-onblechange">PUT /gotapi/connection/onBleChange</a></td><td>スマートデバイスのBLE機能有効状態(ON/OFF)の変化を通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-connection-onblechange">DELETE /gotapi/connection/onBleChange</a></td><td>スマートデバイスのBLE機能有効状態(ON/OFF)の変化を通知するイベントを停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-connection-onbluetoothchange">GET /gotapi/connection/onBluetoothChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-connection-onbluetoothchange">PUT /gotapi/connection/onBluetoothChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-connection-onbluetoothchange">DELETE /gotapi/connection/onBluetoothChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-connection-onnfcchange">GET /gotapi/connection/onNfcChange</a></td><td>スマートデバイスのNFC機能有効状態(ON/OFF)の変化を通知するイベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-connection-onnfcchange">PUT /gotapi/connection/onNfcChange</a></td><td>スマートデバイスのNFC機能有効状態(ON/OFF)の変化を通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-connection-onnfcchange">DELETE /gotapi/connection/onNfcChange</a></td><td>スマートデバイスのNFC機能有効状態(ON/OFF)の変化を通知するイベントを停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-connection-onwifichange">GET /gotapi/connection/onWifiChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-connection-onwifichange">PUT /gotapi/connection/onWifiChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-connection-onwifichange">DELETE /gotapi/connection/onWifiChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-connection-wifi">GET /gotapi/connection/wifi</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-connection-wifi">PUT /gotapi/connection/wifi</a></td><td>スマートデバイスのWIFI機能有効状態を有効に設定する。</td></tr>
-        <tr><td><a href="#delete--gotapi-connection-wifi">DELETE /gotapi/connection/wifi</a></td><td>スマートデバイスのWIFI機能有効状態を無効に設定する。</td></tr>
+        <tr><td><a href="#connectionBleGet">GET /gotapi/connection/ble</a></td><td>スマートデバイスのBLE機能有効状態(ON/OFF)を取得する。</td></tr>
+        <tr><td><a href="#connectionBlePut">PUT /gotapi/connection/ble</a></td><td>スマートデバイスのBLE機能有効状態を有効に設定する。</td></tr>
+        <tr><td><a href="#connectionBleDelete">DELETE /gotapi/connection/ble</a></td><td>スマートデバイスのBLE機能有効状態を無効に設定する。</td></tr>
+        <tr><td><a href="#connectionBluetoothGet">GET /gotapi/connection/bluetooth</a></td><td>スマートデバイスのBluetooth機能有効状態(ON/OFF)を取得する。</td></tr>
+        <tr><td><a href="#connectionBluetoothPut">PUT /gotapi/connection/bluetooth</a></td><td>スマートデバイスのBluetooth機能有効状態を有効に設定する。</td></tr>
+        <tr><td><a href="#connectionBluetoothDelete">DELETE /gotapi/connection/bluetooth</a></td><td>スマートデバイスのBluetooth機能有効状態を無効に設定する。</td></tr>
+        <tr><td><a href="#connectionBluetoothDiscoverablePut">PUT /gotapi/connection/bluetooth/discoverable</a></td><td>スマートデバイスのBluetooth検索可能状態を有効に設定する。</td></tr>
+        <tr><td><a href="#connectionBluetoothDiscoverableDelete">DELETE /gotapi/connection/bluetooth/discoverable</a></td><td>スマートデバイスのBluetooth検索可能状態を無効に設定する。</td></tr>
+        <tr><td><a href="#connectionNfcGet">GET /gotapi/connection/nfc</a></td><td>スマートデバイスのNFC機能有効状態(ON/OFF)を取得する。</td></tr>
+        <tr><td><a href="#connectionNfcPut">PUT /gotapi/connection/nfc</a></td><td>スマートデバイスのNFC機能有効状態を有効に設定する。</td></tr>
+        <tr><td><a href="#connectionNfcDelete">DELETE /gotapi/connection/nfc</a></td><td>スマートデバイスのNFC機能有効状態を無効に設定する。</td></tr>
+        <tr><td><a href="#connectionOnBleChangeGet">GET /gotapi/connection/onBleChange</a></td><td>スマートデバイスのBLE機能有効状態(ON/OFF)の変化を通知するイベントを取得する。</td></tr>
+        <tr><td><a href="#connectionOnBleChangePut">PUT /gotapi/connection/onBleChange</a></td><td>スマートデバイスのBLE機能有効状態(ON/OFF)の変化を通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#connectionOnBleChangeDelete">DELETE /gotapi/connection/onBleChange</a></td><td>スマートデバイスのBLE機能有効状態(ON/OFF)の変化を通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#connectionOnBluetoothChangeGet">GET /gotapi/connection/onBluetoothChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを取得する。</td></tr>
+        <tr><td><a href="#connectionOnBluetoothChangePut">PUT /gotapi/connection/onBluetoothChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#connectionOnBluetoothChangeDelete">DELETE /gotapi/connection/onBluetoothChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#connectionOnNfcChangeGet">GET /gotapi/connection/onNfcChange</a></td><td>スマートデバイスのNFC機能有効状態(ON/OFF)の変化を通知するイベントを取得する。</td></tr>
+        <tr><td><a href="#connectionOnNfcChangePut">PUT /gotapi/connection/onNfcChange</a></td><td>スマートデバイスのNFC機能有効状態(ON/OFF)の変化を通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#connectionOnNfcChangeDelete">DELETE /gotapi/connection/onNfcChange</a></td><td>スマートデバイスのNFC機能有効状態(ON/OFF)の変化を通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#connectionOnWifiChangeGet">GET /gotapi/connection/onWifiChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを取得する。</td></tr>
+        <tr><td><a href="#connectionOnWifiChangePut">PUT /gotapi/connection/onWifiChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#connectionOnWifiChangeDelete">DELETE /gotapi/connection/onWifiChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#connectionWifiGet">GET /gotapi/connection/wifi</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)を取得する。</td></tr>
+        <tr><td><a href="#connectionWifiPut">PUT /gotapi/connection/wifi</a></td><td>スマートデバイスのWIFI機能有効状態を有効に設定する。</td></tr>
+        <tr><td><a href="#connectionWifiDelete">DELETE /gotapi/connection/wifi</a></td><td>スマートデバイスのWIFI機能有効状態を無効に設定する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="get--gotapi-connection-ble">GET /gotapi/connection/ble</a>
+## <a name="connectionBleGet">GET /gotapi/connection/ble</a>
 
 ### 種別
 one-shot
@@ -71,7 +71,7 @@ one-shot
   "enable" : true
 }</pre>
 
-## <a name="put--gotapi-connection-ble">PUT /gotapi/connection/ble</a>
+## <a name="connectionBlePut">PUT /gotapi/connection/ble</a>
 
 ### 種別
 one-shot
@@ -105,7 +105,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="delete--gotapi-connection-ble">DELETE /gotapi/connection/ble</a>
+## <a name="connectionBleDelete">DELETE /gotapi/connection/ble</a>
 
 ### 種別
 one-shot
@@ -139,7 +139,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-connection-bluetooth">GET /gotapi/connection/bluetooth</a>
+## <a name="connectionBluetoothGet">GET /gotapi/connection/bluetooth</a>
 
 ### 種別
 one-shot
@@ -175,7 +175,7 @@ one-shot
   "enable" : true
 }</pre>
 
-## <a name="put--gotapi-connection-bluetooth">PUT /gotapi/connection/bluetooth</a>
+## <a name="connectionBluetoothPut">PUT /gotapi/connection/bluetooth</a>
 
 ### 種別
 one-shot
@@ -209,7 +209,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="delete--gotapi-connection-bluetooth">DELETE /gotapi/connection/bluetooth</a>
+## <a name="connectionBluetoothDelete">DELETE /gotapi/connection/bluetooth</a>
 
 ### 種別
 one-shot
@@ -243,7 +243,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="put--gotapi-connection-bluetooth-discoverable">PUT /gotapi/connection/bluetooth/discoverable</a>
+## <a name="connectionBluetoothDiscoverablePut">PUT /gotapi/connection/bluetooth/discoverable</a>
 
 ### 種別
 one-shot
@@ -277,7 +277,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="delete--gotapi-connection-bluetooth-discoverable">DELETE /gotapi/connection/bluetooth/discoverable</a>
+## <a name="connectionBluetoothDiscoverableDelete">DELETE /gotapi/connection/bluetooth/discoverable</a>
 
 ### 種別
 one-shot
@@ -311,7 +311,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-connection-nfc">GET /gotapi/connection/nfc</a>
+## <a name="connectionNfcGet">GET /gotapi/connection/nfc</a>
 
 ### 種別
 one-shot
@@ -347,7 +347,7 @@ one-shot
   "enable" : true
 }</pre>
 
-## <a name="put--gotapi-connection-nfc">PUT /gotapi/connection/nfc</a>
+## <a name="connectionNfcPut">PUT /gotapi/connection/nfc</a>
 
 ### 種別
 one-shot
@@ -381,7 +381,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="delete--gotapi-connection-nfc">DELETE /gotapi/connection/nfc</a>
+## <a name="connectionNfcDelete">DELETE /gotapi/connection/nfc</a>
 
 ### 種別
 one-shot
@@ -415,7 +415,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-connection-onblechange">GET /gotapi/connection/onBleChange</a>
+## <a name="connectionOnBleChangeGet">GET /gotapi/connection/onBleChange</a>
 
 ### 種別
 one-shot
@@ -456,7 +456,7 @@ BLE機能有効状態がONからOFFまたはOFFからONに変化したときに�
   }
 }</pre>
 
-## <a name="put--gotapi-connection-onblechange">PUT /gotapi/connection/onBleChange</a>
+## <a name="connectionOnBleChangePut">PUT /gotapi/connection/onBleChange</a>
 
 ### 種別
 event
@@ -516,7 +516,7 @@ BLE機能有効状態がONからOFFまたはOFFからONに変化したときに�
   }
 }</pre>
 
-## <a name="delete--gotapi-connection-onblechange">DELETE /gotapi/connection/onBleChange</a>
+## <a name="connectionOnBleChangeDelete">DELETE /gotapi/connection/onBleChange</a>
 
 ### 種別
 event
@@ -552,7 +552,7 @@ BLE機能有効状態がONからOFFまたはOFFからONに変化したときに�
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-connection-onbluetoothchange">GET /gotapi/connection/onBluetoothChange</a>
+## <a name="connectionOnBluetoothChangeGet">GET /gotapi/connection/onBluetoothChange</a>
 
 ### 種別
 one-shot
@@ -593,7 +593,7 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
   }
 }</pre>
 
-## <a name="put--gotapi-connection-onbluetoothchange">PUT /gotapi/connection/onBluetoothChange</a>
+## <a name="connectionOnBluetoothChangePut">PUT /gotapi/connection/onBluetoothChange</a>
 
 ### 種別
 event
@@ -653,7 +653,7 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
   }
 }</pre>
 
-## <a name="delete--gotapi-connection-onbluetoothchange">DELETE /gotapi/connection/onBluetoothChange</a>
+## <a name="connectionOnBluetoothChangeDelete">DELETE /gotapi/connection/onBluetoothChange</a>
 
 ### 種別
 event
@@ -689,7 +689,7 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-connection-onnfcchange">GET /gotapi/connection/onNfcChange</a>
+## <a name="connectionOnNfcChangeGet">GET /gotapi/connection/onNfcChange</a>
 
 ### 種別
 one-shot
@@ -730,7 +730,7 @@ NFC機能有効状態がONからOFFまたはOFFからONに変化したときに�
   }
 }</pre>
 
-## <a name="put--gotapi-connection-onnfcchange">PUT /gotapi/connection/onNfcChange</a>
+## <a name="connectionOnNfcChangePut">PUT /gotapi/connection/onNfcChange</a>
 
 ### 種別
 event
@@ -790,7 +790,7 @@ NFC機能有効状態がONからOFFまたはOFFからONに変化したときに�
   }
 }</pre>
 
-## <a name="delete--gotapi-connection-onnfcchange">DELETE /gotapi/connection/onNfcChange</a>
+## <a name="connectionOnNfcChangeDelete">DELETE /gotapi/connection/onNfcChange</a>
 
 ### 種別
 event
@@ -826,7 +826,7 @@ NFC機能有効状態がONからOFFまたはOFFからONに変化したときに�
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-connection-onwifichange">GET /gotapi/connection/onWifiChange</a>
+## <a name="connectionOnWifiChangeGet">GET /gotapi/connection/onWifiChange</a>
 
 ### 種別
 one-shot
@@ -867,7 +867,7 @@ WIFI機能有効状態がONからOFFまたはOFFからONに変化したときに
   }
 }</pre>
 
-## <a name="put--gotapi-connection-onwifichange">PUT /gotapi/connection/onWifiChange</a>
+## <a name="connectionOnWifiChangePut">PUT /gotapi/connection/onWifiChange</a>
 
 ### 種別
 event
@@ -927,7 +927,7 @@ WIFI機能有効状態がONからOFFまたはOFFからONに変化したときに
   }
 }</pre>
 
-## <a name="delete--gotapi-connection-onwifichange">DELETE /gotapi/connection/onWifiChange</a>
+## <a name="connectionOnWifiChangeDelete">DELETE /gotapi/connection/onWifiChange</a>
 
 ### 種別
 event
@@ -963,7 +963,7 @@ WIFI機能有効状態がONからOFFまたはOFFからONに変化したときに
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-connection-wifi">GET /gotapi/connection/wifi</a>
+## <a name="connectionWifiGet">GET /gotapi/connection/wifi</a>
 
 ### 種別
 one-shot
@@ -999,7 +999,7 @@ one-shot
   "enable" : true
 }</pre>
 
-## <a name="put--gotapi-connection-wifi">PUT /gotapi/connection/wifi</a>
+## <a name="connectionWifiPut">PUT /gotapi/connection/wifi</a>
 
 ### 種別
 one-shot
@@ -1033,7 +1033,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="delete--gotapi-connection-wifi">DELETE /gotapi/connection/wifi</a>
+## <a name="connectionWifiDelete">DELETE /gotapi/connection/wifi</a>
 
 ### 種別
 one-shot

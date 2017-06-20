@@ -5,20 +5,20 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get--gotapi-keyevent-ondown">GET /gotapi/keyevent/onDown</a></td><td>デバイスのキーが押されたときの情報を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-keyevent-ondown">PUT /gotapi/keyevent/onDown</a></td><td>デバイスのキーが押されたことを通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-keyevent-ondown">DELETE /gotapi/keyevent/onDown</a></td><td>デバイスのキーが押されたことを通知するイベントを停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-keyevent-onkeychange">GET /gotapi/keyevent/onKeyChange</a></td><td>デバイスのキーが押された、離された時の情報を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-keyevent-onkeychange">PUT /gotapi/keyevent/onKeyChange</a></td><td>デバイスのキーが押された、または離されたことを通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-keyevent-onkeychange">DELETE /gotapi/keyevent/onKeyChange</a></td><td>デバイスのキーが押された、または離されたことを通知するイベントを停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-keyevent-onup">GET /gotapi/keyevent/onUp</a></td><td>デバイスのキーが離されたときの情報を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-keyevent-onup">PUT /gotapi/keyevent/onUp</a></td><td>デバイスのキーが離されたことを通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-keyevent-onup">DELETE /gotapi/keyevent/onUp</a></td><td>デバイスのキーが離されたことを通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#keyEventOnDownGet">GET /gotapi/keyEvent/onDown</a></td><td>デバイスのキーが押されたときの情報を取得する。</td></tr>
+        <tr><td><a href="#keyEventOnDownPut">PUT /gotapi/keyEvent/onDown</a></td><td>デバイスのキーが押されたことを通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#keyEventOnDownDelete">DELETE /gotapi/keyEvent/onDown</a></td><td>デバイスのキーが押されたことを通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#keyEventOnKeyChangeGet">GET /gotapi/keyEvent/onKeyChange</a></td><td>デバイスのキーが押された、離された時の情報を取得する。</td></tr>
+        <tr><td><a href="#keyEventOnKeyChangePut">PUT /gotapi/keyEvent/onKeyChange</a></td><td>デバイスのキーが押された、または離されたことを通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#keyEventOnKeyChangeDelete">DELETE /gotapi/keyEvent/onKeyChange</a></td><td>デバイスのキーが押された、または離されたことを通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#keyEventOnUpGet">GET /gotapi/keyEvent/onUp</a></td><td>デバイスのキーが離されたときの情報を取得する。</td></tr>
+        <tr><td><a href="#keyEventOnUpPut">PUT /gotapi/keyEvent/onUp</a></td><td>デバイスのキーが離されたことを通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#keyEventOnUpDelete">DELETE /gotapi/keyEvent/onUp</a></td><td>デバイスのキーが離されたことを通知するイベントを停止する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="get--gotapi-keyevent-ondown">GET /gotapi/keyevent/onDown</a>
+## <a name="keyEventOnDownGet">GET /gotapi/keyEvent/onDown</a>
 
 ### 種別
 one-shot
@@ -61,7 +61,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-keyevent-ondown">PUT /gotapi/keyevent/onDown</a>
+## <a name="keyEventOnDownPut">PUT /gotapi/keyEvent/onDown</a>
 
 ### 種別
 event
@@ -123,7 +123,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-keyevent-ondown">DELETE /gotapi/keyevent/onDown</a>
+## <a name="keyEventOnDownDelete">DELETE /gotapi/keyEvent/onDown</a>
 
 ### 種別
 event
@@ -159,7 +159,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-keyevent-onkeychange">GET /gotapi/keyevent/onKeyChange</a>
+## <a name="keyEventOnKeyChangeGet">GET /gotapi/keyEvent/onKeyChange</a>
 
 ### 種別
 one-shot
@@ -204,7 +204,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-keyevent-onkeychange">PUT /gotapi/keyevent/onKeyChange</a>
+## <a name="keyEventOnKeyChangePut">PUT /gotapi/keyEvent/onKeyChange</a>
 
 ### 種別
 event
@@ -267,7 +267,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-keyevent-onkeychange">DELETE /gotapi/keyevent/onKeyChange</a>
+## <a name="keyEventOnKeyChangeDelete">DELETE /gotapi/keyEvent/onKeyChange</a>
 
 ### 種別
 event
@@ -303,7 +303,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-keyevent-onup">GET /gotapi/keyevent/onUp</a>
+## <a name="keyEventOnUpGet">GET /gotapi/keyEvent/onUp</a>
 
 ### 種別
 one-shot
@@ -346,7 +346,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-keyevent-onup">PUT /gotapi/keyevent/onUp</a>
+## <a name="keyEventOnUpPut">PUT /gotapi/keyEvent/onUp</a>
 
 ### 種別
 event
@@ -408,7 +408,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-keyevent-onup">DELETE /gotapi/keyevent/onUp</a>
+## <a name="keyEventOnUpDelete">DELETE /gotapi/keyEvent/onUp</a>
 
 ### 種別
 event

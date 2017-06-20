@@ -5,15 +5,15 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get--gotapi-geolocation-currentposition">GET /gotapi/geolocation/currentPosition</a></td><td>該当デバイスの現在の位置情報を取得する。</td></tr>
-        <tr><td><a href="#get--gotapi-geolocation-onwatchposition">GET /gotapi/geolocation/onWatchPosition</a></td><td>該当デバイスの位置情報定期通知イベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-geolocation-onwatchposition">PUT /gotapi/geolocation/onWatchPosition</a></td><td>該当デバイスの位置情報定期通知イベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-geolocation-onwatchposition">DELETE /gotapi/geolocation/onWatchPosition</a></td><td>該当デバイスの位置情報定期通知イベントを停止する。</td></tr>
+        <tr><td><a href="#geolocationCurrentPositionGet">GET /gotapi/geolocation/currentPosition</a></td><td>該当デバイスの現在の位置情報を取得する。</td></tr>
+        <tr><td><a href="#geolocationOnWatchPositionGet">GET /gotapi/geolocation/onWatchPosition</a></td><td>該当デバイスの位置情報定期通知イベントを取得する。</td></tr>
+        <tr><td><a href="#geolocationOnWatchPositionPut">PUT /gotapi/geolocation/onWatchPosition</a></td><td>該当デバイスの位置情報定期通知イベントを開始する。</td></tr>
+        <tr><td><a href="#geolocationOnWatchPositionDelete">DELETE /gotapi/geolocation/onWatchPosition</a></td><td>該当デバイスの位置情報定期通知イベントを停止する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="get--gotapi-geolocation-currentposition">GET /gotapi/geolocation/currentPosition</a>
+## <a name="geolocationCurrentPositionGet">GET /gotapi/geolocation/currentPosition</a>
 
 ### 種別
 one-shot
@@ -73,7 +73,7 @@ one-shot
   }
 }</pre>
 
-## <a name="get--gotapi-geolocation-onwatchposition">GET /gotapi/geolocation/onWatchPosition</a>
+## <a name="geolocationOnWatchPositionGet">GET /gotapi/geolocation/onWatchPosition</a>
 
 ### 種別
 one-shot
@@ -133,7 +133,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-geolocation-onwatchposition">PUT /gotapi/geolocation/onWatchPosition</a>
+## <a name="geolocationOnWatchPositionPut">PUT /gotapi/geolocation/onWatchPosition</a>
 
 ### 種別
 event
@@ -211,7 +211,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-geolocation-onwatchposition">DELETE /gotapi/geolocation/onWatchPosition</a>
+## <a name="geolocationOnWatchPositionDelete">DELETE /gotapi/geolocation/onWatchPosition</a>
 
 ### 種別
 event

@@ -5,14 +5,14 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get--gotapi-walkstate-onwalkstate">GET /gotapi/walkState/onWalkState</a></td><td>該当デバイスの歩行状態計測イベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-walkstate-onwalkstate">PUT /gotapi/walkState/onWalkState</a></td><td>該当デバイスの歩行状態計測イベントを通知する。</td></tr>
-        <tr><td><a href="#delete--gotapi-walkstate-onwalkstate">DELETE /gotapi/walkState/onWalkState</a></td><td>該当デバイスの歩行状態計測イベントを停止する。</td></tr>
+        <tr><td><a href="#walkStateOnWalkStateGet">GET /gotapi/walkState/onWalkState</a></td><td>該当デバイスの歩行状態計測イベントを取得する。</td></tr>
+        <tr><td><a href="#walkStateOnWalkStatePut">PUT /gotapi/walkState/onWalkState</a></td><td>該当デバイスの歩行状態計測イベントを通知する。</td></tr>
+        <tr><td><a href="#walkStateOnWalkStateDelete">DELETE /gotapi/walkState/onWalkState</a></td><td>該当デバイスの歩行状態計測イベントを停止する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="get--gotapi-walkstate-onwalkstate">GET /gotapi/walkState/onWalkState</a>
+## <a name="walkStateOnWalkStateGet">GET /gotapi/walkState/onWalkState</a>
 
 ### 種別
 one-shot
@@ -62,7 +62,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-walkstate-onwalkstate">PUT /gotapi/walkState/onWalkState</a>
+## <a name="walkStateOnWalkStatePut">PUT /gotapi/walkState/onWalkState</a>
 
 ### 種別
 event
@@ -131,7 +131,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-walkstate-onwalkstate">DELETE /gotapi/walkState/onWalkState</a>
+## <a name="walkStateOnWalkStateDelete">DELETE /gotapi/walkState/onWalkState</a>
 
 ### 種別
 event

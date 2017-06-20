@@ -5,14 +5,14 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get--gotapi-deviceorientation-ondeviceorientation">GET /gotapi/deviceOrientation/onDeviceOrientation</a></td><td>スマートデバイスが検知した加速度や重力込みの加速度（加速度センサー）、そして角速度（ジャイロセンサー）を通知するイベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-deviceorientation-ondeviceorientation">PUT /gotapi/deviceOrientation/onDeviceOrientation</a></td><td>スマートデバイスが検知した加速度や重力込みの加速度（加速度センサー）、そして角速度（ジャイロセンサー）を通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-deviceorientation-ondeviceorientation">DELETE /gotapi/deviceOrientation/onDeviceOrientation</a></td><td>スマートデバイスが検知した加速度や重力込みの加速度（加速度センサー）、そして角速度（ジャイロセンサー）を通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#deviceOrientationOnDeviceOrientationGet">GET /gotapi/deviceOrientation/onDeviceOrientation</a></td><td>スマートデバイスが検知した加速度や重力込みの加速度（加速度センサー）、そして角速度（ジャイロセンサー）を通知するイベントを取得する。</td></tr>
+        <tr><td><a href="#deviceOrientationOnDeviceOrientationPut">PUT /gotapi/deviceOrientation/onDeviceOrientation</a></td><td>スマートデバイスが検知した加速度や重力込みの加速度（加速度センサー）、そして角速度（ジャイロセンサー）を通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#deviceOrientationOnDeviceOrientationDelete">DELETE /gotapi/deviceOrientation/onDeviceOrientation</a></td><td>スマートデバイスが検知した加速度や重力込みの加速度（加速度センサー）、そして角速度（ジャイロセンサー）を通知するイベントを停止する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="get--gotapi-deviceorientation-ondeviceorientation">GET /gotapi/deviceOrientation/onDeviceOrientation</a>
+## <a name="deviceOrientationOnDeviceOrientationGet">GET /gotapi/deviceOrientation/onDeviceOrientation</a>
 
 ### 種別
 one-shot
@@ -80,7 +80,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-deviceorientation-ondeviceorientation">PUT /gotapi/deviceOrientation/onDeviceOrientation</a>
+## <a name="deviceOrientationOnDeviceOrientationPut">PUT /gotapi/deviceOrientation/onDeviceOrientation</a>
 
 ### 種別
 event
@@ -167,7 +167,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-deviceorientation-ondeviceorientation">DELETE /gotapi/deviceOrientation/onDeviceOrientation</a>
+## <a name="deviceOrientationOnDeviceOrientationDelete">DELETE /gotapi/deviceOrientation/onDeviceOrientation</a>
 
 ### 種別
 event

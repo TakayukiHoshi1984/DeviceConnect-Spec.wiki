@@ -5,13 +5,13 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#put--gotapi-vibration-vibrate">PUT /gotapi/vibration/vibrate</a></td><td>スマートデバイスに対してバイブレーション依頼を送る。</td></tr>
-        <tr><td><a href="#delete--gotapi-vibration-vibrate">DELETE /gotapi/vibration/vibrate</a></td><td>スマートデバイスに対してバイブレーション停止依頼を送る。</td></tr>
+        <tr><td><a href="#vibrationVibratePut">PUT /gotapi/vibration/vibrate</a></td><td>スマートデバイスに対してバイブレーション依頼を送る。</td></tr>
+        <tr><td><a href="#vibrationVibrateDelete">DELETE /gotapi/vibration/vibrate</a></td><td>スマートデバイスに対してバイブレーション停止依頼を送る。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="put--gotapi-vibration-vibrate">PUT /gotapi/vibration/vibrate</a>
+## <a name="vibrationVibratePut">PUT /gotapi/vibration/vibrate</a>
 
 ### 種別
 one-shot
@@ -46,7 +46,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="delete--gotapi-vibration-vibrate">DELETE /gotapi/vibration/vibrate</a>
+## <a name="vibrationVibrateDelete">DELETE /gotapi/vibration/vibrate</a>
 
 ### 種別
 one-shot

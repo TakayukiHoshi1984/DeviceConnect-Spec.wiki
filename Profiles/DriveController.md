@@ -5,14 +5,14 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#post--gotapi-drivecontroller-move">POST /gotapi/driveController/move</a></td><td>スマートデバイスを指定された方向に移動開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-drivecontroller-move">DELETE /gotapi/driveController/move</a></td><td>スマートデバイスに移動停止リクエストを送る。</td></tr>
-        <tr><td><a href="#put--gotapi-drivecontroller-rotate">PUT /gotapi/driveController/rotate</a></td><td>スマートデバイスを指定された向きに回転を行う。</td></tr>
+        <tr><td><a href="#driveControllerMovePost">POST /gotapi/driveController/move</a></td><td>スマートデバイスを指定された方向に移動開始する。</td></tr>
+        <tr><td><a href="#driveControllerRotatePut">PUT /gotapi/driveController/rotate</a></td><td>スマートデバイスを指定された向きに回転を行う。</td></tr>
+        <tr><td><a href="#driveControllerStopDelete">DELETE /gotapi/driveController/stop</a></td><td>スマートデバイスに移動停止リクエストを送る。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="post--gotapi-drivecontroller-move">POST /gotapi/driveController/move</a>
+## <a name="driveControllerMovePost">POST /gotapi/driveController/move</a>
 
 ### 種別
 one-shot
@@ -48,19 +48,20 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="delete--gotapi-drivecontroller-move">DELETE /gotapi/driveController/move</a>
+## <a name="driveControllerRotatePut">PUT /gotapi/driveController/rotate</a>
 
 ### 種別
 one-shot
 
 ### 概要
-スマートデバイスに移動停止リクエストを送る。
+スマートデバイスを指定された向きに回転を行う。
 
 ### リクエスト
 <table>
     <tbody>
         <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
         <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
+        <tr><td>angle</td><td>float</td><td>Yes</td><td>角度。デバイスの方向 (degree)<br>0~360</td></tr>
     </tbody>
 </table>
 
@@ -82,20 +83,19 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="put--gotapi-drivecontroller-rotate">PUT /gotapi/driveController/rotate</a>
+## <a name="driveControllerStopDelete">DELETE /gotapi/driveController/stop</a>
 
 ### 種別
 one-shot
 
 ### 概要
-スマートデバイスを指定された向きに回転を行う。
+スマートデバイスに移動停止リクエストを送る。
 
 ### リクエスト
 <table>
     <tbody>
         <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
         <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
-        <tr><td>angle</td><td>float</td><td>Yes</td><td>角度。デバイスの方向 (degree)<br>0~360</td></tr>
     </tbody>
 </table>
 

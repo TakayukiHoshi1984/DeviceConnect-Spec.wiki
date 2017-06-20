@@ -5,16 +5,16 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get--gotapi-powermeter">GET /gotapi/powerMeter</a></td><td>スマートデバイスの電源状態を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-powermeter">PUT /gotapi/powerMeter</a></td><td>スマートデバイスの電源を付ける。</td></tr>
-        <tr><td><a href="#delete--gotapi-powermeter">DELETE /gotapi/powerMeter</a></td><td>スマートデバイスの電源を消す。</td></tr>
-        <tr><td><a href="#get--gotapi-powermeter-instantaneouspower">GET /gotapi/powerMeter/instantaneousPower</a></td><td>スマートデバイスが計測した瞬間電力量を取得する。</td></tr>
-        <tr><td><a href="#get--gotapi-powermeter-integratedpower">GET /gotapi/powerMeter/integratedPower</a></td><td>スマートデバイスが計測した積算電力量を取得する。</td></tr>
+        <tr><td><a href="#powerMeterGet">GET /gotapi/powerMeter</a></td><td>スマートデバイスの電源状態を取得する。</td></tr>
+        <tr><td><a href="#powerMeterPut">PUT /gotapi/powerMeter</a></td><td>スマートデバイスの電源を付ける。</td></tr>
+        <tr><td><a href="#powerMeterDelete">DELETE /gotapi/powerMeter</a></td><td>スマートデバイスの電源を消す。</td></tr>
+        <tr><td><a href="#powerMeterInstantaneousPowerGet">GET /gotapi/powerMeter/instantaneousPower</a></td><td>スマートデバイスが計測した瞬間電力量を取得する。</td></tr>
+        <tr><td><a href="#powerMeterIntegratedPowerGet">GET /gotapi/powerMeter/integratedPower</a></td><td>スマートデバイスが計測した積算電力量を取得する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="get--gotapi-powermeter">GET /gotapi/powerMeter</a>
+## <a name="powerMeterGet">GET /gotapi/powerMeter</a>
 
 ### 種別
 one-shot
@@ -50,7 +50,7 @@ one-shot
   "powerstate" : "OFF"
 }</pre>
 
-## <a name="put--gotapi-powermeter">PUT /gotapi/powerMeter</a>
+## <a name="powerMeterPut">PUT /gotapi/powerMeter</a>
 
 ### 種別
 one-shot
@@ -84,7 +84,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="delete--gotapi-powermeter">DELETE /gotapi/powerMeter</a>
+## <a name="powerMeterDelete">DELETE /gotapi/powerMeter</a>
 
 ### 種別
 one-shot
@@ -118,7 +118,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-powermeter-instantaneouspower">GET /gotapi/powerMeter/instantaneousPower</a>
+## <a name="powerMeterInstantaneousPowerGet">GET /gotapi/powerMeter/instantaneousPower</a>
 
 ### 種別
 one-shot
@@ -154,7 +154,7 @@ one-shot
   "instantaneouspowervalue" : 38.4
 }</pre>
 
-## <a name="get--gotapi-powermeter-integratedpower">GET /gotapi/powerMeter/integratedPower</a>
+## <a name="powerMeterIntegratedPowerGet">GET /gotapi/powerMeter/integratedPower</a>
 
 ### 種別
 one-shot

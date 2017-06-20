@@ -5,25 +5,25 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#post--gotapi-notification-notify">POST /gotapi/notification/notify</a></td><td>スマートデバイスにノーティフィケーションの表示要求をする。</td></tr>
-        <tr><td><a href="#delete--gotapi-notification-notify">DELETE /gotapi/notification/notify</a></td><td>スマートデバイスにノーティフィケーションの消去要求をする。</td></tr>
-        <tr><td><a href="#get--gotapi-notification-onclick">GET /gotapi/notification/onClick</a></td><td>スマートデバイスのノーティフィケーションがクリックされたことを通知するイベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-notification-onclick">PUT /gotapi/notification/onClick</a></td><td>スマートデバイスのノーティフィケーションがクリックされたことを通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-notification-onclick">DELETE /gotapi/notification/onClick</a></td><td>スマートデバイスのノーティフィケーションがクリックされたことを通知するイベントを停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-notification-onclose">GET /gotapi/notification/onClose</a></td><td>スマートデバイスのノーティフィケーションが消去されたことを通知するイベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-notification-onclose">PUT /gotapi/notification/onClose</a></td><td>スマートデバイスのノーティフィケーションが消去されたことを通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-notification-onclose">DELETE /gotapi/notification/onClose</a></td><td>スマートデバイスのノーティフィケーションが消去されたことを通知するイベントを停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-notification-onerror">GET /gotapi/notification/onError</a></td><td>スマートデバイスのノーティフィケーション操作でエラーが発生したことを通知するイベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-notification-onerror">PUT /gotapi/notification/onError</a></td><td>スマートデバイスのノーティフィケーション操作でエラーが発生したことを通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-notification-onerror">DELETE /gotapi/notification/onError</a></td><td>スマートデバイスのノーティフィケーション操作でエラーが発生したことを通知するイベントを停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-notification-onshow">GET /gotapi/notification/onShow</a></td><td>スマートデバイスのノーティフィケーションが表示されたことを通知するイベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-notification-onshow">PUT /gotapi/notification/onShow</a></td><td>スマートデバイスのノーティフィケーションが表示されたことを通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-notification-onshow">DELETE /gotapi/notification/onShow</a></td><td>スマートデバイスのノーティフィケーションが表示されたことを通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#notificationNotifyPost">POST /gotapi/notification/notify</a></td><td>スマートデバイスにノーティフィケーションの表示要求をする。</td></tr>
+        <tr><td><a href="#notificationNotifyDelete">DELETE /gotapi/notification/notify</a></td><td>スマートデバイスにノーティフィケーションの消去要求をする。</td></tr>
+        <tr><td><a href="#notificationOnClickGet">GET /gotapi/notification/onClick</a></td><td>スマートデバイスのノーティフィケーションがクリックされたことを通知するイベントを取得する。</td></tr>
+        <tr><td><a href="#notificationOnClickPut">PUT /gotapi/notification/onClick</a></td><td>スマートデバイスのノーティフィケーションがクリックされたことを通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#notificationOnClickDelete">DELETE /gotapi/notification/onClick</a></td><td>スマートデバイスのノーティフィケーションがクリックされたことを通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#notificationOnCloseGet">GET /gotapi/notification/onClose</a></td><td>スマートデバイスのノーティフィケーションが消去されたことを通知するイベントを取得する。</td></tr>
+        <tr><td><a href="#notificationOnClosePut">PUT /gotapi/notification/onClose</a></td><td>スマートデバイスのノーティフィケーションが消去されたことを通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#notificationOnCloseDelete">DELETE /gotapi/notification/onClose</a></td><td>スマートデバイスのノーティフィケーションが消去されたことを通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#notificationOnErrorGet">GET /gotapi/notification/onError</a></td><td>スマートデバイスのノーティフィケーション操作でエラーが発生したことを通知するイベントを取得する。</td></tr>
+        <tr><td><a href="#notificationOnErrorPut">PUT /gotapi/notification/onError</a></td><td>スマートデバイスのノーティフィケーション操作でエラーが発生したことを通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#notificationOnErrorDelete">DELETE /gotapi/notification/onError</a></td><td>スマートデバイスのノーティフィケーション操作でエラーが発生したことを通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#notificationOnShowGet">GET /gotapi/notification/onShow</a></td><td>スマートデバイスのノーティフィケーションが表示されたことを通知するイベントを取得する。</td></tr>
+        <tr><td><a href="#notificationOnShowPut">PUT /gotapi/notification/onShow</a></td><td>スマートデバイスのノーティフィケーションが表示されたことを通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#notificationOnShowDelete">DELETE /gotapi/notification/onShow</a></td><td>スマートデバイスのノーティフィケーションが表示されたことを通知するイベントを停止する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="post--gotapi-notification-notify">POST /gotapi/notification/notify</a>
+## <a name="notificationNotifyPost">POST /gotapi/notification/notify</a>
 
 ### 種別
 one-shot
@@ -67,7 +67,7 @@ one-shot
   "notificationId" : 123456
 }</pre>
 
-## <a name="delete--gotapi-notification-notify">DELETE /gotapi/notification/notify</a>
+## <a name="notificationNotifyDelete">DELETE /gotapi/notification/notify</a>
 
 ### 種別
 one-shot
@@ -104,7 +104,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-notification-onclick">GET /gotapi/notification/onClick</a>
+## <a name="notificationOnClickGet">GET /gotapi/notification/onClick</a>
 
 ### 種別
 one-shot
@@ -142,7 +142,7 @@ one-shot
   "notificationId" : 123456
 }</pre>
 
-## <a name="put--gotapi-notification-onclick">PUT /gotapi/notification/onClick</a>
+## <a name="notificationOnClickPut">PUT /gotapi/notification/onClick</a>
 
 ### 種別
 event
@@ -199,7 +199,7 @@ event
   "notificationId" : 123456
 }</pre>
 
-## <a name="delete--gotapi-notification-onclick">DELETE /gotapi/notification/onClick</a>
+## <a name="notificationOnClickDelete">DELETE /gotapi/notification/onClick</a>
 
 ### 種別
 event
@@ -235,7 +235,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-notification-onclose">GET /gotapi/notification/onClose</a>
+## <a name="notificationOnCloseGet">GET /gotapi/notification/onClose</a>
 
 ### 種別
 one-shot
@@ -273,7 +273,7 @@ one-shot
   "notificationId" : 123456
 }</pre>
 
-## <a name="put--gotapi-notification-onclose">PUT /gotapi/notification/onClose</a>
+## <a name="notificationOnClosePut">PUT /gotapi/notification/onClose</a>
 
 ### 種別
 event
@@ -330,7 +330,7 @@ event
   "notificationId" : 123456
 }</pre>
 
-## <a name="delete--gotapi-notification-onclose">DELETE /gotapi/notification/onClose</a>
+## <a name="notificationOnCloseDelete">DELETE /gotapi/notification/onClose</a>
 
 ### 種別
 event
@@ -366,7 +366,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-notification-onerror">GET /gotapi/notification/onError</a>
+## <a name="notificationOnErrorGet">GET /gotapi/notification/onError</a>
 
 ### 種別
 one-shot
@@ -404,7 +404,7 @@ one-shot
   "notificationId" : 123456
 }</pre>
 
-## <a name="put--gotapi-notification-onerror">PUT /gotapi/notification/onError</a>
+## <a name="notificationOnErrorPut">PUT /gotapi/notification/onError</a>
 
 ### 種別
 event
@@ -461,7 +461,7 @@ event
   "notificationId" : 123456
 }</pre>
 
-## <a name="delete--gotapi-notification-onerror">DELETE /gotapi/notification/onError</a>
+## <a name="notificationOnErrorDelete">DELETE /gotapi/notification/onError</a>
 
 ### 種別
 event
@@ -497,7 +497,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-notification-onshow">GET /gotapi/notification/onShow</a>
+## <a name="notificationOnShowGet">GET /gotapi/notification/onShow</a>
 
 ### 種別
 one-shot
@@ -535,7 +535,7 @@ one-shot
   "notificationId" : 123456
 }</pre>
 
-## <a name="put--gotapi-notification-onshow">PUT /gotapi/notification/onShow</a>
+## <a name="notificationOnShowPut">PUT /gotapi/notification/onShow</a>
 
 ### 種別
 event
@@ -592,7 +592,7 @@ event
   "notificationId" : 123456
 }</pre>
 
-## <a name="delete--gotapi-notification-onshow">DELETE /gotapi/notification/onShow</a>
+## <a name="notificationOnShowDelete">DELETE /gotapi/notification/onShow</a>
 
 ### 種別
 event

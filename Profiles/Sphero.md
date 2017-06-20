@@ -5,20 +5,20 @@ Spheroに搭載されているセンサーの値を通知するプロファイ�
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get--gotapi-sphero-collision-oncollision">GET /gotapi/sphero/collision/onCollision</a></td><td>Spheroの衝突イベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-sphero-collision-oncollision">PUT /gotapi/sphero/collision/onCollision</a></td><td>Spheroの衝突イベントの受信を開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-sphero-collision-oncollision">DELETE /gotapi/sphero/collision/onCollision</a></td><td>当該イベントの通知を停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-sphero-locator-onlocator">GET /gotapi/sphero/locator/onLocator</a></td><td>Spheroの位置と速度を通知するイベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-sphero-locator-onlocator">PUT /gotapi/sphero/locator/onLocator</a></td><td>Spheroの位置と速度を通知するイベントの受信を開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-sphero-locator-onlocator">DELETE /gotapi/sphero/locator/onLocator</a></td><td>当該イベントの通知を停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-sphero-quaternion-onquaternion">GET /gotapi/sphero/quaternion/onQuaternion</a></td><td>Spheroの四元数を通知するイベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-sphero-quaternion-onquaternion">PUT /gotapi/sphero/quaternion/onQuaternion</a></td><td>Spheroの四元数を通知するイベントの受信を開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-sphero-quaternion-onquaternion">DELETE /gotapi/sphero/quaternion/onQuaternion</a></td><td>当該イベントの通知を停止する。</td></tr>
+        <tr><td><a href="#spheroCollisionOnCollisionGet">GET /gotapi/sphero/collision/onCollision</a></td><td>Spheroの衝突イベントを取得する。</td></tr>
+        <tr><td><a href="#spheroCollisionOnCollisionPut">PUT /gotapi/sphero/collision/onCollision</a></td><td>Spheroの衝突イベントの受信を開始する。</td></tr>
+        <tr><td><a href="#spheroCollisionOnCollisionDelete">DELETE /gotapi/sphero/collision/onCollision</a></td><td>当該イベントの通知を停止する。</td></tr>
+        <tr><td><a href="#spheroLocatorOnLocatorGet">GET /gotapi/sphero/locator/onLocator</a></td><td>Spheroの位置と速度を通知するイベントを取得する。</td></tr>
+        <tr><td><a href="#spheroLocatorOnLocatorPut">PUT /gotapi/sphero/locator/onLocator</a></td><td>Spheroの位置と速度を通知するイベントの受信を開始する。</td></tr>
+        <tr><td><a href="#spheroLocatorOnLocatorDelete">DELETE /gotapi/sphero/locator/onLocator</a></td><td>当該イベントの通知を停止する。</td></tr>
+        <tr><td><a href="#spheroQuaternionOnQuaternionGet">GET /gotapi/sphero/quaternion/onQuaternion</a></td><td>Spheroの四元数を通知するイベントを取得する。</td></tr>
+        <tr><td><a href="#spheroQuaternionOnQuaternionPut">PUT /gotapi/sphero/quaternion/onQuaternion</a></td><td>Spheroの四元数を通知するイベントの受信を開始する。</td></tr>
+        <tr><td><a href="#spheroQuaternionOnQuaternionDelete">DELETE /gotapi/sphero/quaternion/onQuaternion</a></td><td>当該イベントの通知を停止する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="get--gotapi-sphero-collision-oncollision">GET /gotapi/sphero/collision/onCollision</a>
+## <a name="spheroCollisionOnCollisionGet">GET /gotapi/sphero/collision/onCollision</a>
 
 ### 種別
 one-shot
@@ -84,7 +84,7 @@ Spheroの衝突イベントを取得する。
   }
 }</pre>
 
-## <a name="put--gotapi-sphero-collision-oncollision">PUT /gotapi/sphero/collision/onCollision</a>
+## <a name="spheroCollisionOnCollisionPut">PUT /gotapi/sphero/collision/onCollision</a>
 
 ### 種別
 event
@@ -168,7 +168,7 @@ Spheroの衝突イベントの受信を開始する。
   }
 }</pre>
 
-## <a name="delete--gotapi-sphero-collision-oncollision">DELETE /gotapi/sphero/collision/onCollision</a>
+## <a name="spheroCollisionOnCollisionDelete">DELETE /gotapi/sphero/collision/onCollision</a>
 
 ### 種別
 event
@@ -202,7 +202,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-sphero-locator-onlocator">GET /gotapi/sphero/locator/onLocator</a>
+## <a name="spheroLocatorOnLocatorGet">GET /gotapi/sphero/locator/onLocator</a>
 
 ### 種別
 one-shot
@@ -249,7 +249,7 @@ Spheroの位置と速度を通知するイベントを取得する。
   }
 }</pre>
 
-## <a name="put--gotapi-sphero-locator-onlocator">PUT /gotapi/sphero/locator/onLocator</a>
+## <a name="spheroLocatorOnLocatorPut">PUT /gotapi/sphero/locator/onLocator</a>
 
 ### 種別
 event
@@ -314,7 +314,7 @@ Spheroの位置と速度を通知するイベントの受信を開始する。
   }
 }</pre>
 
-## <a name="delete--gotapi-sphero-locator-onlocator">DELETE /gotapi/sphero/locator/onLocator</a>
+## <a name="spheroLocatorOnLocatorDelete">DELETE /gotapi/sphero/locator/onLocator</a>
 
 ### 種別
 event
@@ -348,7 +348,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-sphero-quaternion-onquaternion">GET /gotapi/sphero/quaternion/onQuaternion</a>
+## <a name="spheroQuaternionOnQuaternionGet">GET /gotapi/sphero/quaternion/onQuaternion</a>
 
 ### 種別
 one-shot
@@ -397,7 +397,7 @@ Spheroの四元数を通知するイベントを取得する。
   }
 }</pre>
 
-## <a name="put--gotapi-sphero-quaternion-onquaternion">PUT /gotapi/sphero/quaternion/onQuaternion</a>
+## <a name="spheroQuaternionOnQuaternionPut">PUT /gotapi/sphero/quaternion/onQuaternion</a>
 
 ### 種別
 event
@@ -464,7 +464,7 @@ Spheroの四元数を通知するイベントの受信を開始する。
   }
 }</pre>
 
-## <a name="delete--gotapi-sphero-quaternion-onquaternion">DELETE /gotapi/sphero/quaternion/onQuaternion</a>
+## <a name="spheroQuaternionOnQuaternionDelete">DELETE /gotapi/sphero/quaternion/onQuaternion</a>
 
 ### 種別
 event

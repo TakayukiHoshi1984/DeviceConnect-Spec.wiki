@@ -5,17 +5,17 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get--gotapi-proximity-ondeviceproximity">GET /gotapi/proximity/onDeviceProximity</a></td><td>スマートデバイスの近接センサーの物の検知を通知するイベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-proximity-ondeviceproximity">PUT /gotapi/proximity/onDeviceProximity</a></td><td>スマートデバイスの近接センサーの物の検知を通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-proximity-ondeviceproximity">DELETE /gotapi/proximity/onDeviceProximity</a></td><td>スマートデバイスの近接センサーの物の検知を通知するイベントを停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-proximity-onuserproximity">GET /gotapi/proximity/onUserProximity</a></td><td>スマートデバイスの近接センサーのユーザ検知を通知するイベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-proximity-onuserproximity">PUT /gotapi/proximity/onUserProximity</a></td><td>スマートデバイスの近接センサーのユーザ検知を通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-proximity-onuserproximity">DELETE /gotapi/proximity/onUserProximity</a></td><td>スマートデバイスの近接センサーのユーザ検知を通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#proximityOnDeviceProximityGet">GET /gotapi/proximity/onDeviceProximity</a></td><td>スマートデバイスの近接センサーの物の検知を通知するイベントを取得する。</td></tr>
+        <tr><td><a href="#proximityOnDeviceProximityPut">PUT /gotapi/proximity/onDeviceProximity</a></td><td>スマートデバイスの近接センサーの物の検知を通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#proximityOnDeviceProximityDelete">DELETE /gotapi/proximity/onDeviceProximity</a></td><td>スマートデバイスの近接センサーの物の検知を通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#proximityOnUserProximityGet">GET /gotapi/proximity/onUserProximity</a></td><td>スマートデバイスの近接センサーのユーザ検知を通知するイベントを取得する。</td></tr>
+        <tr><td><a href="#proximityOnUserProximityPut">PUT /gotapi/proximity/onUserProximity</a></td><td>スマートデバイスの近接センサーのユーザ検知を通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#proximityOnUserProximityDelete">DELETE /gotapi/proximity/onUserProximity</a></td><td>スマートデバイスの近接センサーのユーザ検知を通知するイベントを停止する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="get--gotapi-proximity-ondeviceproximity">GET /gotapi/proximity/onDeviceProximity</a>
+## <a name="proximityOnDeviceProximityGet">GET /gotapi/proximity/onDeviceProximity</a>
 
 ### 種別
 one-shot
@@ -64,7 +64,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-proximity-ondeviceproximity">PUT /gotapi/proximity/onDeviceProximity</a>
+## <a name="proximityOnDeviceProximityPut">PUT /gotapi/proximity/onDeviceProximity</a>
 
 ### 種別
 event
@@ -132,7 +132,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-proximity-ondeviceproximity">DELETE /gotapi/proximity/onDeviceProximity</a>
+## <a name="proximityOnDeviceProximityDelete">DELETE /gotapi/proximity/onDeviceProximity</a>
 
 ### 種別
 event
@@ -185,7 +185,7 @@ event
     </tbody>
 </table>
 
-## <a name="get--gotapi-proximity-onuserproximity">GET /gotapi/proximity/onUserProximity</a>
+## <a name="proximityOnUserProximityGet">GET /gotapi/proximity/onUserProximity</a>
 
 ### 種別
 one-shot
@@ -226,7 +226,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-proximity-onuserproximity">PUT /gotapi/proximity/onUserProximity</a>
+## <a name="proximityOnUserProximityPut">PUT /gotapi/proximity/onUserProximity</a>
 
 ### 種別
 event
@@ -286,7 +286,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-proximity-onuserproximity">DELETE /gotapi/proximity/onUserProximity</a>
+## <a name="proximityOnUserProximityDelete">DELETE /gotapi/proximity/onUserProximity</a>
 
 ### 種別
 event

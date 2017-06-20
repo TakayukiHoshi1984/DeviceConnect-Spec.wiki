@@ -5,29 +5,29 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get--gotapi-touch-ondoubletap">GET /gotapi/touch/onDoubleTap</a></td><td>デバイスでダブルタップされたイベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-touch-ondoubletap">PUT /gotapi/touch/onDoubleTap</a></td><td>デバイスでダブルタップされたイベントの受信を開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-touch-ondoubletap">DELETE /gotapi/touch/onDoubleTap</a></td><td>当該イベントの通知を停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-touch-ontouch">GET /gotapi/touch/onTouch</a></td><td>デバイスでタッチ(touchstart,touchendされた後)されたイベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-touch-ontouch">PUT /gotapi/touch/onTouch</a></td><td>デバイスでタッチ(touchstart,touchendされた後)されたイベントの受信を開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-touch-ontouch">DELETE /gotapi/touch/onTouch</a></td><td>当該イベントの通知を停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-touch-ontouchcancel">GET /gotapi/touch/onTouchCancel</a></td><td>デバイスでタッチがキャンセルされたイベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-touch-ontouchcancel">PUT /gotapi/touch/onTouchCancel</a></td><td>デバイスでタッチがキャンセルされたイベントの受信を開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-touch-ontouchcancel">DELETE /gotapi/touch/onTouchCancel</a></td><td>当該イベントの通知を停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-touch-ontouchend">GET /gotapi/touch/onTouchEnd</a></td><td>デバイスでタッチが終了したイベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-touch-ontouchend">PUT /gotapi/touch/onTouchEnd</a></td><td>デバイスでタッチが終了したイベントの受信を開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-touch-ontouchend">DELETE /gotapi/touch/onTouchEnd</a></td><td>当該イベントの通知を停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-touch-ontouchmove">GET /gotapi/touch/onTouchMove</a></td><td>デバイスでタッチされ続けているイベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-touch-ontouchmove">PUT /gotapi/touch/onTouchMove</a></td><td>デバイスでタッチされ続けているイベントの受信を開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-touch-ontouchmove">DELETE /gotapi/touch/onTouchMove</a></td><td>当該イベントの通知を停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-touch-ontouchstart">GET /gotapi/touch/onTouchStart</a></td><td>デバイスでタッチが開始されたイベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-touch-ontouchstart">PUT /gotapi/touch/onTouchStart</a></td><td>デバイスでタッチが開始されたイベントの受信を開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-touch-ontouchstart">DELETE /gotapi/touch/onTouchStart</a></td><td>当該イベントの通知を停止する。</td></tr>
+        <tr><td><a href="#touchOnDoubleTapGet">GET /gotapi/touch/onDoubleTap</a></td><td>デバイスでダブルタップされたイベントを取得する。</td></tr>
+        <tr><td><a href="#touchOnDoubleTapPut">PUT /gotapi/touch/onDoubleTap</a></td><td>デバイスでダブルタップされたイベントの受信を開始する。</td></tr>
+        <tr><td><a href="#touchOnDoubleTapDelete">DELETE /gotapi/touch/onDoubleTap</a></td><td>当該イベントの通知を停止する。</td></tr>
+        <tr><td><a href="#touchOnTouchGet">GET /gotapi/touch/onTouch</a></td><td>デバイスでタッチ(touchstart,touchendされた後)されたイベントを取得する。</td></tr>
+        <tr><td><a href="#touchOnTouchPut">PUT /gotapi/touch/onTouch</a></td><td>デバイスでタッチ(touchstart,touchendされた後)されたイベントの受信を開始する。</td></tr>
+        <tr><td><a href="#touchOnTouchDelete">DELETE /gotapi/touch/onTouch</a></td><td>当該イベントの通知を停止する。</td></tr>
+        <tr><td><a href="#touchOnTouchCancelGet">GET /gotapi/touch/onTouchCancel</a></td><td>デバイスでタッチがキャンセルされたイベントを取得する。</td></tr>
+        <tr><td><a href="#touchOnTouchCancelPut">PUT /gotapi/touch/onTouchCancel</a></td><td>デバイスでタッチがキャンセルされたイベントの受信を開始する。</td></tr>
+        <tr><td><a href="#touchOnTouchCancelDelete">DELETE /gotapi/touch/onTouchCancel</a></td><td>当該イベントの通知を停止する。</td></tr>
+        <tr><td><a href="#touchOnTouchEndGet">GET /gotapi/touch/onTouchEnd</a></td><td>デバイスでタッチが終了したイベントを取得する。</td></tr>
+        <tr><td><a href="#touchOnTouchEndPut">PUT /gotapi/touch/onTouchEnd</a></td><td>デバイスでタッチが終了したイベントの受信を開始する。</td></tr>
+        <tr><td><a href="#touchOnTouchEndDelete">DELETE /gotapi/touch/onTouchEnd</a></td><td>当該イベントの通知を停止する。</td></tr>
+        <tr><td><a href="#touchOnTouchMoveGet">GET /gotapi/touch/onTouchMove</a></td><td>デバイスでタッチされ続けているイベントを取得する。</td></tr>
+        <tr><td><a href="#touchOnTouchMovePut">PUT /gotapi/touch/onTouchMove</a></td><td>デバイスでタッチされ続けているイベントの受信を開始する。</td></tr>
+        <tr><td><a href="#touchOnTouchMoveDelete">DELETE /gotapi/touch/onTouchMove</a></td><td>当該イベントの通知を停止する。</td></tr>
+        <tr><td><a href="#touchOnTouchStartGet">GET /gotapi/touch/onTouchStart</a></td><td>デバイスでタッチが開始されたイベントを取得する。</td></tr>
+        <tr><td><a href="#touchOnTouchStartPut">PUT /gotapi/touch/onTouchStart</a></td><td>デバイスでタッチが開始されたイベントの受信を開始する。</td></tr>
+        <tr><td><a href="#touchOnTouchStartDelete">DELETE /gotapi/touch/onTouchStart</a></td><td>当該イベントの通知を停止する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="get--gotapi-touch-ondoubletap">GET /gotapi/touch/onDoubleTap</a>
+## <a name="touchOnDoubleTapGet">GET /gotapi/touch/onDoubleTap</a>
 
 ### 種別
 one-shot
@@ -79,7 +79,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-touch-ondoubletap">PUT /gotapi/touch/onDoubleTap</a>
+## <a name="touchOnDoubleTapPut">PUT /gotapi/touch/onDoubleTap</a>
 
 ### 種別
 event
@@ -148,7 +148,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-touch-ondoubletap">DELETE /gotapi/touch/onDoubleTap</a>
+## <a name="touchOnDoubleTapDelete">DELETE /gotapi/touch/onDoubleTap</a>
 
 ### 種別
 event
@@ -182,7 +182,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-touch-ontouch">GET /gotapi/touch/onTouch</a>
+## <a name="touchOnTouchGet">GET /gotapi/touch/onTouch</a>
 
 ### 種別
 one-shot
@@ -234,7 +234,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-touch-ontouch">PUT /gotapi/touch/onTouch</a>
+## <a name="touchOnTouchPut">PUT /gotapi/touch/onTouch</a>
 
 ### 種別
 event
@@ -303,7 +303,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-touch-ontouch">DELETE /gotapi/touch/onTouch</a>
+## <a name="touchOnTouchDelete">DELETE /gotapi/touch/onTouch</a>
 
 ### 種別
 event
@@ -337,7 +337,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-touch-ontouchcancel">GET /gotapi/touch/onTouchCancel</a>
+## <a name="touchOnTouchCancelGet">GET /gotapi/touch/onTouchCancel</a>
 
 ### 種別
 one-shot
@@ -389,7 +389,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-touch-ontouchcancel">PUT /gotapi/touch/onTouchCancel</a>
+## <a name="touchOnTouchCancelPut">PUT /gotapi/touch/onTouchCancel</a>
 
 ### 種別
 event
@@ -458,7 +458,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-touch-ontouchcancel">DELETE /gotapi/touch/onTouchCancel</a>
+## <a name="touchOnTouchCancelDelete">DELETE /gotapi/touch/onTouchCancel</a>
 
 ### 種別
 event
@@ -492,7 +492,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-touch-ontouchend">GET /gotapi/touch/onTouchEnd</a>
+## <a name="touchOnTouchEndGet">GET /gotapi/touch/onTouchEnd</a>
 
 ### 種別
 one-shot
@@ -544,7 +544,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-touch-ontouchend">PUT /gotapi/touch/onTouchEnd</a>
+## <a name="touchOnTouchEndPut">PUT /gotapi/touch/onTouchEnd</a>
 
 ### 種別
 event
@@ -613,7 +613,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-touch-ontouchend">DELETE /gotapi/touch/onTouchEnd</a>
+## <a name="touchOnTouchEndDelete">DELETE /gotapi/touch/onTouchEnd</a>
 
 ### 種別
 event
@@ -647,7 +647,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-touch-ontouchmove">GET /gotapi/touch/onTouchMove</a>
+## <a name="touchOnTouchMoveGet">GET /gotapi/touch/onTouchMove</a>
 
 ### 種別
 one-shot
@@ -699,7 +699,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-touch-ontouchmove">PUT /gotapi/touch/onTouchMove</a>
+## <a name="touchOnTouchMovePut">PUT /gotapi/touch/onTouchMove</a>
 
 ### 種別
 event
@@ -768,7 +768,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-touch-ontouchmove">DELETE /gotapi/touch/onTouchMove</a>
+## <a name="touchOnTouchMoveDelete">DELETE /gotapi/touch/onTouchMove</a>
 
 ### 種別
 event
@@ -802,7 +802,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-touch-ontouchstart">GET /gotapi/touch/onTouchStart</a>
+## <a name="touchOnTouchStartGet">GET /gotapi/touch/onTouchStart</a>
 
 ### 種別
 one-shot
@@ -854,7 +854,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-touch-ontouchstart">PUT /gotapi/touch/onTouchStart</a>
+## <a name="touchOnTouchStartPut">PUT /gotapi/touch/onTouchStart</a>
 
 ### 種別
 event
@@ -923,7 +923,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-touch-ontouchstart">DELETE /gotapi/touch/onTouchStart</a>
+## <a name="touchOnTouchStartDelete">DELETE /gotapi/touch/onTouchStart</a>
 
 ### 種別
 event

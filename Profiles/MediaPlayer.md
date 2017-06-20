@@ -5,29 +5,29 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get--gotapi-mediaplayer-media">GET /gotapi/mediaPlayer/media</a></td><td>スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の情報を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-mediaplayer-media">PUT /gotapi/mediaPlayer/media</a></td><td>スマートデバイスの再生コンテンツ（再生対象の音楽、映像）を変更する。</td></tr>
-        <tr><td><a href="#get--gotapi-mediaplayer-medialist">GET /gotapi/mediaPlayer/mediaList</a></td><td>スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の一覧を取得する。</td></tr>
-        <tr><td><a href="#get--gotapi-mediaplayer-mute">GET /gotapi/mediaPlayer/mute</a></td><td>スマートデバイスのメディアプレイヤー再生音量のミュート状態を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-mediaplayer-mute">PUT /gotapi/mediaPlayer/mute</a></td><td>スマートデバイスのメディアプレイヤー再生音量のミュートを有効にする。</td></tr>
-        <tr><td><a href="#delete--gotapi-mediaplayer-mute">DELETE /gotapi/mediaPlayer/mute</a></td><td>スマートデバイスのメディアプレイヤー再生音量のミュートを解除する。</td></tr>
-        <tr><td><a href="#get--gotapi-mediaplayer-onstatuschange">GET /gotapi/mediaPlayer/onStatusChange</a></td><td>スマートデバイスのコンテンツ再生状態の変化（音声または映像の再生・一時停止・ミュート、再生コンテンツ変更、音量変更）通知イベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-mediaplayer-onstatuschange">PUT /gotapi/mediaPlayer/onStatusChange</a></td><td>スマートデバイスのコンテンツ再生状態の変化（音声または映像の再生・一時停止・ミュート、再生コンテンツ変更、音量変更）通知イベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-mediaplayer-onstatuschange">DELETE /gotapi/mediaPlayer/onStatusChange</a></td><td>スマートデバイスのコンテンツ再生状態の変化（音声または映像の再生・一時停止・ミュート、再生コンテンツ変更、音量変更）通知イベントを停止する。</td></tr>
-        <tr><td><a href="#put--gotapi-mediaplayer-pause">PUT /gotapi/mediaPlayer/pause</a></td><td>スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態を一時停止に変更する。</td></tr>
-        <tr><td><a href="#put--gotapi-mediaplayer-play">PUT /gotapi/mediaPlayer/play</a></td><td>スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態を再生中に変更する。</td></tr>
-        <tr><td><a href="#get--gotapi-mediaplayer-playstatus">GET /gotapi/mediaPlayer/playStatus</a></td><td>スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態（音声・映像の再生・一時停止・ミュート）を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-mediaplayer-resume">PUT /gotapi/mediaPlayer/resume</a></td><td>スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態を再生中に変更する。</td></tr>
-        <tr><td><a href="#get--gotapi-mediaplayer-seek">GET /gotapi/mediaPlayer/seek</a></td><td>スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生位置を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-mediaplayer-seek">PUT /gotapi/mediaPlayer/seek</a></td><td>スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生位置を変更する。</td></tr>
-        <tr><td><a href="#put--gotapi-mediaplayer-stop">PUT /gotapi/mediaPlayer/stop</a></td><td>スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態を停止に変更する。</td></tr>
-        <tr><td><a href="#get--gotapi-mediaplayer-volume">GET /gotapi/mediaPlayer/volume</a></td><td>スマートデバイスのメディアプレイヤーの再生音量を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-mediaplayer-volume">PUT /gotapi/mediaPlayer/volume</a></td><td>スマートデバイスのメディアプレイヤーの再生音量を変更する。</td></tr>
+        <tr><td><a href="#mediaPlayerMediaGet">GET /gotapi/mediaPlayer/media</a></td><td>スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の情報を取得する。</td></tr>
+        <tr><td><a href="#mediaPlayerMediaPut">PUT /gotapi/mediaPlayer/media</a></td><td>スマートデバイスの再生コンテンツ（再生対象の音楽、映像）を変更する。</td></tr>
+        <tr><td><a href="#mediaPlayerMediaListGet">GET /gotapi/mediaPlayer/mediaList</a></td><td>スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の一覧を取得する。</td></tr>
+        <tr><td><a href="#mediaPlayerMuteGet">GET /gotapi/mediaPlayer/mute</a></td><td>スマートデバイスのメディアプレイヤー再生音量のミュート状態を取得する。</td></tr>
+        <tr><td><a href="#mediaPlayerMutePut">PUT /gotapi/mediaPlayer/mute</a></td><td>スマートデバイスのメディアプレイヤー再生音量のミュートを有効にする。</td></tr>
+        <tr><td><a href="#mediaPlayerMuteDelete">DELETE /gotapi/mediaPlayer/mute</a></td><td>スマートデバイスのメディアプレイヤー再生音量のミュートを解除する。</td></tr>
+        <tr><td><a href="#mediaPlayerOnStatusChangeGet">GET /gotapi/mediaPlayer/onStatusChange</a></td><td>スマートデバイスのコンテンツ再生状態の変化（音声または映像の再生・一時停止・ミュート、再生コンテンツ変更、音量変更）通知イベントを取得する。</td></tr>
+        <tr><td><a href="#mediaPlayerOnStatusChangePut">PUT /gotapi/mediaPlayer/onStatusChange</a></td><td>スマートデバイスのコンテンツ再生状態の変化（音声または映像の再生・一時停止・ミュート、再生コンテンツ変更、音量変更）通知イベントを開始する。</td></tr>
+        <tr><td><a href="#mediaPlayerOnStatusChangeDelete">DELETE /gotapi/mediaPlayer/onStatusChange</a></td><td>スマートデバイスのコンテンツ再生状態の変化（音声または映像の再生・一時停止・ミュート、再生コンテンツ変更、音量変更）通知イベントを停止する。</td></tr>
+        <tr><td><a href="#mediaPlayerPausePut">PUT /gotapi/mediaPlayer/pause</a></td><td>スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態を一時停止に変更する。</td></tr>
+        <tr><td><a href="#mediaPlayerPlayPut">PUT /gotapi/mediaPlayer/play</a></td><td>スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態を再生中に変更する。</td></tr>
+        <tr><td><a href="#mediaPlayerPlayStatusGet">GET /gotapi/mediaPlayer/playStatus</a></td><td>スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態（音声・映像の再生・一時停止・ミュート）を取得する。</td></tr>
+        <tr><td><a href="#mediaPlayerResumePut">PUT /gotapi/mediaPlayer/resume</a></td><td>スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態を再生中に変更する。</td></tr>
+        <tr><td><a href="#mediaPlayerSeekGet">GET /gotapi/mediaPlayer/seek</a></td><td>スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生位置を取得する。</td></tr>
+        <tr><td><a href="#mediaPlayerSeekPut">PUT /gotapi/mediaPlayer/seek</a></td><td>スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生位置を変更する。</td></tr>
+        <tr><td><a href="#mediaPlayerStopPut">PUT /gotapi/mediaPlayer/stop</a></td><td>スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態を停止に変更する。</td></tr>
+        <tr><td><a href="#mediaPlayerVolumeGet">GET /gotapi/mediaPlayer/volume</a></td><td>スマートデバイスのメディアプレイヤーの再生音量を取得する。</td></tr>
+        <tr><td><a href="#mediaPlayerVolumePut">PUT /gotapi/mediaPlayer/volume</a></td><td>スマートデバイスのメディアプレイヤーの再生音量を変更する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="get--gotapi-mediaplayer-media">GET /gotapi/mediaPlayer/media</a>
+## <a name="mediaPlayerMediaGet">GET /gotapi/mediaPlayer/media</a>
 
 ### 種別
 one-shot
@@ -91,7 +91,7 @@ one-shot
   "genres" : [ "J-POP", "Sample" ]
 }</pre>
 
-## <a name="put--gotapi-mediaplayer-media">PUT /gotapi/mediaPlayer/media</a>
+## <a name="mediaPlayerMediaPut">PUT /gotapi/mediaPlayer/media</a>
 
 ### 種別
 one-shot
@@ -128,7 +128,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-mediaplayer-medialist">GET /gotapi/mediaPlayer/mediaList</a>
+## <a name="mediaPlayerMediaListGet">GET /gotapi/mediaPlayer/mediaList</a>
 
 ### 種別
 one-shot
@@ -239,7 +239,7 @@ one-shot
   } ]
 }</pre>
 
-## <a name="get--gotapi-mediaplayer-mute">GET /gotapi/mediaPlayer/mute</a>
+## <a name="mediaPlayerMuteGet">GET /gotapi/mediaPlayer/mute</a>
 
 ### 種別
 one-shot
@@ -275,7 +275,7 @@ one-shot
   "mute" : false
 }</pre>
 
-## <a name="put--gotapi-mediaplayer-mute">PUT /gotapi/mediaPlayer/mute</a>
+## <a name="mediaPlayerMutePut">PUT /gotapi/mediaPlayer/mute</a>
 
 ### 種別
 one-shot
@@ -309,7 +309,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="delete--gotapi-mediaplayer-mute">DELETE /gotapi/mediaPlayer/mute</a>
+## <a name="mediaPlayerMuteDelete">DELETE /gotapi/mediaPlayer/mute</a>
 
 ### 種別
 one-shot
@@ -343,7 +343,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-mediaplayer-onstatuschange">GET /gotapi/mediaPlayer/onStatusChange</a>
+## <a name="mediaPlayerOnStatusChangeGet">GET /gotapi/mediaPlayer/onStatusChange</a>
 
 ### 種別
 one-shot
@@ -392,7 +392,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-mediaplayer-onstatuschange">PUT /gotapi/mediaPlayer/onStatusChange</a>
+## <a name="mediaPlayerOnStatusChangePut">PUT /gotapi/mediaPlayer/onStatusChange</a>
 
 ### 種別
 event
@@ -460,7 +460,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-mediaplayer-onstatuschange">DELETE /gotapi/mediaPlayer/onStatusChange</a>
+## <a name="mediaPlayerOnStatusChangeDelete">DELETE /gotapi/mediaPlayer/onStatusChange</a>
 
 ### 種別
 event
@@ -496,7 +496,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="put--gotapi-mediaplayer-pause">PUT /gotapi/mediaPlayer/pause</a>
+## <a name="mediaPlayerPausePut">PUT /gotapi/mediaPlayer/pause</a>
 
 ### 種別
 one-shot
@@ -532,7 +532,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="put--gotapi-mediaplayer-play">PUT /gotapi/mediaPlayer/play</a>
+## <a name="mediaPlayerPlayPut">PUT /gotapi/mediaPlayer/play</a>
 
 ### 種別
 one-shot
@@ -568,7 +568,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-mediaplayer-playstatus">GET /gotapi/mediaPlayer/playStatus</a>
+## <a name="mediaPlayerPlayStatusGet">GET /gotapi/mediaPlayer/playStatus</a>
 
 ### 種別
 one-shot
@@ -606,7 +606,7 @@ one-shot
   "status" : "stop"
 }</pre>
 
-## <a name="put--gotapi-mediaplayer-resume">PUT /gotapi/mediaPlayer/resume</a>
+## <a name="mediaPlayerResumePut">PUT /gotapi/mediaPlayer/resume</a>
 
 ### 種別
 one-shot
@@ -642,7 +642,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-mediaplayer-seek">GET /gotapi/mediaPlayer/seek</a>
+## <a name="mediaPlayerSeekGet">GET /gotapi/mediaPlayer/seek</a>
 
 ### 種別
 one-shot
@@ -680,7 +680,7 @@ one-shot
   "pos" : 60
 }</pre>
 
-## <a name="put--gotapi-mediaplayer-seek">PUT /gotapi/mediaPlayer/seek</a>
+## <a name="mediaPlayerSeekPut">PUT /gotapi/mediaPlayer/seek</a>
 
 ### 種別
 one-shot
@@ -717,7 +717,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="put--gotapi-mediaplayer-stop">PUT /gotapi/mediaPlayer/stop</a>
+## <a name="mediaPlayerStopPut">PUT /gotapi/mediaPlayer/stop</a>
 
 ### 種別
 one-shot
@@ -753,7 +753,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-mediaplayer-volume">GET /gotapi/mediaPlayer/volume</a>
+## <a name="mediaPlayerVolumeGet">GET /gotapi/mediaPlayer/volume</a>
 
 ### 種別
 one-shot
@@ -791,7 +791,7 @@ one-shot
   "volume" : 0.25
 }</pre>
 
-## <a name="put--gotapi-mediaplayer-volume">PUT /gotapi/mediaPlayer/volume</a>
+## <a name="mediaPlayerVolumePut">PUT /gotapi/mediaPlayer/volume</a>
 
 ### 種別
 one-shot

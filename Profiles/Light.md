@@ -5,15 +5,15 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get--gotapi-light">GET /gotapi/light</a></td><td>ライトを識別するIDなどを取得するAPI。</td></tr>
-        <tr><td><a href="#post--gotapi-light">POST /gotapi/light</a></td><td>ライトを点灯するAPI。</td></tr>
-        <tr><td><a href="#put--gotapi-light">PUT /gotapi/light</a></td><td>ライトのステータスを変更するAPI。</td></tr>
-        <tr><td><a href="#delete--gotapi-light">DELETE /gotapi/light</a></td><td>ライトを消灯するAPI。</td></tr>
+        <tr><td><a href="#lightGet">GET /gotapi/light</a></td><td>ライトを識別するIDなどを取得するAPI。</td></tr>
+        <tr><td><a href="#lightPost">POST /gotapi/light</a></td><td>ライトを点灯するAPI。</td></tr>
+        <tr><td><a href="#lightPut">PUT /gotapi/light</a></td><td>ライトのステータスを変更するAPI。</td></tr>
+        <tr><td><a href="#lightDelete">DELETE /gotapi/light</a></td><td>ライトを消灯するAPI。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="get--gotapi-light">GET /gotapi/light</a>
+## <a name="lightGet">GET /gotapi/light</a>
 
 ### 種別
 one-shot
@@ -65,7 +65,7 @@ one-shot
   } ]
 }</pre>
 
-## <a name="post--gotapi-light">POST /gotapi/light</a>
+## <a name="lightPost">POST /gotapi/light</a>
 
 ### 種別
 one-shot
@@ -103,7 +103,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="put--gotapi-light">PUT /gotapi/light</a>
+## <a name="lightPut">PUT /gotapi/light</a>
 
 ### 種別
 one-shot
@@ -144,7 +144,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="delete--gotapi-light">DELETE /gotapi/light</a>
+## <a name="lightDelete">DELETE /gotapi/light</a>
 
 ### 種別
 one-shot

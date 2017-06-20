@@ -5,19 +5,19 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get--gotapi-setting-date">GET /gotapi/setting/date</a></td><td>スマートデバイスの日時を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-setting-date">PUT /gotapi/setting/date</a></td><td>スマートデバイスの日時の設定依頼を送る。</td></tr>
-        <tr><td><a href="#get--gotapi-setting-display-brightness">GET /gotapi/setting/display/brightness</a></td><td>スマートデバイスのライト明度を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-setting-display-brightness">PUT /gotapi/setting/display/brightness</a></td><td>スマートデバイスのライト明度の設定依頼を送る。</td></tr>
-        <tr><td><a href="#get--gotapi-setting-display-sleep">GET /gotapi/setting/display/sleep</a></td><td>スマートデバイスの画面消灯設定を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-setting-display-sleep">PUT /gotapi/setting/display/sleep</a></td><td>スマートデバイスの画面消灯設定依頼を送る。</td></tr>
-        <tr><td><a href="#get--gotapi-setting-sound-volume">GET /gotapi/setting/sound/volume</a></td><td>スマートデバイスの音量を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-setting-sound-volume">PUT /gotapi/setting/sound/volume</a></td><td>スマートデバイスの音量の設定依頼を送る。</td></tr>
+        <tr><td><a href="#settingDateGet">GET /gotapi/setting/date</a></td><td>スマートデバイスの日時を取得する。</td></tr>
+        <tr><td><a href="#settingDatePut">PUT /gotapi/setting/date</a></td><td>スマートデバイスの日時の設定依頼を送る。</td></tr>
+        <tr><td><a href="#settingDisplayBrightnessGet">GET /gotapi/setting/display/brightness</a></td><td>スマートデバイスのライト明度を取得する。</td></tr>
+        <tr><td><a href="#settingDisplayBrightnessPut">PUT /gotapi/setting/display/brightness</a></td><td>スマートデバイスのライト明度の設定依頼を送る。</td></tr>
+        <tr><td><a href="#settingDisplaySleepGet">GET /gotapi/setting/display/sleep</a></td><td>スマートデバイスの画面消灯設定を取得する。</td></tr>
+        <tr><td><a href="#settingDisplaySleepPut">PUT /gotapi/setting/display/sleep</a></td><td>スマートデバイスの画面消灯設定依頼を送る。</td></tr>
+        <tr><td><a href="#settingSoundVolumeGet">GET /gotapi/setting/sound/volume</a></td><td>スマートデバイスの音量を取得する。</td></tr>
+        <tr><td><a href="#settingSoundVolumePut">PUT /gotapi/setting/sound/volume</a></td><td>スマートデバイスの音量の設定依頼を送る。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="get--gotapi-setting-date">GET /gotapi/setting/date</a>
+## <a name="settingDateGet">GET /gotapi/setting/date</a>
 
 ### 種別
 one-shot
@@ -53,7 +53,7 @@ one-shot
   "date" : "2017-01-01 12:34:56+0900"
 }</pre>
 
-## <a name="put--gotapi-setting-date">PUT /gotapi/setting/date</a>
+## <a name="settingDatePut">PUT /gotapi/setting/date</a>
 
 ### 種別
 one-shot
@@ -88,7 +88,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-setting-display-brightness">GET /gotapi/setting/display/brightness</a>
+## <a name="settingDisplayBrightnessGet">GET /gotapi/setting/display/brightness</a>
 
 ### 種別
 one-shot
@@ -124,7 +124,7 @@ one-shot
   "level" : 0.5
 }</pre>
 
-## <a name="put--gotapi-setting-display-brightness">PUT /gotapi/setting/display/brightness</a>
+## <a name="settingDisplayBrightnessPut">PUT /gotapi/setting/display/brightness</a>
 
 ### 種別
 one-shot
@@ -159,7 +159,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-setting-display-sleep">GET /gotapi/setting/display/sleep</a>
+## <a name="settingDisplaySleepGet">GET /gotapi/setting/display/sleep</a>
 
 ### 種別
 one-shot
@@ -195,7 +195,7 @@ one-shot
   "time" : 120000
 }</pre>
 
-## <a name="put--gotapi-setting-display-sleep">PUT /gotapi/setting/display/sleep</a>
+## <a name="settingDisplaySleepPut">PUT /gotapi/setting/display/sleep</a>
 
 ### 種別
 one-shot
@@ -230,7 +230,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-setting-sound-volume">GET /gotapi/setting/sound/volume</a>
+## <a name="settingSoundVolumeGet">GET /gotapi/setting/sound/volume</a>
 
 ### 種別
 one-shot
@@ -274,7 +274,7 @@ one-shot
   "level" : 1
 }</pre>
 
-## <a name="put--gotapi-setting-sound-volume">PUT /gotapi/setting/sound/volume</a>
+## <a name="settingSoundVolumePut">PUT /gotapi/setting/sound/volume</a>
 
 ### 種別
 one-shot

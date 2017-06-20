@@ -5,20 +5,20 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get--gotapi-file">GET /gotapi/file</a></td><td>スマートデバイスへの、テキスト（歩数、消費カロリー、睡眠時間などのバイナリーの任意のデータ）や画像、音声、動画（リソースも含む）を受け取る。</td></tr>
-        <tr><td><a href="#post--gotapi-file">POST /gotapi/file</a></td><td>スマートデバイスに対して、テキストや画像、音声、動画（リソースも含む）を渡す。</td></tr>
-        <tr><td><a href="#put--gotapi-file">PUT /gotapi/file</a></td><td>ファイルパスで指定したテキストや画像、音声、動画（リソースも含む）の名前を変更、移動をする。</td></tr>
-        <tr><td><a href="#delete--gotapi-file">DELETE /gotapi/file</a></td><td>ファイルパスで指定したテキストや画像、音声、動画（リソースも含む）を削除する。</td></tr>
-        <tr><td><a href="#get--gotapi-file-directory">GET /gotapi/file/directory</a></td><td>保存されているファイルの一覧を取得する。</td></tr>
-        <tr><td><a href="#post--gotapi-file-directory">POST /gotapi/file/directory</a></td><td>ディレクトリの作成要求を渡す。</td></tr>
-        <tr><td><a href="#put--gotapi-file-directory">PUT /gotapi/file/directory</a></td><td>ディレクトリの名前の変更、移動要求を渡す。</td></tr>
-        <tr><td><a href="#delete--gotapi-file-directory">DELETE /gotapi/file/directory</a></td><td>ディレクトリの削除要求を渡す。</td></tr>
-        <tr><td><a href="#get--gotapi-file-list">GET /gotapi/file/list</a></td><td>保存されているファイルの一覧を取得する。</td></tr>
+        <tr><td><a href="#fileGet">GET /gotapi/file</a></td><td>スマートデバイスへの、テキスト（歩数、消費カロリー、睡眠時間などのバイナリーの任意のデータ）や画像、音声、動画（リソースも含む）を受け取る。</td></tr>
+        <tr><td><a href="#filePost">POST /gotapi/file</a></td><td>スマートデバイスに対して、テキストや画像、音声、動画（リソースも含む）を渡す。</td></tr>
+        <tr><td><a href="#filePut">PUT /gotapi/file</a></td><td>ファイルパスで指定したテキストや画像、音声、動画（リソースも含む）の名前を変更、移動をする。</td></tr>
+        <tr><td><a href="#fileDelete">DELETE /gotapi/file</a></td><td>ファイルパスで指定したテキストや画像、音声、動画（リソースも含む）を削除する。</td></tr>
+        <tr><td><a href="#fileDirectoryGet">GET /gotapi/file/directory</a></td><td>保存されているファイルの一覧を取得する。</td></tr>
+        <tr><td><a href="#fileDirectoryPost">POST /gotapi/file/directory</a></td><td>ディレクトリの作成要求を渡す。</td></tr>
+        <tr><td><a href="#fileDirectoryPut">PUT /gotapi/file/directory</a></td><td>ディレクトリの名前の変更、移動要求を渡す。</td></tr>
+        <tr><td><a href="#fileDirectoryDelete">DELETE /gotapi/file/directory</a></td><td>ディレクトリの削除要求を渡す。</td></tr>
+        <tr><td><a href="#fileListGet">GET /gotapi/file/list</a></td><td>保存されているファイルの一覧を取得する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="get--gotapi-file">GET /gotapi/file</a>
+## <a name="fileGet">GET /gotapi/file</a>
 
 ### 種別
 one-shot
@@ -57,7 +57,7 @@ one-shot
   "uri" : "http://localhost:4035/gotapi/files?uri=content%3A%2F%2FTest.png"
 }</pre>
 
-## <a name="post--gotapi-file">POST /gotapi/file</a>
+## <a name="filePost">POST /gotapi/file</a>
 
 ### 種別
 one-shot
@@ -96,7 +96,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="put--gotapi-file">PUT /gotapi/file</a>
+## <a name="filePut">PUT /gotapi/file</a>
 
 ### 種別
 one-shot
@@ -133,7 +133,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="delete--gotapi-file">DELETE /gotapi/file</a>
+## <a name="fileDelete">DELETE /gotapi/file</a>
 
 ### 種別
 one-shot
@@ -168,7 +168,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-file-directory">GET /gotapi/file/directory</a>
+## <a name="fileDirectoryGet">GET /gotapi/file/directory</a>
 
 ### 種別
 one-shot
@@ -224,7 +224,7 @@ one-shot
   } ]
 }</pre>
 
-## <a name="post--gotapi-file-directory">POST /gotapi/file/directory</a>
+## <a name="fileDirectoryPost">POST /gotapi/file/directory</a>
 
 ### 種別
 one-shot
@@ -259,7 +259,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="put--gotapi-file-directory">PUT /gotapi/file/directory</a>
+## <a name="fileDirectoryPut">PUT /gotapi/file/directory</a>
 
 ### 種別
 one-shot
@@ -295,7 +295,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="delete--gotapi-file-directory">DELETE /gotapi/file/directory</a>
+## <a name="fileDirectoryDelete">DELETE /gotapi/file/directory</a>
 
 ### 種別
 one-shot
@@ -331,7 +331,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-file-list">GET /gotapi/file/list</a>
+## <a name="fileListGet">GET /gotapi/file/list</a>
 
 ### 種別
 one-shot

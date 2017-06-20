@@ -22,10 +22,10 @@
         <tr><td>[[HumanDetection|HumanDetection]]</td><td>スマートデバイスの人体検出機能を提供するAPI。</td></tr>
         <tr><td>[[Humidity|Humidity]]</td><td>スマートデバイスが計測した湿度を取得する機能を提供するAPI。</td></tr>
         <tr><td>[[Illuminance|Illuminance]]</td><td>スマートデバイスが計測した照度を取得する機能を提供するAPI。</td></tr>
-        <tr><td>[[Keyevent|Keyevent]]</td><td>デバイスのキーイベントが操作されたことを通知する機能。</td></tr>
+        <tr><td>[[KeyEvent|KeyEvent]]</td><td>デバイスのキーイベントが操作されたことを通知する機能。</td></tr>
         <tr><td>[[Light|Light]]</td><td>スマートデバイスのライト機能を提供するAPI。</td></tr>
+        <tr><td>[[MediaPlayer|MediaPlayer]]</td><td>スマートデバイス上のメディアの再生状態の変更要求を通知するAPI。</td></tr>
         <tr><td>[[MediaStreamRecording|MediaStreamRecording]]</td><td>スマートデバイスによる写真撮影、動画録画または音声録音などの操作を行うAPI。</td></tr>
-        <tr><td>[[Mediaplayer|Mediaplayer]]</td><td>スマートデバイス上のメディアの再生状態の変更要求を通知するAPI。</td></tr>
         <tr><td>[[MessageHook|MessageHook]]</td><td>メッセージ送受信の機能を提供するAPI。</td></tr>
         <tr><td>[[Notification|Notification]]</td><td>スマートデバイスのノーティフィケーションを操作する機能。</td></tr>
         <tr><td>[[OmnidirectionalImage|OmnidirectionalImage]]</td><td>全方位パノラマ画像をROI画像へ変換する機能を提供する。<br>※ROI:Region of Imageのこと。</td></tr>
@@ -35,15 +35,15 @@
         <tr><td>[[PowerMeter|PowerMeter]]</td><td>スマートデバイスが計測した電力を取得する機能を提供するAPI。</td></tr>
         <tr><td>[[Proximity|Proximity]]</td><td>スマートデバイスの近接センサーの物/人の検知を通知するAPI。</td></tr>
         <tr><td>[[RemoteController|RemoteController]]</td><td>スマートデバイスが保持する赤外線などの信号の送受信機能を提供するAPI。</td></tr>
-        <tr><td>[[ServiceInformation|ServiceInformation]]</td><td>DeviceConnectシステム上のサービス検索機能を提供するAPI。</td></tr>
-        <tr><td>[[Servicediscovery|Servicediscovery]]</td><td>DeviceConnectシステム上のサービス検索機能を提供するAPI。</td></tr>
+        <tr><td>[[ServiceDiscovery|ServiceDiscovery]]</td><td>DeviceConnectシステム上のサービス検索機能を提供するAPI。</td></tr>
+        <tr><td>[[ServiceInformation|ServiceInformation]]</td><td>DeviceConnectシステム上の特定のサービスに関する情報を提供するAPI。</td></tr>
         <tr><td>[[Setting|Setting]]</td><td>スマートデバイスの各種設定状態の取得および設定機能を提供するプロファイル。</td></tr>
         <tr><td>[[Sphero|Sphero]]</td><td>Spheroに搭載されているセンサーの値を通知するプロファイル。</td></tr>
         <tr><td>[[StressEstimation|StressEstimation]]</td><td>ストレス推定のイベントを通知するプロファイル。</td></tr>
-        <tr><td>[[System|System]]</td><td>DeviceConnectシステムについての情報を取得するAPI。</td></tr>
+        <tr><td>[[System|System]]</td><td>DeviceConnectシステム情報を提供するAPI。</td></tr>
         <tr><td>[[Temperature|Temperature]]</td><td>スマートデバイスの計測または管理している温度を提供するプロファイル。</td></tr>
         <tr><td>[[Touch|Touch]]</td><td>スマートデバイス上でのタッチイベントを通知するプロファイル。</td></tr>
-        <tr><td>[[Tv|Tv]]</td><td>スマートデバイスが持つTV機器を操作する機能を提供するAPI。<br></td></tr>
+        <tr><td>[[Tv|Tv]]</td><td>スマートデバイスが持つTV機器を操作する機能を提供するAPI。<br>※TV:television</td></tr>
         <tr><td>[[Vibration|Vibration]]</td><td>バイブレーション操作機能を提供するプロファイル。</td></tr>
         <tr><td>[[VideoChat|VideoChat]]</td><td>スマートデバイスが持つビデオチャットを操作する機能を提供するプロファイル。</td></tr>
         <tr><td>[[WalkState|WalkState]]</td><td>歩行状態を通知する機能を提供するプロファイル。</td></tr>

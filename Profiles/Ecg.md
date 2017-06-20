@@ -5,14 +5,14 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get--gotapi-ecg-onecg">GET /gotapi/ecg/onECG</a></td><td>デバイスのECG計測通知イベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-ecg-onecg">PUT /gotapi/ecg/onECG</a></td><td>デバイスのECG計測値を通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-ecg-onecg">DELETE /gotapi/ecg/onECG</a></td><td>デバイスのECG計測値を通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#ecgOnECGGet">GET /gotapi/ecg/onECG</a></td><td>デバイスのECG計測通知イベントを取得する。</td></tr>
+        <tr><td><a href="#ecgOnECGPut">PUT /gotapi/ecg/onECG</a></td><td>デバイスのECG計測値を通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#ecgOnECGDelete">DELETE /gotapi/ecg/onECG</a></td><td>デバイスのECG計測値を通知するイベントを停止する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="get--gotapi-ecg-onecg">GET /gotapi/ecg/onECG</a>
+## <a name="ecgOnECGGet">GET /gotapi/ecg/onECG</a>
 
 ### 種別
 one-shot
@@ -67,7 +67,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-ecg-onecg">PUT /gotapi/ecg/onECG</a>
+## <a name="ecgOnECGPut">PUT /gotapi/ecg/onECG</a>
 
 ### 種別
 event
@@ -139,7 +139,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-ecg-onecg">DELETE /gotapi/ecg/onECG</a>
+## <a name="ecgOnECGDelete">DELETE /gotapi/ecg/onECG</a>
 
 ### 種別
 event

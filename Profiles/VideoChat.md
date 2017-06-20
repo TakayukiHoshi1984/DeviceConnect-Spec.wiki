@@ -5,25 +5,25 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get--gotapi-videochat-address">GET /gotapi/videoChat/address</a></td><td>接続先のアドレス一覧を取得する。</td></tr>
-        <tr><td><a href="#post--gotapi-videochat-call">POST /gotapi/videoChat/call</a></td><td>VideoChatの接続を行う。</td></tr>
-        <tr><td><a href="#delete--gotapi-videochat-call">DELETE /gotapi/videoChat/call</a></td><td>接続中の VideoChat の切断を行う。</td></tr>
-        <tr><td><a href="#get--gotapi-videochat-oncall">GET /gotapi/videoChat/onCall</a></td><td>通話開始イベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-videochat-oncall">PUT /gotapi/videoChat/onCall</a></td><td>通話開始イベントの受信を開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-videochat-oncall">DELETE /gotapi/videoChat/onCall</a></td><td>当該イベントの通知を停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-videochat-onhangup">GET /gotapi/videoChat/onHangup</a></td><td>VideoChatの切断イベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-videochat-onhangup">PUT /gotapi/videoChat/onHangup</a></td><td>VideoChatの切断イベントの受信を開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-videochat-onhangup">DELETE /gotapi/videoChat/onHangup</a></td><td>当該イベントの通知を停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-videochat-onincoming">GET /gotapi/videoChat/onIncoming</a></td><td>他デバイスからの着信イベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-videochat-onincoming">PUT /gotapi/videoChat/onIncoming</a></td><td>他デバイスからの着信イベントの受信を開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-videochat-onincoming">DELETE /gotapi/videoChat/onIncoming</a></td><td>当該イベントの通知を停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-videochat-profile">GET /gotapi/videoChat/profile</a></td><td>プロフィール情報を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-videochat-profile">PUT /gotapi/videoChat/profile</a></td><td>プロフィールを更新する。</td></tr>
+        <tr><td><a href="#videoChatAddressGet">GET /gotapi/videoChat/address</a></td><td>接続先のアドレス一覧を取得する。</td></tr>
+        <tr><td><a href="#videoChatCallPost">POST /gotapi/videoChat/call</a></td><td>VideoChatの接続を行う。</td></tr>
+        <tr><td><a href="#videoChatCallDelete">DELETE /gotapi/videoChat/call</a></td><td>接続中の VideoChat の切断を行う。</td></tr>
+        <tr><td><a href="#videoChatOnCallGet">GET /gotapi/videoChat/onCall</a></td><td>通話開始イベントを取得する。</td></tr>
+        <tr><td><a href="#videoChatOnCallPut">PUT /gotapi/videoChat/onCall</a></td><td>通話開始イベントの受信を開始する。</td></tr>
+        <tr><td><a href="#videoChatOnCallDelete">DELETE /gotapi/videoChat/onCall</a></td><td>当該イベントの通知を停止する。</td></tr>
+        <tr><td><a href="#videoChatOnHangupGet">GET /gotapi/videoChat/onHangup</a></td><td>VideoChatの切断イベントを取得する。</td></tr>
+        <tr><td><a href="#videoChatOnHangupPut">PUT /gotapi/videoChat/onHangup</a></td><td>VideoChatの切断イベントの受信を開始する。</td></tr>
+        <tr><td><a href="#videoChatOnHangupDelete">DELETE /gotapi/videoChat/onHangup</a></td><td>当該イベントの通知を停止する。</td></tr>
+        <tr><td><a href="#videoChatOnIncomingGet">GET /gotapi/videoChat/onIncoming</a></td><td>他デバイスからの着信イベントを取得する。</td></tr>
+        <tr><td><a href="#videoChatOnIncomingPut">PUT /gotapi/videoChat/onIncoming</a></td><td>他デバイスからの着信イベントの受信を開始する。</td></tr>
+        <tr><td><a href="#videoChatOnIncomingDelete">DELETE /gotapi/videoChat/onIncoming</a></td><td>当該イベントの通知を停止する。</td></tr>
+        <tr><td><a href="#videoChatProfileGet">GET /gotapi/videoChat/profile</a></td><td>プロフィール情報を取得する。</td></tr>
+        <tr><td><a href="#videoChatProfilePut">PUT /gotapi/videoChat/profile</a></td><td>プロフィールを更新する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="get--gotapi-videochat-address">GET /gotapi/videoChat/address</a>
+## <a name="videoChatAddressGet">GET /gotapi/videoChat/address</a>
 
 ### 種別
 one-shot
@@ -76,7 +76,7 @@ one-shot
   } ]
 }</pre>
 
-## <a name="post--gotapi-videochat-call">POST /gotapi/videoChat/call</a>
+## <a name="videoChatCallPost">POST /gotapi/videoChat/call</a>
 
 ### 種別
 one-shot
@@ -118,7 +118,7 @@ VideoChatの接続を行う。
   "result" : 0
 }</pre>
 
-## <a name="delete--gotapi-videochat-call">DELETE /gotapi/videoChat/call</a>
+## <a name="videoChatCallDelete">DELETE /gotapi/videoChat/call</a>
 
 ### 種別
 one-shot
@@ -154,7 +154,7 @@ one-shot
   "result" : 0
 }</pre>
 
-## <a name="get--gotapi-videochat-oncall">GET /gotapi/videoChat/onCall</a>
+## <a name="videoChatOnCallGet">GET /gotapi/videoChat/onCall</a>
 
 ### 種別
 one-shot
@@ -226,7 +226,7 @@ one-shot
   } ]
 }</pre>
 
-## <a name="put--gotapi-videochat-oncall">PUT /gotapi/videoChat/onCall</a>
+## <a name="videoChatOnCallPut">PUT /gotapi/videoChat/onCall</a>
 
 ### 種別
 event
@@ -315,7 +315,7 @@ event
   } ]
 }</pre>
 
-## <a name="delete--gotapi-videochat-oncall">DELETE /gotapi/videoChat/onCall</a>
+## <a name="videoChatOnCallDelete">DELETE /gotapi/videoChat/onCall</a>
 
 ### 種別
 event
@@ -349,7 +349,7 @@ event
   "result" : 0
 }</pre>
 
-## <a name="get--gotapi-videochat-onhangup">GET /gotapi/videoChat/onHangup</a>
+## <a name="videoChatOnHangupGet">GET /gotapi/videoChat/onHangup</a>
 
 ### 種別
 one-shot
@@ -389,7 +389,7 @@ VideoChatの切断イベントを取得する。
   }
 }</pre>
 
-## <a name="put--gotapi-videochat-onhangup">PUT /gotapi/videoChat/onHangup</a>
+## <a name="videoChatOnHangupPut">PUT /gotapi/videoChat/onHangup</a>
 
 ### 種別
 event
@@ -448,7 +448,7 @@ VideoChatの切断イベントの受信を開始する。
   }
 }</pre>
 
-## <a name="delete--gotapi-videochat-onhangup">DELETE /gotapi/videoChat/onHangup</a>
+## <a name="videoChatOnHangupDelete">DELETE /gotapi/videoChat/onHangup</a>
 
 ### 種別
 event
@@ -482,7 +482,7 @@ event
   "result" : 0
 }</pre>
 
-## <a name="get--gotapi-videochat-onincoming">GET /gotapi/videoChat/onIncoming</a>
+## <a name="videoChatOnIncomingGet">GET /gotapi/videoChat/onIncoming</a>
 
 ### 種別
 one-shot
@@ -526,7 +526,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-videochat-onincoming">PUT /gotapi/videoChat/onIncoming</a>
+## <a name="videoChatOnIncomingPut">PUT /gotapi/videoChat/onIncoming</a>
 
 ### 種別
 event
@@ -586,7 +586,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-videochat-onincoming">DELETE /gotapi/videoChat/onIncoming</a>
+## <a name="videoChatOnIncomingDelete">DELETE /gotapi/videoChat/onIncoming</a>
 
 ### 種別
 event
@@ -620,7 +620,7 @@ event
   "result" : 0
 }</pre>
 
-## <a name="get--gotapi-videochat-profile">GET /gotapi/videoChat/profile</a>
+## <a name="videoChatProfileGet">GET /gotapi/videoChat/profile</a>
 
 ### 種別
 one-shot
@@ -659,7 +659,7 @@ one-shot
   "addressId" : "xxxxx"
 }</pre>
 
-## <a name="put--gotapi-videochat-profile">PUT /gotapi/videoChat/profile</a>
+## <a name="videoChatProfilePut">PUT /gotapi/videoChat/profile</a>
 
 ### 種別
 one-shot

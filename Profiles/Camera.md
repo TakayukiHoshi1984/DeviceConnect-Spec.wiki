@@ -5,13 +5,13 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get--gotapi-camera-zoom">GET /gotapi/camera/zoom</a></td><td>Cameraデバイスの現在の倍率を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-camera-zoom">PUT /gotapi/camera/zoom</a></td><td>Cameraデバイスに対してレンズのズームイン・アウトリクエストを送る。</td></tr>
+        <tr><td><a href="#cameraZoomGet">GET /gotapi/camera/zoom</a></td><td>Cameraデバイスの現在の倍率を取得する。</td></tr>
+        <tr><td><a href="#cameraZoomPut">PUT /gotapi/camera/zoom</a></td><td>Cameraデバイスに対してレンズのズームイン・アウトリクエストを送る。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="get--gotapi-camera-zoom">GET /gotapi/camera/zoom</a>
+## <a name="cameraZoomGet">GET /gotapi/camera/zoom</a>
 
 ### 種別
 one-shot
@@ -47,7 +47,7 @@ Cameraデバイスの現在の倍率を取得する。
   "zoomPosition" : 0
 }</pre>
 
-## <a name="put--gotapi-camera-zoom">PUT /gotapi/camera/zoom</a>
+## <a name="cameraZoomPut">PUT /gotapi/camera/zoom</a>
 
 ### 種別
 one-shot

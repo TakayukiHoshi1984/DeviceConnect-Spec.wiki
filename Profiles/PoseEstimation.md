@@ -5,14 +5,14 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get--gotapi-poseestimation-onposeestimation">GET /gotapi/poseEstimation/onPoseEstimation</a></td><td>デバイスの姿勢推定計測イベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-poseestimation-onposeestimation">PUT /gotapi/poseEstimation/onPoseEstimation</a></td><td>デバイスの姿勢推定計測イベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-poseestimation-onposeestimation">DELETE /gotapi/poseEstimation/onPoseEstimation</a></td><td>デバイスの姿勢推定計測イベントを停止する。</td></tr>
+        <tr><td><a href="#poseEstimationOnPoseEstimationGet">GET /gotapi/poseEstimation/onPoseEstimation</a></td><td>デバイスの姿勢推定計測イベントを取得する。</td></tr>
+        <tr><td><a href="#poseEstimationOnPoseEstimationPut">PUT /gotapi/poseEstimation/onPoseEstimation</a></td><td>デバイスの姿勢推定計測イベントを開始する。</td></tr>
+        <tr><td><a href="#poseEstimationOnPoseEstimationDelete">DELETE /gotapi/poseEstimation/onPoseEstimation</a></td><td>デバイスの姿勢推定計測イベントを停止する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="get--gotapi-poseestimation-onposeestimation">GET /gotapi/poseEstimation/onPoseEstimation</a>
+## <a name="poseEstimationOnPoseEstimationGet">GET /gotapi/poseEstimation/onPoseEstimation</a>
 
 ### 種別
 one-shot
@@ -55,7 +55,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-poseestimation-onposeestimation">PUT /gotapi/poseEstimation/onPoseEstimation</a>
+## <a name="poseEstimationOnPoseEstimationPut">PUT /gotapi/poseEstimation/onPoseEstimation</a>
 
 ### 種別
 event
@@ -117,7 +117,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-poseestimation-onposeestimation">DELETE /gotapi/poseEstimation/onPoseEstimation</a>
+## <a name="poseEstimationOnPoseEstimationDelete">DELETE /gotapi/poseEstimation/onPoseEstimation</a>
 
 ### 種別
 event
