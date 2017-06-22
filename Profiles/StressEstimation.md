@@ -33,15 +33,15 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">stress</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">lfhf</td><td>float</td><td>Yes</td><td>ターゲットデバイスによって測定されたLFHF値。</td></tr>
-        <tr><td></td><td colspan="1">timeStamp</td><td>long</td><td>Yes</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
-        <tr><td></td><td colspan="1">timeStampString</td><td>string</td><td>Yes</td><td>タイムスタンプと同じタイムスタンプを「YYYYMMDDHHMMSS.sss+/-HHMM」の形式で返す。</td></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">ストレス情報</td><td>stress</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">LFHF値</td><td>lfhf</td><td>float</td><td>Yes</td><td>ターゲットデバイスによって測定されたLFHF値。</td></tr>
+        <tr><td></td><td colspan="1">タイムスタンプ (Unix時刻)</td><td>timeStamp</td><td>long</td><td>Yes</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
+        <tr><td></td><td colspan="1">タイムスタンプ (日付)</td><td>timeStampString</td><td>string</td><td>Yes</td><td>タイムスタンプと同じタイムスタンプを「YYYYMMDDHHMMSS.sss+/-HHMM」の形式で返す。</td></tr>
     </tbody>
 </table>
 
@@ -77,11 +77,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -95,15 +95,15 @@ event
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">stress</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">lfhf</td><td>float</td><td>Yes</td><td>ターゲットデバイスによって測定されたLFHF値。</td></tr>
-        <tr><td></td><td colspan="1">timeStamp</td><td>long</td><td>Yes</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
-        <tr><td></td><td colspan="1">timeStampString</td><td>string</td><td>Yes</td><td>タイムスタンプと同じタイムスタンプを「YYYYMMDDHHMMSS.sss+/-HHMM」の形式で返す。</td></tr>
-        <tr><td colspan="2">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="2">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="2">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="2">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="2">ストレス情報</td><td>stress</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">LFHF値</td><td>lfhf</td><td>float</td><td>Yes</td><td>ターゲットデバイスによって測定されたLFHF値。</td></tr>
+        <tr><td></td><td colspan="1">タイムスタンプ (Unix時刻)</td><td>timeStamp</td><td>long</td><td>Yes</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
+        <tr><td></td><td colspan="1">タイムスタンプ (日付)</td><td>timeStampString</td><td>string</td><td>Yes</td><td>タイムスタンプと同じタイムスタンプを「YYYYMMDDHHMMSS.sss+/-HHMM」の形式で返す。</td></tr>
     </tbody>
 </table>
 
@@ -138,11 +138,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 

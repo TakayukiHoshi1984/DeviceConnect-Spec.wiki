@@ -47,23 +47,23 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="2">keywords</td><td>array(string)</td><td>No</td><td><b>キーワード</b><br>内容についての各種キーワードをstring配列で返す。</td></tr>
-        <tr><td colspan="2">creators</td><td>object</td><td>No</td><td><b>制作者情報</b><br></td></tr>
-        <tr><td></td><td colspan="1">creator</td><td>string</td><td>Yes</td><td><b>制作者名</b><br>制作を行った個人や法人の名称（楽曲のアーティスト名、動画の制作監督名、配給会社名など）。</td></tr>
-        <tr><td></td><td colspan="1">role</td><td>float</td><td>Yes</td><td><b>役割</b><br>制作者の役割。「Artist」アーティスト名。「Lyrics」作詞者名。「Composer」作曲者名。「Film distributer」映画配給会社名。※上記以外の文字列を自由に設定してもよい。※W3Cでは明確な定義が無い。</td></tr>
-        <tr><td colspan="2">description</td><td>string</td><td>No</td><td><b>説明文</b><br>内容についての説明。</td></tr>
-        <tr><td colspan="2">language</td><td>string</td><td>No</td><td><b>言語</b><br>言語。BCP47で定義されている文字列を設定する。(例)「ja」「en-us」。</td></tr>
-        <tr><td colspan="2">mimeType</td><td>string</td><td>No</td><td><b>MimeType</b><br>録画・録音する際のエンコードするMimeType。</td></tr>
-        <tr><td colspan="2">title</td><td>string</td><td>No</td><td><b>タイトル名</b><br>楽曲名や動画名等。</td></tr>
-        <tr><td colspan="2">type</td><td>string</td><td>No</td><td><b>タイプ名</b><br>タイトルの種別。「Music」（楽曲名）、「Movie」（動画名）など。</td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="2">duration</td><td>float</td><td>Yes</td><td><b>曲の長さ</b><br>秒単位。</td></tr>
-        <tr><td colspan="2">imageUri</td><td>string</td><td>No</td><td><b>画像URI</b><br>アルバムカバーや動画サムネイルなどの画像へのURI。</td></tr>
-        <tr><td colspan="2">genres</td><td>array(string)</td><td>No</td><td><b>ジャンル</b><br>ジャンルをstring配列で返す。</td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">MimeType</td><td>mimeType</td><td>string</td><td>No</td><td>録画・録音する際のエンコードするMimeType。</td></tr>
+        <tr><td colspan="2">タイトル名</td><td>title</td><td>string</td><td>No</td><td>楽曲名や動画名等。</td></tr>
+        <tr><td colspan="2">タイプ名</td><td>type</td><td>string</td><td>No</td><td>タイトルの種別。「Music」（楽曲名）、「Movie」（動画名）など。</td></tr>
+        <tr><td colspan="2">言語</td><td>language</td><td>string</td><td>No</td><td>言語。BCP47で定義されている文字列を設定する。(例)「ja」「en-us」。</td></tr>
+        <tr><td colspan="2">説明文</td><td>description</td><td>string</td><td>No</td><td>内容についての説明。</td></tr>
+        <tr><td colspan="2">画像URI</td><td>imageUri</td><td>string</td><td>No</td><td>アルバムカバーや動画サムネイルなどの画像へのURI。</td></tr>
+        <tr><td colspan="2">曲の長さ</td><td>duration</td><td>float</td><td>Yes</td><td>秒単位。</td></tr>
+        <tr><td colspan="2">制作者情報</td><td>creators</td><td>object</td><td>No</td><td></td></tr>
+        <tr><td></td><td colspan="1">制作者名</td><td>creator</td><td>string</td><td>Yes</td><td>制作を行った個人や法人の名称（楽曲のアーティスト名、動画の制作監督名、配給会社名など）。</td></tr>
+        <tr><td></td><td colspan="1">役割</td><td>role</td><td>float</td><td>Yes</td><td>制作者の役割。「Artist」アーティスト名。「Lyrics」作詞者名。「Composer」作曲者名。「Film distributer」映画配給会社名。※上記以外の文字列を自由に設定してもよい。※W3Cでは明確な定義が無い。</td></tr>
+        <tr><td colspan="2">キーワード</td><td>keywords</td><td>array(string)</td><td>No</td><td>内容についての各種キーワードをstring配列で返す。</td></tr>
+        <tr><td colspan="2">ジャンル</td><td>genres</td><td>array(string)</td><td>No</td><td>ジャンルをstring配列で返す。</td></tr>
     </tbody>
 </table>
 
@@ -113,11 +113,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -153,26 +153,26 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="3">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="3">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="3">count</td><td>integer</td><td>Yes</td><td><b>全検索結果の件数</b><br>全検索結果の件数。リクエストパラメータの offset および limit と併用して、検索結果のページングを実現する。</td></tr>
-        <tr><td colspan="3">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="3">media</td><td>array(object)</td><td>Yes</td><td><b>検索にヒットしたメディアの情報</b><br></td></tr>
-        <tr><td></td><td colspan="2">mediaId</td><td>string</td><td>Yes</td><td><b>メディアID</b><br>メディアを識別するID。</td></tr>
-        <tr><td></td><td colspan="2">mimeType</td><td>string</td><td>No</td><td><b>MimeType</b><br>録画・録音する際のエンコードするMimeType。</td></tr>
-        <tr><td></td><td colspan="2">title</td><td>string</td><td>No</td><td><b>タイトル名</b><br>楽曲名や動画名等。</td></tr>
-        <tr><td></td><td colspan="2">type</td><td>string</td><td>No</td><td><b>タイプ名</b><br>タイトルの種別。「Music」（楽曲名）、「Movie」（動画名）など。</td></tr>
-        <tr><td></td><td colspan="2">language</td><td>string</td><td>No</td><td><b>言語</b><br>言語。BCP47で定義されている文字列を設定する。(例)「ja」「en-us」。</td></tr>
-        <tr><td></td><td colspan="2">description</td><td>string</td><td>No</td><td><b>説明文</b><br>内容についての説明。</td></tr>
-        <tr><td></td><td colspan="2">imageUri</td><td>string</td><td>No</td><td><b>画像URI</b><br>アルバムカバーや動画サムネイルなどの画像へのURI。</td></tr>
-        <tr><td></td><td colspan="2">duration</td><td>float</td><td>No</td><td><b>曲の長さ</b><br>秒単位。</td></tr>
-        <tr><td></td><td colspan="2">creators</td><td>object</td><td>No</td><td><b>制作者情報</b><br></td></tr>
-        <tr><td></td><td></td><td colspan="1">creator</td><td>string</td><td>Yes</td><td><b>制作者名</b><br>制作を行った個人や法人の名称（楽曲のアーティスト名、動画の制作監督名、配給会社名など）。</td></tr>
-        <tr><td></td><td></td><td colspan="1">role</td><td>float</td><td>Yes</td><td><b>役割</b><br>制作者の役割。「Artist」アーティスト名。「Lyrics」作詞者名。「Composer」作曲者名。「Film distributer」映画配給会社名。※上記以外の文字列を自由に設定してもよい。※W3Cでは明確な定義が無い。</td></tr>
-        <tr><td></td><td colspan="2">keywords</td><td>array(string)</td><td>No</td><td><b>キーワード</b><br>内容についての各種キーワードをstring配列で返す。</td></tr>
-        <tr><td></td><td colspan="2">genres</td><td>array(string)</td><td>No</td><td><b>ジャンル</b><br>ジャンルをstring配列で返す。</td></tr>
-        <tr><td colspan="3">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="3">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="3">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="3">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="3">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="3">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="3">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="3">全検索結果の件数</td><td>count</td><td>integer</td><td>Yes</td><td>全検索結果の件数。リクエストパラメータの offset および limit と併用して、検索結果のページングを実現する。</td></tr>
+        <tr><td colspan="3">検索にヒットしたメディアの情報</td><td>media</td><td>array(object)</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="2">メディアID</td><td>mediaId</td><td>string</td><td>Yes</td><td>メディアを識別するID。</td></tr>
+        <tr><td></td><td colspan="2">MimeType</td><td>mimeType</td><td>string</td><td>No</td><td>録画・録音する際のエンコードするMimeType。</td></tr>
+        <tr><td></td><td colspan="2">タイトル名</td><td>title</td><td>string</td><td>No</td><td>楽曲名や動画名等。</td></tr>
+        <tr><td></td><td colspan="2">タイプ名</td><td>type</td><td>string</td><td>No</td><td>タイトルの種別。「Music」（楽曲名）、「Movie」（動画名）など。</td></tr>
+        <tr><td></td><td colspan="2">言語</td><td>language</td><td>string</td><td>No</td><td>言語。BCP47で定義されている文字列を設定する。(例)「ja」「en-us」。</td></tr>
+        <tr><td></td><td colspan="2">説明文</td><td>description</td><td>string</td><td>No</td><td>内容についての説明。</td></tr>
+        <tr><td></td><td colspan="2">画像URI</td><td>imageUri</td><td>string</td><td>No</td><td>アルバムカバーや動画サムネイルなどの画像へのURI。</td></tr>
+        <tr><td></td><td colspan="2">曲の長さ</td><td>duration</td><td>float</td><td>No</td><td>秒単位。</td></tr>
+        <tr><td></td><td colspan="2">制作者情報</td><td>creators</td><td>object</td><td>No</td><td></td></tr>
+        <tr><td></td><td></td><td colspan="1">制作者名</td><td>creator</td><td>string</td><td>Yes</td><td>制作を行った個人や法人の名称（楽曲のアーティスト名、動画の制作監督名、配給会社名など）。</td></tr>
+        <tr><td></td><td></td><td colspan="1">役割</td><td>role</td><td>float</td><td>Yes</td><td>制作者の役割。「Artist」アーティスト名。「Lyrics」作詞者名。「Composer」作曲者名。「Film distributer」映画配給会社名。※上記以外の文字列を自由に設定してもよい。※W3Cでは明確な定義が無い。</td></tr>
+        <tr><td></td><td colspan="2">キーワード</td><td>keywords</td><td>array(string)</td><td>No</td><td>内容についての各種キーワードをstring配列で返す。</td></tr>
+        <tr><td></td><td colspan="2">ジャンル</td><td>genres</td><td>array(string)</td><td>No</td><td>ジャンルをstring配列で返す。</td></tr>
     </tbody>
 </table>
 
@@ -258,12 +258,12 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">mute</td><td>boolean</td><td>Yes</td><td><b>ミュート状態</b><br>再生音量のミュート状態を表す。<br>true: ミュート有り<br>false: ミュート無し</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">ミュート状態</td><td>mute</td><td>boolean</td><td>Yes</td><td>再生音量のミュート状態を表す。<br>true: ミュート有り<br>false: ミュート無し</td></tr>
     </tbody>
 </table>
 
@@ -294,11 +294,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -328,11 +328,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -364,17 +364,17 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="2">mediaPlayer</td><td>object</td><td>Yes</td><td><b>Player情報</b><br></td></tr>
-        <tr><td></td><td colspan="1">status</td><td>string</td><td>Yes</td><td><b>状態</b><br>メディアプレイヤーの状態。<br>play : 再生<br>stop : 再生停止<br>mute : ミュート<br>unmute : ミュート解除<br>pause : 一時停止<br>resume : 一時停止解除<br>media : 再生コンテンツ変更<br>volume : 音量変更<br>complete : 再生完了</td></tr>
-        <tr><td></td><td colspan="1">mediaId</td><td>string</td><td>Yes</td><td><b>メディアID</b><br>メディアを識別するID。</td></tr>
-        <tr><td></td><td colspan="1">mimeType</td><td>string</td><td>No</td><td><b>MimeType</b><br>録画・録音が開始されたメディアのMimeType。このタイプで、動画、音声などを識別する。</td></tr>
-        <tr><td></td><td colspan="1">pos</td><td>string</td><td>No</td><td><b>再生位置</b><br>トラックの再生位置を秒単位で返す。</td></tr>
-        <tr><td></td><td colspan="1">volume</td><td>string</td><td>No</td><td><b>メディア再生音量</b><br>メディアの再生音量を0から1の割合で表す。<br>範囲 (0.0 <= volume <= 1.0)</td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">Player情報</td><td>mediaPlayer</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">状態</td><td>status</td><td>string</td><td>Yes</td><td>メディアプレイヤーの状態。<br>play : 再生<br>stop : 再生停止<br>mute : ミュート<br>unmute : ミュート解除<br>pause : 一時停止<br>resume : 一時停止解除<br>media : 再生コンテンツ変更<br>volume : 音量変更<br>complete : 再生完了</td></tr>
+        <tr><td></td><td colspan="1">メディアID</td><td>mediaId</td><td>string</td><td>Yes</td><td>メディアを識別するID。</td></tr>
+        <tr><td></td><td colspan="1">MimeType</td><td>mimeType</td><td>string</td><td>No</td><td>録画・録音が開始されたメディアのMimeType。このタイプで、動画、音声などを識別する。</td></tr>
+        <tr><td></td><td colspan="1">再生位置</td><td>pos</td><td>string</td><td>No</td><td>トラックの再生位置を秒単位で返す。</td></tr>
+        <tr><td></td><td colspan="1">メディア再生音量</td><td>volume</td><td>string</td><td>No</td><td>メディアの再生音量を0から1の割合で表す。<br>範囲 (0.0 <= volume <= 1.0)</td></tr>
     </tbody>
 </table>
 
@@ -414,11 +414,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -432,17 +432,17 @@ event
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">attribute</td><td>string</td><td>Yes</td><td><b>アトリビュート名</b><br></td></tr>
-        <tr><td colspan="2">serviceId</td><td>string</td><td>Yes</td><td><b>サービスID</b><br></td></tr>
-        <tr><td colspan="2">interface</td><td>string</td><td>Yes</td><td><b>インターフェース名</b><br></td></tr>
-        <tr><td colspan="2">mediaPlayer</td><td>object</td><td>Yes</td><td><b>Player情報</b><br></td></tr>
-        <tr><td></td><td colspan="1">status</td><td>string</td><td>Yes</td><td><b>状態</b><br>メディアプレイヤーの状態。<br>play : 再生<br>stop : 再生停止<br>mute : ミュート<br>unmute : ミュート解除<br>pause : 一時停止<br>resume : 一時停止解除<br>media : 再生コンテンツ変更<br>volume : 音量変更<br>complete : 再生完了</td></tr>
-        <tr><td></td><td colspan="1">mediaId</td><td>string</td><td>Yes</td><td><b>メディアID</b><br>メディアを識別するID。</td></tr>
-        <tr><td></td><td colspan="1">mimeType</td><td>string</td><td>No</td><td><b>MimeType</b><br>録画・録音が開始されたメディアのMimeType。このタイプで、動画、音声などを識別する。</td></tr>
-        <tr><td></td><td colspan="1">pos</td><td>string</td><td>No</td><td><b>再生位置</b><br>トラックの再生位置を秒単位で返す。</td></tr>
-        <tr><td></td><td colspan="1">volume</td><td>string</td><td>No</td><td><b>メディア再生音量</b><br>メディアの再生音量を0から1の割合で表す。<br>範囲 (0.0 <= volume <= 1.0)</td></tr>
-        <tr><td colspan="2">profile</td><td>string</td><td>Yes</td><td><b>プロファイル名</b><br></td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="2">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="2">Player情報</td><td>mediaPlayer</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">状態</td><td>status</td><td>string</td><td>Yes</td><td>メディアプレイヤーの状態。<br>play : 再生<br>stop : 再生停止<br>mute : ミュート<br>unmute : ミュート解除<br>pause : 一時停止<br>resume : 一時停止解除<br>media : 再生コンテンツ変更<br>volume : 音量変更<br>complete : 再生完了</td></tr>
+        <tr><td></td><td colspan="1">メディアID</td><td>mediaId</td><td>string</td><td>Yes</td><td>メディアを識別するID。</td></tr>
+        <tr><td></td><td colspan="1">MimeType</td><td>mimeType</td><td>string</td><td>No</td><td>録画・録音が開始されたメディアのMimeType。このタイプで、動画、音声などを識別する。</td></tr>
+        <tr><td></td><td colspan="1">再生位置</td><td>pos</td><td>string</td><td>No</td><td>トラックの再生位置を秒単位で返す。</td></tr>
+        <tr><td></td><td colspan="1">メディア再生音量</td><td>volume</td><td>string</td><td>No</td><td>メディアの再生音量を0から1の割合で表す。<br>範囲 (0.0 <= volume <= 1.0)</td></tr>
     </tbody>
 </table>
 
@@ -481,11 +481,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -517,11 +517,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -553,11 +553,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -589,12 +589,12 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
-        <tr><td colspan="1">status</td><td>string</td><td>Yes</td><td><b>再生状態</b><br>・play : 再生<br>・stop : 停止<br>・pause : 一時停止</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">再生状態</td><td>status</td><td>string</td><td>Yes</td><td>・play : 再生<br>・stop : 停止<br>・pause : 一時停止</td></tr>
     </tbody>
 </table>
 
@@ -627,11 +627,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -663,12 +663,12 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">pos</td><td>integer</td><td>Yes</td><td><b>再生位置</b><br>秒単位。最大値はMedia API（GET）やMediaList APIで取得できるパラメータ duration に相当する。<br>範囲(0 ≤ pos ≤ duration)</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">再生位置</td><td>pos</td><td>integer</td><td>Yes</td><td>秒単位。最大値はMedia API（GET）やMediaList APIで取得できるパラメータ duration に相当する。<br>範囲(0 ≤ pos ≤ duration)</td></tr>
     </tbody>
 </table>
 
@@ -702,11 +702,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -738,11 +738,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -774,12 +774,12 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">volume</td><td>float</td><td>Yes</td><td><b>設定したいメディア再生音量</b><br>メディアの再生音量を0から1の割合で表す。<br>範囲 (0.0 <= voleme <= 1.0)</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">設定したいメディア再生音量</td><td>volume</td><td>float</td><td>Yes</td><td>メディアの再生音量を0から1の割合で表す。<br>範囲 (0.0 <= voleme <= 1.0)</td></tr>
     </tbody>
 </table>
 
@@ -813,11 +813,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 

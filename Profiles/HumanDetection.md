@@ -48,17 +48,17 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
-        <tr><td colspan="2">bodyDetects</td><td>array(object)</td><td>Yes</td><td><b>人体検出リスト</b><br>検出された数分出現する。</td></tr>
-        <tr><td></td><td colspan="1">x</td><td>float</td><td>Yes</td><td><b>検出領域の中心X座標</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="1">y</td><td>float</td><td>Yes</td><td><b>検出領域の中心Y座標</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="1">width</td><td>float</td><td>No</td><td><b>検出領域のX方向の幅</b><br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="1">height</td><td>float</td><td>No</td><td><b>検出領域のY方向の幅</b><br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="1">confidence</td><td>float</td><td>Yes</td><td><b>解析の信頼度</b><br>0.0~1.0</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">人体検出リスト</td><td>bodyDetects</td><td>array(object)</td><td>Yes</td><td>検出された数分出現する。</td></tr>
+        <tr><td></td><td colspan="1">検出領域の中心X座標</td><td>x</td><td>float</td><td>Yes</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="1">検出領域の中心Y座標</td><td>y</td><td>float</td><td>Yes</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="1">検出領域のX方向の幅</td><td>width</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="1">検出領域のY方向の幅</td><td>height</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="1">解析の信頼度</td><td>confidence</td><td>float</td><td>Yes</td><td>0.0~1.0</td></tr>
     </tbody>
 </table>
 
@@ -116,11 +116,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -134,17 +134,17 @@ event
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="2">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="2">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
-        <tr><td colspan="2">bodyDetects</td><td>array(object)</td><td>Yes</td><td><b>人体検出リスト</b><br>検出された数分出現する。</td></tr>
-        <tr><td></td><td colspan="1">x</td><td>float</td><td>Yes</td><td><b>検出領域の中心X座標</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="1">y</td><td>float</td><td>Yes</td><td><b>検出領域の中心Y座標</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="1">width</td><td>float</td><td>No</td><td><b>検出領域のX方向の幅</b><br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="1">height</td><td>float</td><td>No</td><td><b>検出領域のY方向の幅</b><br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="1">confidence</td><td>float</td><td>Yes</td><td><b>解析の信頼度</b><br>0.0~1.0</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="2">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="2">人体検出リスト</td><td>bodyDetects</td><td>array(object)</td><td>Yes</td><td>検出された数分出現する。</td></tr>
+        <tr><td></td><td colspan="1">検出領域の中心X座標</td><td>x</td><td>float</td><td>Yes</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="1">検出領域の中心Y座標</td><td>y</td><td>float</td><td>Yes</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="1">検出領域のX方向の幅</td><td>width</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="1">検出領域のY方向の幅</td><td>height</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="1">解析の信頼度</td><td>confidence</td><td>float</td><td>Yes</td><td>0.0~1.0</td></tr>
     </tbody>
 </table>
 
@@ -195,11 +195,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -231,13 +231,13 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="2">humanDetect</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">exist</td><td>boolean</td><td>Yes</td><td><b>人が検出されたかどうかのフラグ。</b><br>検出された : true<br>検出されない : false</td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">人検出情報</td><td>humanDetect</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">人検出フラグ</td><td>exist</td><td>boolean</td><td>Yes</td><td>検出された : true<br>検出されない : false</td></tr>
     </tbody>
 </table>
 
@@ -273,11 +273,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -291,13 +291,13 @@ event
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="2">humanDetect</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">exist</td><td>boolean</td><td>Yes</td><td><b>人が検出されたかどうかのフラグ。</b><br>検出された : true<br>検出されない : false</td></tr>
-        <tr><td colspan="2">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="2">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="2">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="2">人検出情報</td><td>humanDetect</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">人検出フラグ</td><td>exist</td><td>boolean</td><td>Yes</td><td>検出された : true<br>検出されない : false</td></tr>
     </tbody>
 </table>
 
@@ -332,11 +332,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -383,56 +383,56 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="3">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="3">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="3">faceDetects</td><td>array(object)</td><td>Yes</td><td><b>顔検出リスト</b><br>検出された数分出現する。</td></tr>
-        <tr><td></td><td colspan="2">eyePoints</td><td>object</td><td>No</td><td></td></tr>
-        <tr><td></td><td></td><td colspan="1">leftEyeX</td><td>float</td><td>No</td><td><b>左目の中心座標(x)</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">leftEyeY</td><td>float</td><td>No</td><td><b>左目の中心座標(y)</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">leftEyeWidth</td><td>float</td><td>No</td><td><b>左目の領域幅(w)</b><br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">leftEyeHeight</td><td>float</td><td>No</td><td><b>左目の領域幅(h)</b><br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">rightEyeX</td><td>float</td><td>No</td><td><b>右目の中心座標(x)</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">rightEyeY</td><td>float</td><td>No</td><td><b>右目の中心座標(y)</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">rightEyeWidth</td><td>float</td><td>No</td><td><b>右目の領域幅(w)</b><br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">rightEyeHeight</td><td>float</td><td>No</td><td><b>右目の領域幅(h)</b><br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">confidence</td><td>float</td><td>No</td><td><b>解析の信頼度</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="2">nosePoints</td><td>object</td><td>No</td><td></td></tr>
-        <tr><td></td><td></td><td colspan="1">noseX</td><td>float</td><td>No</td><td><b>鼻の中心座標(x)</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">noseY</td><td>float</td><td>No</td><td><b>鼻の中心座標(y)</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">noseWidth</td><td>float</td><td>No</td><td><b>鼻の領域幅(w)</b><br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">noseHeight</td><td>float</td><td>No</td><td><b>鼻の領域幅(h)</b><br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">confidence</td><td>float</td><td>No</td><td><b>解析の信頼度</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="2">mouthPoints</td><td>object</td><td>No</td><td></td></tr>
-        <tr><td></td><td></td><td colspan="1">mouthX</td><td>float</td><td>No</td><td><b>口の中心座標(x)</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">mouthY</td><td>float</td><td>No</td><td><b>口の中心座標(y)</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">mouthWidth</td><td>float</td><td>No</td><td><b>口の領域幅(w)</b><br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">mouthHeight</td><td>float</td><td>No</td><td><b>口の領域幅(h)</b><br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">confidence</td><td>float</td><td>No</td><td><b>解析の信頼度</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="2">blinkResults</td><td>object</td><td>No</td><td></td></tr>
-        <tr><td></td><td></td><td colspan="1">leftEye</td><td>float</td><td>No</td><td><b>目つむり度合(左)</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">rightEye</td><td>float</td><td>No</td><td><b>目つむり度合(右)</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">confidence</td><td>float</td><td>No</td><td><b>解析の信頼度</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="2">ageResults</td><td>object</td><td>No</td><td></td></tr>
-        <tr><td></td><td></td><td colspan="1">age</td><td>integer</td><td>No</td><td><b>年齢</b><br></td></tr>
-        <tr><td></td><td></td><td colspan="1">confidence</td><td>float</td><td>No</td><td><b>解析の信頼度</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="2">genderResults</td><td>object</td><td>No</td><td></td></tr>
-        <tr><td></td><td></td><td colspan="1">gender</td><td>string</td><td>No</td><td><b>性別</b><br>male : 男性<br>female : 女性</td></tr>
-        <tr><td></td><td></td><td colspan="1">confidence</td><td>float</td><td>No</td><td><b>解析の信頼度</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="2">faceDirectionResults</td><td>object</td><td>No</td><td></td></tr>
-        <tr><td></td><td></td><td colspan="1">yaw</td><td>integer</td><td>No</td><td><b>左右方向角度</b><br>-180~180[degree]</td></tr>
-        <tr><td></td><td></td><td colspan="1">pitch</td><td>integer</td><td>No</td><td><b>上下方向角度</b><br>-180~180[degree]</td></tr>
-        <tr><td></td><td></td><td colspan="1">roll</td><td>integer</td><td>No</td><td><b>顔傾き角度</b><br>-180~180[degree]</td></tr>
-        <tr><td></td><td></td><td colspan="1">confidence</td><td>float</td><td>No</td><td><b>解析の信頼度</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="2">gazeResults</td><td>object</td><td>No</td><td></td></tr>
-        <tr><td></td><td></td><td colspan="1">gazeLR</td><td>integer</td><td>No</td><td><b>左右角度</b><br>-90~90[degree]</td></tr>
-        <tr><td></td><td></td><td colspan="1">gateUD</td><td>integer</td><td>No</td><td><b>上下角度</b><br>-90~90[degree]</td></tr>
-        <tr><td></td><td></td><td colspan="1">confidence</td><td>float</td><td>No</td><td><b>解析の信頼度</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="2">expressionResults</td><td>object</td><td>No</td><td></td></tr>
-        <tr><td></td><td></td><td colspan="1">expression</td><td>string</td><td>No</td><td><b>左右角度</b><br>unknown : 無表情<br>smile : 笑 い/喜び<br>surprise : 驚き<br>mad : 怒り<br>sad : 悲しみ</td></tr>
-        <tr><td></td><td></td><td colspan="1">confidence</td><td>float</td><td>No</td><td><b>解析の信頼度</b><br>0.0~1.0</td></tr>
-        <tr><td colspan="3">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="3">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="3">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="3">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="3">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="3">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="3">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="3">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="3">顔検出リスト</td><td>faceDetects</td><td>array(object)</td><td>Yes</td><td>検出された数分出現する。</td></tr>
+        <tr><td></td><td colspan="2">目検出情報</td><td>eyePoints</td><td>object</td><td>No</td><td></td></tr>
+        <tr><td></td><td></td><td colspan="1">左目の中心座標(x)</td><td>leftEyeX</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">左目の中心座標(y)</td><td>leftEyeY</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">左目の領域幅(w)</td><td>leftEyeWidth</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">左目の領域幅(h)</td><td>leftEyeHeight</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">右目の中心座標(x)</td><td>rightEyeX</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">右目の中心座標(y)</td><td>rightEyeY</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">右目の領域幅(w)</td><td>rightEyeWidth</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">右目の領域幅(h)</td><td>rightEyeHeight</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">解析の信頼度</td><td>confidence</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="2">鼻検出情報</td><td>nosePoints</td><td>object</td><td>No</td><td></td></tr>
+        <tr><td></td><td></td><td colspan="1">鼻の中心座標(x)</td><td>noseX</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">鼻の中心座標(y)</td><td>noseY</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">鼻の領域幅(w)</td><td>noseWidth</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">鼻の領域幅(h)</td><td>noseHeight</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">解析の信頼度</td><td>confidence</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="2">口検出情報</td><td>mouthPoints</td><td>object</td><td>No</td><td></td></tr>
+        <tr><td></td><td></td><td colspan="1">口の中心座標(x)</td><td>mouthX</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">口の中心座標(y)</td><td>mouthY</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">口の領域幅(w)</td><td>mouthWidth</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">口の領域幅(h)</td><td>mouthHeight</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">解析の信頼度</td><td>confidence</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="2">まばたき検出情報</td><td>blinkResults</td><td>object</td><td>No</td><td></td></tr>
+        <tr><td></td><td></td><td colspan="1">目つむり度合(左)</td><td>leftEye</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">目つむり度合(右)</td><td>rightEye</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">解析の信頼度</td><td>confidence</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="2">年齢判定結果</td><td>ageResults</td><td>object</td><td>No</td><td></td></tr>
+        <tr><td></td><td></td><td colspan="1">年齢</td><td>age</td><td>integer</td><td>No</td><td></td></tr>
+        <tr><td></td><td></td><td colspan="1">解析の信頼度</td><td>confidence</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="2">性別判定結果</td><td>genderResults</td><td>object</td><td>No</td><td></td></tr>
+        <tr><td></td><td></td><td colspan="1">性別</td><td>gender</td><td>string</td><td>No</td><td>male : 男性<br>female : 女性</td></tr>
+        <tr><td></td><td></td><td colspan="1">解析の信頼度</td><td>confidence</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="2">顔の向き判定結果</td><td>faceDirectionResults</td><td>object</td><td>No</td><td></td></tr>
+        <tr><td></td><td></td><td colspan="1">左右方向角度</td><td>yaw</td><td>integer</td><td>No</td><td>-180~180[degree]</td></tr>
+        <tr><td></td><td></td><td colspan="1">上下方向角度</td><td>pitch</td><td>integer</td><td>No</td><td>-180~180[degree]</td></tr>
+        <tr><td></td><td></td><td colspan="1">顔傾き角度</td><td>roll</td><td>integer</td><td>No</td><td>-180~180[degree]</td></tr>
+        <tr><td></td><td></td><td colspan="1">解析の信頼度</td><td>confidence</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="2">目の向き判定結果</td><td>gazeResults</td><td>object</td><td>No</td><td></td></tr>
+        <tr><td></td><td></td><td colspan="1">左右角度</td><td>gazeLR</td><td>integer</td><td>No</td><td>-90~90[degree]</td></tr>
+        <tr><td></td><td></td><td colspan="1">上下角度</td><td>gateUD</td><td>integer</td><td>No</td><td>-90~90[degree]</td></tr>
+        <tr><td></td><td></td><td colspan="1">解析の信頼度</td><td>confidence</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="2">表情判定結果</td><td>expressionResults</td><td>object</td><td>No</td><td></td></tr>
+        <tr><td></td><td></td><td colspan="1">左右角度</td><td>expression</td><td>string</td><td>No</td><td>unknown : 無表情<br>smile : 笑 い/喜び<br>surprise : 驚き<br>mad : 怒り<br>sad : 悲しみ</td></tr>
+        <tr><td></td><td></td><td colspan="1">解析の信頼度</td><td>confidence</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
     </tbody>
 </table>
 
@@ -494,11 +494,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -512,56 +512,56 @@ event
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="3">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="3">faceDetects</td><td>array(object)</td><td>Yes</td><td><b>顔検出リスト</b><br>検出された数分出現する。</td></tr>
-        <tr><td></td><td colspan="2">eyePoints</td><td>object</td><td>No</td><td></td></tr>
-        <tr><td></td><td></td><td colspan="1">leftEyeX</td><td>float</td><td>No</td><td><b>左目の中心座標(x)</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">leftEyeY</td><td>float</td><td>No</td><td><b>左目の中心座標(y)</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">leftEyeWidth</td><td>float</td><td>No</td><td><b>左目の領域幅(w)</b><br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">leftEyeHeight</td><td>float</td><td>No</td><td><b>左目の領域幅(h)</b><br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">rightEyeX</td><td>float</td><td>No</td><td><b>右目の中心座標(x)</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">rightEyeY</td><td>float</td><td>No</td><td><b>右目の中心座標(y)</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">rightEyeWidth</td><td>float</td><td>No</td><td><b>右目の領域幅(w)</b><br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">rightEyeHeight</td><td>float</td><td>No</td><td><b>右目の領域幅(h)</b><br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">confidence</td><td>float</td><td>No</td><td><b>解析の信頼度</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="2">nosePoints</td><td>object</td><td>No</td><td></td></tr>
-        <tr><td></td><td></td><td colspan="1">noseX</td><td>float</td><td>No</td><td><b>鼻の中心座標(x)</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">noseY</td><td>float</td><td>No</td><td><b>鼻の中心座標(y)</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">noseWidth</td><td>float</td><td>No</td><td><b>鼻の領域幅(w)</b><br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">noseHeight</td><td>float</td><td>No</td><td><b>鼻の領域幅(h)</b><br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">confidence</td><td>float</td><td>No</td><td><b>解析の信頼度</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="2">mouthPoints</td><td>object</td><td>No</td><td></td></tr>
-        <tr><td></td><td></td><td colspan="1">mouthX</td><td>float</td><td>No</td><td><b>口の中心座標(x)</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">mouthY</td><td>float</td><td>No</td><td><b>口の中心座標(y)</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">mouthWidth</td><td>float</td><td>No</td><td><b>口の領域幅(w)</b><br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">mouthHeight</td><td>float</td><td>No</td><td><b>口の領域幅(h)</b><br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">confidence</td><td>float</td><td>No</td><td><b>解析の信頼度</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="2">blinkResults</td><td>object</td><td>No</td><td></td></tr>
-        <tr><td></td><td></td><td colspan="1">leftEye</td><td>float</td><td>No</td><td><b>目つむり度合(左)</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">rightEye</td><td>float</td><td>No</td><td><b>目つむり度合(右)</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td></td><td colspan="1">confidence</td><td>float</td><td>No</td><td><b>解析の信頼度</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="2">ageResults</td><td>object</td><td>No</td><td></td></tr>
-        <tr><td></td><td></td><td colspan="1">age</td><td>integer</td><td>No</td><td><b>年齢</b><br></td></tr>
-        <tr><td></td><td></td><td colspan="1">confidence</td><td>float</td><td>No</td><td><b>解析の信頼度</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="2">genderResults</td><td>object</td><td>No</td><td></td></tr>
-        <tr><td></td><td></td><td colspan="1">gender</td><td>string</td><td>No</td><td><b>性別</b><br>male : 男性<br>female : 女性</td></tr>
-        <tr><td></td><td></td><td colspan="1">confidence</td><td>float</td><td>No</td><td><b>解析の信頼度</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="2">faceDirectionResults</td><td>object</td><td>No</td><td></td></tr>
-        <tr><td></td><td></td><td colspan="1">yaw</td><td>integer</td><td>No</td><td><b>左右方向角度</b><br>-180~180[degree]</td></tr>
-        <tr><td></td><td></td><td colspan="1">pitch</td><td>integer</td><td>No</td><td><b>上下方向角度</b><br>-180~180[degree]</td></tr>
-        <tr><td></td><td></td><td colspan="1">roll</td><td>integer</td><td>No</td><td><b>顔傾き角度</b><br>-180~180[degree]</td></tr>
-        <tr><td></td><td></td><td colspan="1">confidence</td><td>float</td><td>No</td><td><b>解析の信頼度</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="2">gazeResults</td><td>object</td><td>No</td><td></td></tr>
-        <tr><td></td><td></td><td colspan="1">gazeLR</td><td>integer</td><td>No</td><td><b>左右角度</b><br>-90~90[degree]</td></tr>
-        <tr><td></td><td></td><td colspan="1">gateUD</td><td>integer</td><td>No</td><td><b>上下角度</b><br>-90~90[degree]</td></tr>
-        <tr><td></td><td></td><td colspan="1">confidence</td><td>float</td><td>No</td><td><b>解析の信頼度</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="2">expressionResults</td><td>object</td><td>No</td><td></td></tr>
-        <tr><td></td><td></td><td colspan="1">expression</td><td>string</td><td>No</td><td><b>左右角度</b><br>unknown : 無表情<br>smile : 笑 い/喜び<br>surprise : 驚き<br>mad : 怒り<br>sad : 悲しみ</td></tr>
-        <tr><td></td><td></td><td colspan="1">confidence</td><td>float</td><td>No</td><td><b>解析の信頼度</b><br>0.0~1.0</td></tr>
-        <tr><td colspan="3">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="3">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="3">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="3">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><th colspan="3">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="3">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="3">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="3">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="3">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="3">顔検出リスト</td><td>faceDetects</td><td>array(object)</td><td>Yes</td><td>検出された数分出現する。</td></tr>
+        <tr><td></td><td colspan="2">目検出情報</td><td>eyePoints</td><td>object</td><td>No</td><td></td></tr>
+        <tr><td></td><td></td><td colspan="1">左目の中心座標(x)</td><td>leftEyeX</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">左目の中心座標(y)</td><td>leftEyeY</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">左目の領域幅(w)</td><td>leftEyeWidth</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">左目の領域幅(h)</td><td>leftEyeHeight</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">右目の中心座標(x)</td><td>rightEyeX</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">右目の中心座標(y)</td><td>rightEyeY</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">右目の領域幅(w)</td><td>rightEyeWidth</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">右目の領域幅(h)</td><td>rightEyeHeight</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">解析の信頼度</td><td>confidence</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="2">鼻検出情報</td><td>nosePoints</td><td>object</td><td>No</td><td></td></tr>
+        <tr><td></td><td></td><td colspan="1">鼻の中心座標(x)</td><td>noseX</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">鼻の中心座標(y)</td><td>noseY</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">鼻の領域幅(w)</td><td>noseWidth</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">鼻の領域幅(h)</td><td>noseHeight</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">解析の信頼度</td><td>confidence</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="2">口検出情報</td><td>mouthPoints</td><td>object</td><td>No</td><td></td></tr>
+        <tr><td></td><td></td><td colspan="1">口の中心座標(x)</td><td>mouthX</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">口の中心座標(y)</td><td>mouthY</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">口の領域幅(w)</td><td>mouthWidth</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">口の領域幅(h)</td><td>mouthHeight</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">解析の信頼度</td><td>confidence</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="2">まばたき検出情報</td><td>blinkResults</td><td>object</td><td>No</td><td></td></tr>
+        <tr><td></td><td></td><td colspan="1">目つむり度合(左)</td><td>leftEye</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">目つむり度合(右)</td><td>rightEye</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td></td><td colspan="1">解析の信頼度</td><td>confidence</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="2">年齢判定結果</td><td>ageResults</td><td>object</td><td>No</td><td></td></tr>
+        <tr><td></td><td></td><td colspan="1">年齢</td><td>age</td><td>integer</td><td>No</td><td></td></tr>
+        <tr><td></td><td></td><td colspan="1">解析の信頼度</td><td>confidence</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="2">性別判定結果</td><td>genderResults</td><td>object</td><td>No</td><td></td></tr>
+        <tr><td></td><td></td><td colspan="1">性別</td><td>gender</td><td>string</td><td>No</td><td>male : 男性<br>female : 女性</td></tr>
+        <tr><td></td><td></td><td colspan="1">解析の信頼度</td><td>confidence</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="2">顔の向き判定結果</td><td>faceDirectionResults</td><td>object</td><td>No</td><td></td></tr>
+        <tr><td></td><td></td><td colspan="1">左右方向角度</td><td>yaw</td><td>integer</td><td>No</td><td>-180~180[degree]</td></tr>
+        <tr><td></td><td></td><td colspan="1">上下方向角度</td><td>pitch</td><td>integer</td><td>No</td><td>-180~180[degree]</td></tr>
+        <tr><td></td><td></td><td colspan="1">顔傾き角度</td><td>roll</td><td>integer</td><td>No</td><td>-180~180[degree]</td></tr>
+        <tr><td></td><td></td><td colspan="1">解析の信頼度</td><td>confidence</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="2">目の向き判定結果</td><td>gazeResults</td><td>object</td><td>No</td><td></td></tr>
+        <tr><td></td><td></td><td colspan="1">左右角度</td><td>gazeLR</td><td>integer</td><td>No</td><td>-90~90[degree]</td></tr>
+        <tr><td></td><td></td><td colspan="1">上下角度</td><td>gateUD</td><td>integer</td><td>No</td><td>-90~90[degree]</td></tr>
+        <tr><td></td><td></td><td colspan="1">解析の信頼度</td><td>confidence</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="2">表情判定結果</td><td>expressionResults</td><td>object</td><td>No</td><td></td></tr>
+        <tr><td></td><td></td><td colspan="1">左右角度</td><td>expression</td><td>string</td><td>No</td><td>unknown : 無表情<br>smile : 笑 い/喜び<br>surprise : 驚き<br>mad : 怒り<br>sad : 悲しみ</td></tr>
+        <tr><td></td><td></td><td colspan="1">解析の信頼度</td><td>confidence</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
     </tbody>
 </table>
 
@@ -607,11 +607,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -649,17 +649,17 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="2">handDetects</td><td>array(object)</td><td>Yes</td><td><b>手検出リスト</b><br>検出された数分出現する。</td></tr>
-        <tr><td></td><td colspan="1">x</td><td>float</td><td>Yes</td><td><b>検出領域の中心X座標</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="1">y</td><td>float</td><td>Yes</td><td><b>検出領域の中心Y座標</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="1">width</td><td>float</td><td>No</td><td><b>検出領域のX方向の幅</b><br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="1">height</td><td>float</td><td>No</td><td><b>検出領域のY方向の幅</b><br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="1">confidence</td><td>float</td><td>Yes</td><td><b>解析の信頼度</b><br>0.0~1.0</td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">手検出リスト</td><td>handDetects</td><td>array(object)</td><td>Yes</td><td>検出された数分出現する。</td></tr>
+        <tr><td></td><td colspan="1">検出領域の中心X座標</td><td>x</td><td>float</td><td>Yes</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="1">検出領域の中心Y座標</td><td>y</td><td>float</td><td>Yes</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="1">検出領域のX方向の幅</td><td>width</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="1">検出領域のY方向の幅</td><td>height</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="1">解析の信頼度</td><td>confidence</td><td>float</td><td>Yes</td><td>0.0~1.0</td></tr>
     </tbody>
 </table>
 
@@ -705,11 +705,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -723,17 +723,17 @@ event
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="2">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="2">handDetects</td><td>array(object)</td><td>Yes</td><td><b>手検出リスト</b><br>検出された数分出現する。</td></tr>
-        <tr><td></td><td colspan="1">x</td><td>float</td><td>Yes</td><td><b>検出領域の中心X座標</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="1">y</td><td>float</td><td>Yes</td><td><b>検出領域の中心Y座標</b><br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="1">width</td><td>float</td><td>No</td><td><b>検出領域のX方向の幅</b><br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="1">height</td><td>float</td><td>No</td><td><b>検出領域のY方向の幅</b><br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
-        <tr><td></td><td colspan="1">confidence</td><td>float</td><td>Yes</td><td><b>解析の信頼度</b><br>0.0~1.0</td></tr>
-        <tr><td colspan="2">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="2">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="2">手検出リスト</td><td>handDetects</td><td>array(object)</td><td>Yes</td><td>検出された数分出現する。</td></tr>
+        <tr><td></td><td colspan="1">検出領域の中心X座標</td><td>x</td><td>float</td><td>Yes</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="1">検出領域の中心Y座標</td><td>y</td><td>float</td><td>Yes</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="1">検出領域のX方向の幅</td><td>width</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="1">検出領域のY方向の幅</td><td>height</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="1">解析の信頼度</td><td>confidence</td><td>float</td><td>Yes</td><td>0.0~1.0</td></tr>
     </tbody>
 </table>
 
@@ -772,11 +772,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 

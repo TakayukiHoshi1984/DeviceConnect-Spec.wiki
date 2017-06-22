@@ -33,25 +33,25 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="3">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="3">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="3">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="3">orientation</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="2">interval</td><td>long</td><td>Yes</td><td><b>インターバル</b><br>インターバル (単位: ミリ秒)</td></tr>
-        <tr><td></td><td colspan="2">acceleration</td><td>object</td><td>No</td><td><b>加速度</b><br>加速度のオブジェクト。</td></tr>
-        <tr><td></td><td></td><td colspan="1">x</td><td>float</td><td>Yes</td><td><b>x軸成分</b><br>x軸方向への加速度（m/s2）。</td></tr>
-        <tr><td></td><td></td><td colspan="1">y</td><td>float</td><td>Yes</td><td><b>y軸成分</b><br>y軸方向への加速度（m/s2）。</td></tr>
-        <tr><td></td><td></td><td colspan="1">z</td><td>float</td><td>Yes</td><td><b>z軸成分</b><br>z軸方向への加速度（m/s2）。</td></tr>
-        <tr><td></td><td colspan="2">accelerationIncludingGravity</td><td>object</td><td>No</td><td><b>重力込みの加速度</b><br>重力込みの加速度のオブジェクト。</td></tr>
-        <tr><td></td><td></td><td colspan="1">x</td><td>float</td><td>Yes</td><td><b>x軸成分</b><br>x軸方向への重力込みの加速度（m/s2）。</td></tr>
-        <tr><td></td><td></td><td colspan="1">y</td><td>float</td><td>Yes</td><td><b>y軸成分</b><br>y軸方向への重力込みの加速度（m/s2）。</td></tr>
-        <tr><td></td><td></td><td colspan="1">z</td><td>float</td><td>Yes</td><td><b>z軸成分</b><br>z軸方向への重力込みの加速度（m/s2）。</td></tr>
-        <tr><td></td><td colspan="2">rotationRate</td><td>object</td><td>No</td><td><b>角速度</b><br>角速度のオブジェクト。</td></tr>
-        <tr><td></td><td></td><td colspan="1">alpha</td><td>float</td><td>Yes</td><td><b>z軸回り成分</b><br>z軸回りの角速度(degree/s)。</td></tr>
-        <tr><td></td><td></td><td colspan="1">beta</td><td>float</td><td>Yes</td><td><b>x軸回り成分</b><br>x軸回りの角速度(degree/s)。</td></tr>
-        <tr><td></td><td></td><td colspan="1">gamma</td><td>float</td><td>Yes</td><td><b>y軸回り成分</b><br>y軸回りの角速度(degree/s)。</td></tr>
-        <tr><td colspan="3">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="3">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="3">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="3">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="3">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="3">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="3">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="3">デバイスの向き</td><td>orientation</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="2">インターバル</td><td>interval</td><td>long</td><td>Yes</td><td>インターバル (単位: ミリ秒)</td></tr>
+        <tr><td></td><td colspan="2">加速度</td><td>acceleration</td><td>object</td><td>No</td><td>加速度のオブジェクト。</td></tr>
+        <tr><td></td><td></td><td colspan="1">x軸成分</td><td>x</td><td>float</td><td>Yes</td><td>x軸方向への加速度（m/s2）。</td></tr>
+        <tr><td></td><td></td><td colspan="1">y軸成分</td><td>y</td><td>float</td><td>Yes</td><td>y軸方向への加速度（m/s2）。</td></tr>
+        <tr><td></td><td></td><td colspan="1">z軸成分</td><td>z</td><td>float</td><td>Yes</td><td>z軸方向への加速度（m/s2）。</td></tr>
+        <tr><td></td><td colspan="2">重力込みの加速度</td><td>accelerationIncludingGravity</td><td>object</td><td>No</td><td>重力込みの加速度のオブジェクト。</td></tr>
+        <tr><td></td><td></td><td colspan="1">x軸成分</td><td>x</td><td>float</td><td>Yes</td><td>x軸方向への重力込みの加速度（m/s2）。</td></tr>
+        <tr><td></td><td></td><td colspan="1">y軸成分</td><td>y</td><td>float</td><td>Yes</td><td>y軸方向への重力込みの加速度（m/s2）。</td></tr>
+        <tr><td></td><td></td><td colspan="1">z軸成分</td><td>z</td><td>float</td><td>Yes</td><td>z軸方向への重力込みの加速度（m/s2）。</td></tr>
+        <tr><td></td><td colspan="2">角速度</td><td>rotationRate</td><td>object</td><td>No</td><td>角速度のオブジェクト。</td></tr>
+        <tr><td></td><td></td><td colspan="1">z軸回り成分</td><td>alpha</td><td>float</td><td>Yes</td><td>z軸回りの角速度(degree/s)。</td></tr>
+        <tr><td></td><td></td><td colspan="1">x軸回り成分</td><td>beta</td><td>float</td><td>Yes</td><td>x軸回りの角速度(degree/s)。</td></tr>
+        <tr><td></td><td></td><td colspan="1">y軸回り成分</td><td>gamma</td><td>float</td><td>Yes</td><td>y軸回りの角速度(degree/s)。</td></tr>
     </tbody>
 </table>
 
@@ -102,11 +102,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -120,25 +120,25 @@ event
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="3">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="3">orientation</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="2">interval</td><td>long</td><td>Yes</td><td><b>インターバル</b><br>インターバル (単位: ミリ秒)</td></tr>
-        <tr><td></td><td colspan="2">acceleration</td><td>object</td><td>No</td><td><b>加速度</b><br>加速度のオブジェクト。</td></tr>
-        <tr><td></td><td></td><td colspan="1">x</td><td>float</td><td>Yes</td><td><b>x軸成分</b><br>x軸方向への加速度（m/s2）。</td></tr>
-        <tr><td></td><td></td><td colspan="1">y</td><td>float</td><td>Yes</td><td><b>y軸成分</b><br>y軸方向への加速度（m/s2）。</td></tr>
-        <tr><td></td><td></td><td colspan="1">z</td><td>float</td><td>Yes</td><td><b>z軸成分</b><br>z軸方向への加速度（m/s2）。</td></tr>
-        <tr><td></td><td colspan="2">accelerationIncludingGravity</td><td>object</td><td>No</td><td><b>重力込みの加速度</b><br>重力込みの加速度のオブジェクト。</td></tr>
-        <tr><td></td><td></td><td colspan="1">x</td><td>float</td><td>Yes</td><td><b>x軸成分</b><br>x軸方向への重力込みの加速度（m/s2）。</td></tr>
-        <tr><td></td><td></td><td colspan="1">y</td><td>float</td><td>Yes</td><td><b>y軸成分</b><br>y軸方向への重力込みの加速度（m/s2）。</td></tr>
-        <tr><td></td><td></td><td colspan="1">z</td><td>float</td><td>Yes</td><td><b>z軸成分</b><br>z軸方向への重力込みの加速度（m/s2）。</td></tr>
-        <tr><td></td><td colspan="2">rotationRate</td><td>object</td><td>No</td><td><b>角速度</b><br>角速度のオブジェクト。</td></tr>
-        <tr><td></td><td></td><td colspan="1">alpha</td><td>float</td><td>Yes</td><td><b>z軸回り成分</b><br>z軸回りの角速度(degree/s)。</td></tr>
-        <tr><td></td><td></td><td colspan="1">beta</td><td>float</td><td>Yes</td><td><b>x軸回り成分</b><br>x軸回りの角速度(degree/s)。</td></tr>
-        <tr><td></td><td></td><td colspan="1">gamma</td><td>float</td><td>Yes</td><td><b>y軸回り成分</b><br>y軸回りの角速度(degree/s)。</td></tr>
-        <tr><td colspan="3">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="3">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="3">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="3">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><th colspan="3">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="3">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="3">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="3">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="3">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="3">デバイスの向き</td><td>orientation</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="2">インターバル</td><td>interval</td><td>long</td><td>Yes</td><td>インターバル (単位: ミリ秒)</td></tr>
+        <tr><td></td><td colspan="2">加速度</td><td>acceleration</td><td>object</td><td>No</td><td>加速度のオブジェクト。</td></tr>
+        <tr><td></td><td></td><td colspan="1">x軸成分</td><td>x</td><td>float</td><td>Yes</td><td>x軸方向への加速度（m/s2）。</td></tr>
+        <tr><td></td><td></td><td colspan="1">y軸成分</td><td>y</td><td>float</td><td>Yes</td><td>y軸方向への加速度（m/s2）。</td></tr>
+        <tr><td></td><td></td><td colspan="1">z軸成分</td><td>z</td><td>float</td><td>Yes</td><td>z軸方向への加速度（m/s2）。</td></tr>
+        <tr><td></td><td colspan="2">重力込みの加速度</td><td>accelerationIncludingGravity</td><td>object</td><td>No</td><td>重力込みの加速度のオブジェクト。</td></tr>
+        <tr><td></td><td></td><td colspan="1">x軸成分</td><td>x</td><td>float</td><td>Yes</td><td>x軸方向への重力込みの加速度（m/s2）。</td></tr>
+        <tr><td></td><td></td><td colspan="1">y軸成分</td><td>y</td><td>float</td><td>Yes</td><td>y軸方向への重力込みの加速度（m/s2）。</td></tr>
+        <tr><td></td><td></td><td colspan="1">z軸成分</td><td>z</td><td>float</td><td>Yes</td><td>z軸方向への重力込みの加速度（m/s2）。</td></tr>
+        <tr><td></td><td colspan="2">角速度</td><td>rotationRate</td><td>object</td><td>No</td><td>角速度のオブジェクト。</td></tr>
+        <tr><td></td><td></td><td colspan="1">z軸回り成分</td><td>alpha</td><td>float</td><td>Yes</td><td>z軸回りの角速度(degree/s)。</td></tr>
+        <tr><td></td><td></td><td colspan="1">x軸回り成分</td><td>beta</td><td>float</td><td>Yes</td><td>x軸回りの角速度(degree/s)。</td></tr>
+        <tr><td></td><td></td><td colspan="1">y軸回り成分</td><td>gamma</td><td>float</td><td>Yes</td><td>y軸回りの角速度(degree/s)。</td></tr>
     </tbody>
 </table>
 
@@ -188,11 +188,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 

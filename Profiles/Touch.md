@@ -48,16 +48,16 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="3">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="3">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="3">touch</td><td>object</td><td>Yes</td><td>イベントの内容を保持するオブジェクト。</td></tr>
-        <tr><td></td><td colspan="2">touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
-        <tr><td></td><td></td><td colspan="1">id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
-        <tr><td></td><td></td><td colspan="1">x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
-        <tr><td></td><td></td><td colspan="1">y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
-        <tr><td colspan="3">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="3">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="3">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="3">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="3">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="3">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="3">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="3">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="3">タッチイベント</td><td>touch</td><td>object</td><td>Yes</td><td>イベントの内容を保持するオブジェクト。</td></tr>
+        <tr><td></td><td colspan="2">タッチ情報の配列</td><td>touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
+        <tr><td></td><td></td><td colspan="1">ID</td><td>id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
+        <tr><td></td><td></td><td colspan="1">x座標</td><td>x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
+        <tr><td></td><td></td><td colspan="1">y座標</td><td>y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
     </tbody>
 </table>
 
@@ -99,11 +99,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -117,16 +117,16 @@ event
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="3">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="3">touch</td><td>object</td><td>Yes</td><td>イベントの内容を保持するオブジェクト。</td></tr>
-        <tr><td></td><td colspan="2">touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
-        <tr><td></td><td></td><td colspan="1">id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
-        <tr><td></td><td></td><td colspan="1">x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
-        <tr><td></td><td></td><td colspan="1">y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
-        <tr><td colspan="3">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="3">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="3">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="3">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><th colspan="3">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="3">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="3">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="3">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="3">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="3">タッチイベント</td><td>touch</td><td>object</td><td>Yes</td><td>イベントの内容を保持するオブジェクト。</td></tr>
+        <tr><td></td><td colspan="2">タッチ情報の配列</td><td>touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
+        <tr><td></td><td></td><td colspan="1">ID</td><td>id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
+        <tr><td></td><td></td><td colspan="1">x座標</td><td>x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
+        <tr><td></td><td></td><td colspan="1">y座標</td><td>y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
     </tbody>
 </table>
 
@@ -167,11 +167,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -203,16 +203,16 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="3">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="3">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="3">touch</td><td>object</td><td>Yes</td><td>イベントの内容を保持するオブジェクト。</td></tr>
-        <tr><td></td><td colspan="2">touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
-        <tr><td></td><td></td><td colspan="1">id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
-        <tr><td></td><td></td><td colspan="1">x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
-        <tr><td></td><td></td><td colspan="1">y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
-        <tr><td colspan="3">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="3">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="3">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="3">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="3">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="3">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="3">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="3">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="3">タッチイベント</td><td>touch</td><td>object</td><td>Yes</td><td>イベントの内容を保持するオブジェクト。</td></tr>
+        <tr><td></td><td colspan="2">タッチ情報の配列</td><td>touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
+        <tr><td></td><td></td><td colspan="1">ID</td><td>id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
+        <tr><td></td><td></td><td colspan="1">x座標</td><td>x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
+        <tr><td></td><td></td><td colspan="1">y座標</td><td>y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
     </tbody>
 </table>
 
@@ -254,11 +254,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -272,16 +272,16 @@ event
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="3">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="3">touch</td><td>object</td><td>Yes</td><td>イベントの内容を保持するオブジェクト。</td></tr>
-        <tr><td></td><td colspan="2">touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
-        <tr><td></td><td></td><td colspan="1">id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
-        <tr><td></td><td></td><td colspan="1">x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
-        <tr><td></td><td></td><td colspan="1">y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
-        <tr><td colspan="3">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="3">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="3">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="3">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><th colspan="3">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="3">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="3">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="3">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="3">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="3">タッチイベント</td><td>touch</td><td>object</td><td>Yes</td><td>イベントの内容を保持するオブジェクト。</td></tr>
+        <tr><td></td><td colspan="2">タッチ情報の配列</td><td>touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
+        <tr><td></td><td></td><td colspan="1">ID</td><td>id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
+        <tr><td></td><td></td><td colspan="1">x座標</td><td>x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
+        <tr><td></td><td></td><td colspan="1">y座標</td><td>y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
     </tbody>
 </table>
 
@@ -322,11 +322,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -358,16 +358,16 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="3">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="3">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="3">touch</td><td>object</td><td>Yes</td><td>イベントの内容を保持するオブジェクト。</td></tr>
-        <tr><td></td><td colspan="2">touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
-        <tr><td></td><td></td><td colspan="1">id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
-        <tr><td></td><td></td><td colspan="1">x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
-        <tr><td></td><td></td><td colspan="1">y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
-        <tr><td colspan="3">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="3">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="3">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="3">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="3">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="3">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="3">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="3">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="3">タッチイベント</td><td>touch</td><td>object</td><td>Yes</td><td>イベントの内容を保持するオブジェクト。</td></tr>
+        <tr><td></td><td colspan="2">タッチ情報の配列</td><td>touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
+        <tr><td></td><td></td><td colspan="1">ID</td><td>id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
+        <tr><td></td><td></td><td colspan="1">x座標</td><td>x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
+        <tr><td></td><td></td><td colspan="1">y座標</td><td>y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
     </tbody>
 </table>
 
@@ -409,11 +409,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -427,16 +427,16 @@ event
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="3">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="3">touch</td><td>object</td><td>Yes</td><td>イベントの内容を保持するオブジェクト。</td></tr>
-        <tr><td></td><td colspan="2">touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
-        <tr><td></td><td></td><td colspan="1">id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
-        <tr><td></td><td></td><td colspan="1">x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
-        <tr><td></td><td></td><td colspan="1">y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
-        <tr><td colspan="3">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="3">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="3">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="3">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><th colspan="3">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="3">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="3">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="3">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="3">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="3">タッチイベント</td><td>touch</td><td>object</td><td>Yes</td><td>イベントの内容を保持するオブジェクト。</td></tr>
+        <tr><td></td><td colspan="2">タッチ情報の配列</td><td>touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
+        <tr><td></td><td></td><td colspan="1">ID</td><td>id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
+        <tr><td></td><td></td><td colspan="1">x座標</td><td>x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
+        <tr><td></td><td></td><td colspan="1">y座標</td><td>y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
     </tbody>
 </table>
 
@@ -477,11 +477,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -513,16 +513,16 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="3">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="3">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="3">touch</td><td>object</td><td>Yes</td><td>イベントの内容を保持するオブジェクト。</td></tr>
-        <tr><td></td><td colspan="2">touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
-        <tr><td></td><td></td><td colspan="1">id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
-        <tr><td></td><td></td><td colspan="1">x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
-        <tr><td></td><td></td><td colspan="1">y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
-        <tr><td colspan="3">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="3">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="3">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="3">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="3">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="3">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="3">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="3">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="3">タッチイベント</td><td>touch</td><td>object</td><td>Yes</td><td>イベントの内容を保持するオブジェクト。</td></tr>
+        <tr><td></td><td colspan="2">タッチ情報の配列</td><td>touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
+        <tr><td></td><td></td><td colspan="1">ID</td><td>id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
+        <tr><td></td><td></td><td colspan="1">x座標</td><td>x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
+        <tr><td></td><td></td><td colspan="1">y座標</td><td>y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
     </tbody>
 </table>
 
@@ -564,11 +564,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -582,16 +582,16 @@ event
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="3">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="3">touch</td><td>object</td><td>Yes</td><td>イベントの内容を保持するオブジェクト。</td></tr>
-        <tr><td></td><td colspan="2">touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
-        <tr><td></td><td></td><td colspan="1">id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
-        <tr><td></td><td></td><td colspan="1">x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
-        <tr><td></td><td></td><td colspan="1">y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
-        <tr><td colspan="3">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="3">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="3">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="3">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><th colspan="3">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="3">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="3">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="3">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="3">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="3">タッチイベント</td><td>touch</td><td>object</td><td>Yes</td><td>イベントの内容を保持するオブジェクト。</td></tr>
+        <tr><td></td><td colspan="2">タッチ情報の配列</td><td>touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
+        <tr><td></td><td></td><td colspan="1">ID</td><td>id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
+        <tr><td></td><td></td><td colspan="1">x座標</td><td>x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
+        <tr><td></td><td></td><td colspan="1">y座標</td><td>y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
     </tbody>
 </table>
 
@@ -632,11 +632,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -668,16 +668,16 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="3">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="3">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="3">touch</td><td>object</td><td>Yes</td><td>イベントの内容を保持するオブジェクト。</td></tr>
-        <tr><td></td><td colspan="2">touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
-        <tr><td></td><td></td><td colspan="1">id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
-        <tr><td></td><td></td><td colspan="1">x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
-        <tr><td></td><td></td><td colspan="1">y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
-        <tr><td colspan="3">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="3">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="3">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="3">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="3">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="3">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="3">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="3">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="3">タッチイベント</td><td>touch</td><td>object</td><td>Yes</td><td>イベントの内容を保持するオブジェクト。</td></tr>
+        <tr><td></td><td colspan="2">タッチ情報の配列</td><td>touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
+        <tr><td></td><td></td><td colspan="1">ID</td><td>id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
+        <tr><td></td><td></td><td colspan="1">x座標</td><td>x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
+        <tr><td></td><td></td><td colspan="1">y座標</td><td>y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
     </tbody>
 </table>
 
@@ -719,11 +719,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -737,16 +737,16 @@ event
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="3">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="3">touch</td><td>object</td><td>Yes</td><td>イベントの内容を保持するオブジェクト。</td></tr>
-        <tr><td></td><td colspan="2">touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
-        <tr><td></td><td></td><td colspan="1">id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
-        <tr><td></td><td></td><td colspan="1">x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
-        <tr><td></td><td></td><td colspan="1">y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
-        <tr><td colspan="3">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="3">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="3">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="3">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><th colspan="3">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="3">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="3">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="3">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="3">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="3">タッチイベント</td><td>touch</td><td>object</td><td>Yes</td><td>イベントの内容を保持するオブジェクト。</td></tr>
+        <tr><td></td><td colspan="2">タッチ情報の配列</td><td>touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
+        <tr><td></td><td></td><td colspan="1">ID</td><td>id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
+        <tr><td></td><td></td><td colspan="1">x座標</td><td>x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
+        <tr><td></td><td></td><td colspan="1">y座標</td><td>y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
     </tbody>
 </table>
 
@@ -787,11 +787,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -823,16 +823,16 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="3">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="3">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="3">touch</td><td>object</td><td>Yes</td><td>イベントの内容を保持するオブジェクト。</td></tr>
-        <tr><td></td><td colspan="2">touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
-        <tr><td></td><td></td><td colspan="1">id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
-        <tr><td></td><td></td><td colspan="1">x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
-        <tr><td></td><td></td><td colspan="1">y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
-        <tr><td colspan="3">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="3">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="3">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="3">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="3">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="3">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="3">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="3">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="3">タッチイベント</td><td>touch</td><td>object</td><td>Yes</td><td>イベントの内容を保持するオブジェクト。</td></tr>
+        <tr><td></td><td colspan="2">タッチ情報の配列</td><td>touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
+        <tr><td></td><td></td><td colspan="1">ID</td><td>id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
+        <tr><td></td><td></td><td colspan="1">x座標</td><td>x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
+        <tr><td></td><td></td><td colspan="1">y座標</td><td>y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
     </tbody>
 </table>
 
@@ -874,11 +874,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -892,16 +892,16 @@ event
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="3">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="3">touch</td><td>object</td><td>Yes</td><td>イベントの内容を保持するオブジェクト。</td></tr>
-        <tr><td></td><td colspan="2">touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
-        <tr><td></td><td></td><td colspan="1">id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
-        <tr><td></td><td></td><td colspan="1">x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
-        <tr><td></td><td></td><td colspan="1">y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
-        <tr><td colspan="3">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="3">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="3">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="3">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><th colspan="3">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="3">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="3">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="3">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="3">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="3">タッチイベント</td><td>touch</td><td>object</td><td>Yes</td><td>イベントの内容を保持するオブジェクト。</td></tr>
+        <tr><td></td><td colspan="2">タッチ情報の配列</td><td>touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
+        <tr><td></td><td></td><td colspan="1">ID</td><td>id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
+        <tr><td></td><td></td><td colspan="1">x座標</td><td>x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
+        <tr><td></td><td></td><td colspan="1">y座標</td><td>y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
     </tbody>
 </table>
 
@@ -942,11 +942,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 

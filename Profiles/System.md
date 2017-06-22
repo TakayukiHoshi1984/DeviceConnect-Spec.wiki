@@ -33,18 +33,18 @@ DeviceConnectシステムのバージョンやサポートするAPI一覧、イ�
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">supports</td><td>array(string)</td><td>Yes</td><td><b>プロファイル一覧</b><br>Device Connect Managerのサポートするプロファイル名の配列。</td></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="2">plugins</td><td>array(object)</td><td>Yes</td><td><b>プラグイン一覧</b><br>DeviceConnectシステムにインストールされているプラグインについての情報の配列。</td></tr>
-        <tr><td></td><td colspan="1">id</td><td>string</td><td>Yes</td><td><b>ID</b><br>DeviceConnectシステム上でプラグインを識別するためのID。</td></tr>
-        <tr><td></td><td colspan="1">name</td><td>string</td><td>Yes</td><td><b>名前</b><br>プラグインの名前。</td></tr>
-        <tr><td></td><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>バージョン</b><br>プラグインのバージョン名。</td></tr>
-        <tr><td></td><td colspan="1">supports</td><td>array(string)</td><td>Yes</td><td><b>プロファイル一覧</b><br>プラグインのサポートするプロファイル名の配列。</td></tr>
-        <tr><td></td><td colspan="1">packageName</td><td>string</td><td>No</td><td><b>パッケージ名</b><br>DeviceConnectシステムの実行環境(例:Android)でプラグインを識別するための名前。</td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">プロファイル一覧</td><td>supports</td><td>array(string)</td><td>Yes</td><td>Device Connect Managerのサポートするプロファイル名の配列。</td></tr>
+        <tr><td colspan="2">プラグイン一覧</td><td>plugins</td><td>array(object)</td><td>Yes</td><td>DeviceConnectシステムにインストールされているプラグインについての情報の配列。</td></tr>
+        <tr><td></td><td colspan="1">ID</td><td>id</td><td>string</td><td>Yes</td><td>DeviceConnectシステム上でプラグインを識別するためのID。</td></tr>
+        <tr><td></td><td colspan="1">名前</td><td>name</td><td>string</td><td>Yes</td><td>プラグインの名前。</td></tr>
+        <tr><td></td><td colspan="1">バージョン</td><td>version</td><td>string</td><td>Yes</td><td>プラグインのバージョン名。</td></tr>
+        <tr><td></td><td colspan="1">プロファイル一覧</td><td>supports</td><td>array(string)</td><td>Yes</td><td>プラグインのサポートするプロファイル名の配列。</td></tr>
+        <tr><td></td><td colspan="1">パッケージ名</td><td>packageName</td><td>string</td><td>No</td><td>DeviceConnectシステムの実行環境(例:Android)でプラグインを識別するための名前。</td></tr>
     </tbody>
 </table>
 
@@ -69,11 +69,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -95,11 +95,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -121,10 +121,10 @@ DeviceConnectシステムに対し、ユーザーが登録したキーワード�
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>

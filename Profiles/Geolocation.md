@@ -34,22 +34,22 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="3">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="3">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="3">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="3">position</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="2">coordinates</td><td>object</td><td>Yes</td><td><b>座標</b><br>座標のオブジェクト</td></tr>
-        <tr><td></td><td></td><td colspan="1">latitude</td><td>float</td><td>No</td><td><b>緯度</b><br>-180～180<br>単位：degree</td></tr>
-        <tr><td></td><td></td><td colspan="1">longitude</td><td>float</td><td>No</td><td><b>経度</b><br>-90～90<br>単位：degree</td></tr>
-        <tr><td></td><td></td><td colspan="1">altitude</td><td>float</td><td>No</td><td><b>高度</b><br>単位：m</td></tr>
-        <tr><td></td><td></td><td colspan="1">accuracy</td><td>float</td><td>No</td><td><b>緯度・経度の誤差</b><br>単位：m</td></tr>
-        <tr><td></td><td></td><td colspan="1">altitudeAccuracy</td><td>float</td><td>No</td><td><b>高度の誤差</b><br>単位：m</td></tr>
-        <tr><td></td><td></td><td colspan="1">heading</td><td>float</td><td>No</td><td><b>方角</b><br>0～359<br>単位：degree<br>真北に対して右回りで 0 ≦ heading ＜ 360</td></tr>
-        <tr><td></td><td></td><td colspan="1">speed</td><td>float</td><td>No</td><td><b>速度</b><br>単位：m/Sec</td></tr>
-        <tr><td></td><td colspan="2">timeStamp</td><td>float</td><td>Yes</td><td><b>測位時刻</b><br>エポックからのミリ秒</td></tr>
-        <tr><td></td><td colspan="2">timeStampString</td><td>string</td><td>Yes</td><td><b>測位時刻 (文字列)</b><br>測位時刻を文字列表記<br>[YYYYMMDDHHMMSS.sss+/-HHMM]形式</td></tr>
-        <tr><td colspan="3">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="3">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="3">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="3">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="3">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="3">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="3">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="3">位置情報</td><td>position</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="2">座標</td><td>coordinates</td><td>object</td><td>Yes</td><td>座標のオブジェクト</td></tr>
+        <tr><td></td><td></td><td colspan="1">緯度</td><td>latitude</td><td>float</td><td>No</td><td>-180～180<br>単位：degree</td></tr>
+        <tr><td></td><td></td><td colspan="1">経度</td><td>longitude</td><td>float</td><td>No</td><td>-90～90<br>単位：degree</td></tr>
+        <tr><td></td><td></td><td colspan="1">高度</td><td>altitude</td><td>float</td><td>No</td><td>単位：m</td></tr>
+        <tr><td></td><td></td><td colspan="1">緯度・経度の誤差</td><td>accuracy</td><td>float</td><td>No</td><td>単位：m</td></tr>
+        <tr><td></td><td></td><td colspan="1">高度の誤差</td><td>altitudeAccuracy</td><td>float</td><td>No</td><td>単位：m</td></tr>
+        <tr><td></td><td></td><td colspan="1">方角</td><td>heading</td><td>float</td><td>No</td><td>0～359<br>単位：degree<br>真北に対して右回りで 0 ≦ heading ＜ 360</td></tr>
+        <tr><td></td><td></td><td colspan="1">速度</td><td>speed</td><td>float</td><td>No</td><td>単位：m/Sec</td></tr>
+        <tr><td></td><td colspan="2">測位時刻</td><td>timeStamp</td><td>float</td><td>Yes</td><td>エポックからのミリ秒</td></tr>
+        <tr><td></td><td colspan="2">測位時刻 (文字列)</td><td>timeStampString</td><td>string</td><td>Yes</td><td>測位時刻を文字列表記<br>[YYYYMMDDHHMMSS.sss+/-HHMM]形式</td></tr>
     </tbody>
 </table>
 
@@ -94,22 +94,22 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="3">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="3">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="3">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="3">position</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="2">coordinates</td><td>object</td><td>Yes</td><td><b>座標</b><br>座標のオブジェクト</td></tr>
-        <tr><td></td><td></td><td colspan="1">latitude</td><td>float</td><td>No</td><td><b>緯度</b><br>-180～180<br>単位：degree</td></tr>
-        <tr><td></td><td></td><td colspan="1">longitude</td><td>float</td><td>No</td><td><b>経度</b><br>-90～90<br>単位：degree</td></tr>
-        <tr><td></td><td></td><td colspan="1">altitude</td><td>float</td><td>No</td><td><b>高度</b><br>単位：m</td></tr>
-        <tr><td></td><td></td><td colspan="1">accuracy</td><td>float</td><td>No</td><td><b>緯度・経度の誤差</b><br>単位：m</td></tr>
-        <tr><td></td><td></td><td colspan="1">altitudeAccuracy</td><td>float</td><td>No</td><td><b>高度の誤差</b><br>単位：m</td></tr>
-        <tr><td></td><td></td><td colspan="1">heading</td><td>float</td><td>No</td><td><b>方角</b><br>0～359<br>単位：degree<br>真北に対して右回りで 0 ≦ heading ＜ 360</td></tr>
-        <tr><td></td><td></td><td colspan="1">speed</td><td>float</td><td>No</td><td><b>速度</b><br>単位：m/Sec</td></tr>
-        <tr><td></td><td colspan="2">timeStamp</td><td>float</td><td>Yes</td><td><b>測位時刻</b><br>エポックからのミリ秒</td></tr>
-        <tr><td></td><td colspan="2">timeStampString</td><td>string</td><td>Yes</td><td><b>測位時刻 (文字列)</b><br>測位時刻を文字列表記<br>[YYYYMMDDHHMMSS.sss+/-HHMM]形式</td></tr>
-        <tr><td colspan="3">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="3">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="3">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="3">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="3">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="3">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="3">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="3">位置情報</td><td>position</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="2">座標</td><td>coordinates</td><td>object</td><td>Yes</td><td>座標のオブジェクト</td></tr>
+        <tr><td></td><td></td><td colspan="1">緯度</td><td>latitude</td><td>float</td><td>No</td><td>-180～180<br>単位：degree</td></tr>
+        <tr><td></td><td></td><td colspan="1">経度</td><td>longitude</td><td>float</td><td>No</td><td>-90～90<br>単位：degree</td></tr>
+        <tr><td></td><td></td><td colspan="1">高度</td><td>altitude</td><td>float</td><td>No</td><td>単位：m</td></tr>
+        <tr><td></td><td></td><td colspan="1">緯度・経度の誤差</td><td>accuracy</td><td>float</td><td>No</td><td>単位：m</td></tr>
+        <tr><td></td><td></td><td colspan="1">高度の誤差</td><td>altitudeAccuracy</td><td>float</td><td>No</td><td>単位：m</td></tr>
+        <tr><td></td><td></td><td colspan="1">方角</td><td>heading</td><td>float</td><td>No</td><td>0～359<br>単位：degree<br>真北に対して右回りで 0 ≦ heading ＜ 360</td></tr>
+        <tr><td></td><td></td><td colspan="1">速度</td><td>speed</td><td>float</td><td>No</td><td>単位：m/Sec</td></tr>
+        <tr><td></td><td colspan="2">測位時刻</td><td>timeStamp</td><td>float</td><td>Yes</td><td>エポックからのミリ秒</td></tr>
+        <tr><td></td><td colspan="2">測位時刻 (文字列)</td><td>timeStampString</td><td>string</td><td>Yes</td><td>測位時刻を文字列表記<br>[YYYYMMDDHHMMSS.sss+/-HHMM]形式</td></tr>
     </tbody>
 </table>
 
@@ -154,11 +154,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -172,22 +172,22 @@ event
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="3">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="3">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="3">position</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="2">coordinates</td><td>object</td><td>Yes</td><td><b>座標</b><br>座標のオブジェクト</td></tr>
-        <tr><td></td><td></td><td colspan="1">latitude</td><td>float</td><td>No</td><td><b>緯度</b><br>-180～180<br>単位：degree</td></tr>
-        <tr><td></td><td></td><td colspan="1">longitude</td><td>float</td><td>No</td><td><b>経度</b><br>-90～90<br>単位：degree</td></tr>
-        <tr><td></td><td></td><td colspan="1">altitude</td><td>float</td><td>No</td><td><b>高度</b><br>単位：m</td></tr>
-        <tr><td></td><td></td><td colspan="1">accuracy</td><td>float</td><td>No</td><td><b>緯度・経度の誤差</b><br>単位：m</td></tr>
-        <tr><td></td><td></td><td colspan="1">altitudeAccuracy</td><td>float</td><td>No</td><td><b>高度の誤差</b><br>単位：m</td></tr>
-        <tr><td></td><td></td><td colspan="1">heading</td><td>float</td><td>No</td><td><b>方角</b><br>0～359<br>単位：degree<br>真北に対して右回りで 0 ≦ heading ＜ 360</td></tr>
-        <tr><td></td><td></td><td colspan="1">speed</td><td>float</td><td>No</td><td><b>速度</b><br>単位：m/Sec</td></tr>
-        <tr><td></td><td colspan="2">timeStamp</td><td>float</td><td>Yes</td><td><b>測位時刻</b><br>エポックからのミリ秒</td></tr>
-        <tr><td></td><td colspan="2">timeStampString</td><td>string</td><td>Yes</td><td><b>測位時刻 (文字列)</b><br>測位時刻を文字列表記<br>[YYYYMMDDHHMMSS.sss+/-HHMM]形式</td></tr>
-        <tr><td colspan="3">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="3">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="3">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><th colspan="3">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="3">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="3">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="3">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="3">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="3">位置情報</td><td>position</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="2">座標</td><td>coordinates</td><td>object</td><td>Yes</td><td>座標のオブジェクト</td></tr>
+        <tr><td></td><td></td><td colspan="1">緯度</td><td>latitude</td><td>float</td><td>No</td><td>-180～180<br>単位：degree</td></tr>
+        <tr><td></td><td></td><td colspan="1">経度</td><td>longitude</td><td>float</td><td>No</td><td>-90～90<br>単位：degree</td></tr>
+        <tr><td></td><td></td><td colspan="1">高度</td><td>altitude</td><td>float</td><td>No</td><td>単位：m</td></tr>
+        <tr><td></td><td></td><td colspan="1">緯度・経度の誤差</td><td>accuracy</td><td>float</td><td>No</td><td>単位：m</td></tr>
+        <tr><td></td><td></td><td colspan="1">高度の誤差</td><td>altitudeAccuracy</td><td>float</td><td>No</td><td>単位：m</td></tr>
+        <tr><td></td><td></td><td colspan="1">方角</td><td>heading</td><td>float</td><td>No</td><td>0～359<br>単位：degree<br>真北に対して右回りで 0 ≦ heading ＜ 360</td></tr>
+        <tr><td></td><td></td><td colspan="1">速度</td><td>speed</td><td>float</td><td>No</td><td>単位：m/Sec</td></tr>
+        <tr><td></td><td colspan="2">測位時刻</td><td>timeStamp</td><td>float</td><td>Yes</td><td>エポックからのミリ秒</td></tr>
+        <tr><td></td><td colspan="2">測位時刻 (文字列)</td><td>timeStampString</td><td>string</td><td>Yes</td><td>測位時刻を文字列表記<br>[YYYYMMDDHHMMSS.sss+/-HHMM]形式</td></tr>
     </tbody>
 </table>
 
@@ -230,11 +230,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 

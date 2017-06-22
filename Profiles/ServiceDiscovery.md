@@ -32,17 +32,17 @@ DeviceConnectサービス検索機能を提供するAPI。 取得できる情報
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="2">services</td><td>array(object)</td><td>Yes</td><td><b>サービス一覧</b><br>DeviceConnectサービスの配列。</td></tr>
-        <tr><td></td><td colspan="1">id</td><td>string</td><td>Yes</td><td><b>サービスID</b><br>サービスを識別するためのID。</td></tr>
-        <tr><td></td><td colspan="1">name</td><td>string</td><td>Yes</td><td><b>サービス名</b><br>サービスの名前。</td></tr>
-        <tr><td></td><td colspan="1">type</td><td>string</td><td>No</td><td><b>ネットワーク種別</b><br>ホストデバイスと接続するためのネットワークの種別。</td></tr>
-        <tr><td></td><td colspan="1">online</td><td>boolean</td><td>Yes</td><td><b>利用可能状態</b><br>サービスが利用可能であるかどうかを示すフラグ。</td></tr>
-        <tr><td></td><td colspan="1">config</td><td>string</td><td>No</td><td><b>コンフィグ</b><br>サービス固有の設定がある場合には、ここに文字列として格納される。</td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">サービス一覧</td><td>services</td><td>array(object)</td><td>Yes</td><td>DeviceConnectサービスの配列。</td></tr>
+        <tr><td></td><td colspan="1">サービスID</td><td>id</td><td>string</td><td>Yes</td><td>サービスを識別するためのID。</td></tr>
+        <tr><td></td><td colspan="1">サービス名</td><td>name</td><td>string</td><td>Yes</td><td>サービスの名前。</td></tr>
+        <tr><td></td><td colspan="1">ネットワーク種別</td><td>type</td><td>string</td><td>No</td><td>ホストデバイスと接続するためのネットワークの種別。</td></tr>
+        <tr><td></td><td colspan="1">利用可能状態</td><td>online</td><td>boolean</td><td>Yes</td><td>サービスが利用可能であるかどうかを示すフラグ。</td></tr>
+        <tr><td></td><td colspan="1">コンフィグ</td><td>config</td><td>string</td><td>No</td><td>サービス固有の設定がある場合には、ここに文字列として格納される。</td></tr>
     </tbody>
 </table>
 
@@ -78,11 +78,11 @@ DeviceConnectサービスの追加・削除・利用可能状態変更を通知�
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -96,18 +96,18 @@ DeviceConnectサービスの追加・削除・利用可能状態変更を通知�
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="3">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="3">networkService</td><td>object</td><td>Yes</td><td><b>オブジェクト</b><br>イベントの内容を保持するオブジェクト。</td></tr>
-        <tr><td></td><td colspan="2">services</td><td>array(object)</td><td>Yes</td><td><b>サービス一覧</b><br>DeviceConnectサービスの配列。</td></tr>
-        <tr><td></td><td></td><td colspan="1">id</td><td>string</td><td>Yes</td><td><b>サービスID</b><br>サービスを識別するためのID。</td></tr>
-        <tr><td></td><td></td><td colspan="1">name</td><td>string</td><td>Yes</td><td><b>サービス名</b><br>サービスの名前。</td></tr>
-        <tr><td></td><td></td><td colspan="1">type</td><td>string</td><td>No</td><td><b>ネットワーク種別</b><br>ホストデバイスと接続するためのネットワークの種別。</td></tr>
-        <tr><td></td><td></td><td colspan="1">online</td><td>boolean</td><td>Yes</td><td><b>利用可能状態</b><br>サービスが利用可能であるかどうかを示すフラグ。</td></tr>
-        <tr><td></td><td></td><td colspan="1">config</td><td>string</td><td>No</td><td><b>コンフィグ</b><br>サービス固有の設定がある場合には、ここに文字列として格納される。</td></tr>
-        <tr><td colspan="3">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="3">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="3">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="3">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><th colspan="3">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="3">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="3">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="3">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="3">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="3">オブジェクト</td><td>networkService</td><td>object</td><td>Yes</td><td>イベントの内容を保持するオブジェクト。</td></tr>
+        <tr><td></td><td colspan="2">サービス一覧</td><td>services</td><td>array(object)</td><td>Yes</td><td>DeviceConnectサービスの配列。</td></tr>
+        <tr><td></td><td></td><td colspan="1">サービスID</td><td>id</td><td>string</td><td>Yes</td><td>サービスを識別するためのID。</td></tr>
+        <tr><td></td><td></td><td colspan="1">サービス名</td><td>name</td><td>string</td><td>Yes</td><td>サービスの名前。</td></tr>
+        <tr><td></td><td></td><td colspan="1">ネットワーク種別</td><td>type</td><td>string</td><td>No</td><td>ホストデバイスと接続するためのネットワークの種別。</td></tr>
+        <tr><td></td><td></td><td colspan="1">利用可能状態</td><td>online</td><td>boolean</td><td>Yes</td><td>サービスが利用可能であるかどうかを示すフラグ。</td></tr>
+        <tr><td></td><td></td><td colspan="1">コンフィグ</td><td>config</td><td>string</td><td>No</td><td>サービス固有の設定がある場合には、ここに文字列として格納される。</td></tr>
     </tbody>
 </table>
 
@@ -142,11 +142,11 @@ DeviceConnectサービス一覧の変更通知の受領を停止する。
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
