@@ -7,6 +7,7 @@
   - [[Camera|Camera]]
   - [[Canvas|Canvas]]
   - [[Connection|Connection]]
+  - [[Device|Device]]
   - [[DeviceOrientation|DeviceOrientation]]
   - [[DriveController|DriveController]]
   - [[Ecg|Ecg]]

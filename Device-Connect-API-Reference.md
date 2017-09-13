@@ -10,6 +10,7 @@
         <tr><td>[[Camera|Camera]]</td><td>スマートデバイス(Cameraデバイスなど）のズーム操作機能を提供するAPI。</td></tr>
         <tr><td>[[Canvas|Canvas]]</td><td>デバイスに画像を描画・削除する機能を提供するAPI。</td></tr>
         <tr><td>[[Connection|Connection]]</td><td>スマートデバイスとのネットワーク接続情報を提供するAPI。</td></tr>
+        <tr><td>[[Device|Device]]</td><td>スマートデバイスへの接続関連の機能を提供するAPI。</td></tr>
         <tr><td>[[DeviceOrientation|DeviceOrientation]]</td><td>スマートデバイスの加速度センサー機能を提供するAPI。</td></tr>
         <tr><td>[[DriveController|DriveController]]</td><td>スマートデバイスの駆動処理を提供するAPI。</td></tr>
         <tr><td>[[Ecg|Ecg]]</td><td>デバイスのECGのイベントを通知するための機能。※ECG:Electrocardiogram(心電図)</td></tr>
