@@ -3204,7 +3204,15 @@ one-shot
 <pre>{
   "result" : 0,
   "product" : "Example System",
-  "version" : "1.0.0"
+  "version" : "1.0.0",
+  "pins" : {
+    "14" : 1023,
+    "15" : 111,
+    "16" : 201,
+    "17" : 0,
+    "18" : 1014,
+    "19" : 99
+  }
 }</pre>
 
 ## <a name="gpioOnChangePut">PUT /gotapi/gpio/onChange</a>
@@ -3257,8 +3265,8 @@ event
 ### イベントサンプル
 <pre>{
   "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
-  "profile" : "connect",
-  "attribute" : "onbluetoothchange",
+  "profile" : "gpio",
+  "attribute" : "onchange",
   "pins" : {
     "14" : 1023,
     "15" : 111,
