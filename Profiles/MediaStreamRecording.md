@@ -333,7 +333,8 @@ one-shot
         <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
         <tr><td colspan="2">レコーディング情報</td><td>media</td><td>object</td><td>Yes</td><td>レコーディング情報</td></tr>
         <tr><td></td><td colspan="1">レコーディングの状態</td><td>status</td><td>string</td><td>Yes</td><td>レコーディングの状態を識別する文字列。</td></tr>
-        <tr><td></td><td colspan="1">ファイルパス</td><td>path</td><td>string</td><td>Yes</td><td>ファイルが存在するパス。ルートはデバイスプラグインごとに違う。File APIで使用可能。</td></tr>
+        <tr><td></td><td colspan="1">URI</td><td>uri</td><td>string</td><td>No</td><td>動画または音声のURI。</td></tr>
+        <tr><td></td><td colspan="1">ファイルパス</td><td>path</td><td>string</td><td>No</td><td>ファイルが存在するパス。ルートはデバイスプラグインごとに違う。</td></tr>
         <tr><td></td><td colspan="1">MIME Type</td><td>mimeType</td><td>string</td><td>Yes</td><td>録画・録音が開始されたメディアのMIME Type。このタイプで、動画、音声などを識別する。</td></tr>
         <tr><td></td><td colspan="1">エラーメッセージ</td><td>errorMessasge</td><td>string</td><td>No</td><td>エラー、警告内容を伝える文字列。状態が error、warning の時のみ付加される。省略可能。</td></tr>
     </tbody>
@@ -396,7 +397,8 @@ event
         <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
         <tr><td colspan="2">レコーディング情報</td><td>media</td><td>object</td><td>Yes</td><td>レコーディング情報</td></tr>
         <tr><td></td><td colspan="1">レコーディングの状態</td><td>status</td><td>string</td><td>Yes</td><td>レコーディングの状態を識別する文字列。</td></tr>
-        <tr><td></td><td colspan="1">ファイルパス</td><td>path</td><td>string</td><td>Yes</td><td>ファイルが存在するパス。ルートはデバイスプラグインごとに違う。File APIで使用可能。</td></tr>
+        <tr><td></td><td colspan="1">URI</td><td>uri</td><td>string</td><td>No</td><td>動画または音声のURI。</td></tr>
+        <tr><td></td><td colspan="1">ファイルパス</td><td>path</td><td>string</td><td>No</td><td>ファイルが存在するパス。ルートはデバイスプラグインごとに違う。</td></tr>
         <tr><td></td><td colspan="1">MIME Type</td><td>mimeType</td><td>string</td><td>Yes</td><td>録画・録音が開始されたメディアのMIME Type。このタイプで、動画、音声などを識別する。</td></tr>
         <tr><td></td><td colspan="1">エラーメッセージ</td><td>errorMessasge</td><td>string</td><td>No</td><td>エラー、警告内容を伝える文字列。状態が error、warning の時のみ付加される。省略可能。</td></tr>
     </tbody>
@@ -804,8 +806,8 @@ MediaStreamRecording Stopされない場合は各デバイスが撮影できる�
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
         <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
-        <tr><td colspan="1">URI</td><td>uri</td><td>string</td><td>Yes</td><td>動画または音声のURI。</td></tr>
-        <tr><td colspan="1">ファイルパス</td><td>path</td><td>string</td><td>Yes</td><td>動画または音声へのファイルパス。ルートはデバイスプラグインごとに異なる。File APIのパラメータとして使用可能。</td></tr>
+        <tr><td colspan="1">URI</td><td>uri</td><td>string</td><td>No</td><td>動画または音声のURI。</td></tr>
+        <tr><td colspan="1">ファイルパス</td><td>path</td><td>string</td><td>No</td><td>動画または音声へのファイルパス。ルートはデバイスプラグインごとに異なる。File APIのパラメータとして使用可能。</td></tr>
     </tbody>
 </table>
 
@@ -878,6 +880,8 @@ one-shot
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
         <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">URI</td><td>uri</td><td>string</td><td>No</td><td>動画または音声のURI。</td></tr>
+        <tr><td colspan="1">ファイルパス</td><td>path</td><td>string</td><td>No</td><td>動画または音声へのファイルパス。ルートはデバイスプラグインごとに異なる。File APIのパラメータとして使用可能。</td></tr>
     </tbody>
 </table>
 
