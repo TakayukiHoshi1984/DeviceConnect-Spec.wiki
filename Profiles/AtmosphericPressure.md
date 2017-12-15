@@ -35,8 +35,8 @@ one-shot
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
         <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
         <tr><td colspan="1">気圧</td><td>atmosphericPressure</td><td>float</td><td>Yes</td><td>気圧<br>単位: ヘクトパスカル(hPa)</td></tr>
-        <tr><td colspan="1">気圧のタイムスタンプ</td><td>timeStamp</td><td>long</td><td>Yes</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
-        <tr><td colspan="1">気圧のタイムスタンプ文字列</td><td>timeStampString</td><td>string</td><td>Yes</td><td>タイムスタンプと同じタイムスタンプを「YYYYMMDDHHMMSS.sss+/-HHMM」の形式で返す。</td></tr>
+        <tr><td colspan="1">気圧のタイムスタンプ</td><td>timeStamp</td><td>long</td><td>No</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
+        <tr><td colspan="1">気圧のタイムスタンプ文字列</td><td>timeStampString</td><td>dateTime</td><td>No</td><td>タイムスタンプと同じタイムスタンプをRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
     </tbody>
 </table>
 
@@ -47,5 +47,5 @@ one-shot
   "version" : "1.0.0",
   "atmosphericPressure" : 1016.12,
   "timeStamp" : 1431856940275,
-  "timeStampString" : "20150517100220.000-0000"
+  "timeStampString" : "2015-05-17T10:02:20+09:00"
 }</pre>

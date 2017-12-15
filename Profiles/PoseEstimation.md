@@ -39,7 +39,7 @@ one-shot
         <tr><td colspan="2">姿勢情報</td><td>pose</td><td>object</td><td>Yes</td><td></td></tr>
         <tr><td></td><td colspan="1">姿勢状態</td><td>state</td><td>string</td><td>Yes</td><td>ターゲットデバイスによって測定された姿勢状態を返す。<br><ul><li>Forward:前屈</li><li>Backward:後屈</li><li>Rightside:右傾き</li><li>Leftside:左傾き</li><li>FaceUp:仰向け</li><li>FaceLeft:左向き</li><li>FaceDown:うつ伏せ</li><li>FaceRight:右向き</li><li>Standing:直立</li></ul></td></tr>
         <tr><td></td><td colspan="1">姿勢推定のタイムスタンプ</td><td>timeStamp</td><td>long</td><td>Yes</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
-        <tr><td></td><td colspan="1">姿勢推定のタイムスタンプ文字列</td><td>timeStampString</td><td>long</td><td>Yes</td><td>タイムスタンプと同じタイムスタンプを「YYYYMMDDHHMMSS.sss+/-HHMM」の形式で返す。</td></tr>
+        <tr><td></td><td colspan="1">姿勢推定のタイムスタンプ文字列</td><td>timeStampString</td><td>dateTime</td><td>Yes</td><td>タイムスタンプと同じタイムスタンプをRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
     </tbody>
 </table>
 
@@ -51,7 +51,7 @@ one-shot
   "pose" : {
     "state" : "FaceUp",
     "timeStamp" : 1483241696789,
-    "timeStampString" : "20170101123456.789+0900"
+    "timeStampString" : "2015-05-17T10:02:20+09:00"
   }
 }</pre>
 
@@ -101,7 +101,7 @@ event
         <tr><td colspan="2">姿勢情報</td><td>pose</td><td>object</td><td>Yes</td><td></td></tr>
         <tr><td></td><td colspan="1">姿勢状態</td><td>state</td><td>string</td><td>Yes</td><td>ターゲットデバイスによって測定された姿勢状態を返す。<br><ul><li>Forward:前屈</li><li>Backward:後屈</li><li>Rightside:右傾き</li><li>Leftside:左傾き</li><li>FaceUp:仰向け</li><li>FaceLeft:左向き</li><li>FaceDown:うつ伏せ</li><li>FaceRight:右向き</li><li>Standing:直立</li></ul></td></tr>
         <tr><td></td><td colspan="1">姿勢推定のタイムスタンプ</td><td>timeStamp</td><td>long</td><td>Yes</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
-        <tr><td></td><td colspan="1">姿勢推定のタイムスタンプ文字列</td><td>timeStampString</td><td>long</td><td>Yes</td><td>タイムスタンプと同じタイムスタンプを「YYYYMMDDHHMMSS.sss+/-HHMM」の形式で返す。</td></tr>
+        <tr><td></td><td colspan="1">姿勢推定のタイムスタンプ文字列</td><td>timeStampString</td><td>dateTime</td><td>Yes</td><td>タイムスタンプと同じタイムスタンプをRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
     </tbody>
 </table>
 
@@ -113,7 +113,7 @@ event
   "pose" : {
     "state" : "FaceUp",
     "timeStamp" : 1483241696789,
-    "timeStampString" : "20170101123456.789+0900"
+    "timeStampString" : "2015-05-17T10:02:20+09:00"
   }
 }</pre>
 

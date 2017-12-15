@@ -91,6 +91,7 @@ one-shot
         <tr><td></td><td colspan="1">送信元ID</td><td>from</td><td>long</td><td>Yes</td><td></td></tr>
         <tr><td></td><td colspan="1">チャンネルID</td><td>channelId</td><td>string</td><td>Yes</td><td>チャンネルを識別するID。</td></tr>
         <tr><td></td><td colspan="1">投稿した時間</td><td>timeStamp</td><td>long</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">投稿した時間の文字列</td><td>timeStampString</td><td>dateTime</td><td>Yes</td><td>投稿した時間をRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
         <tr><td></td><td colspan="1">チャンネル名</td><td>text</td><td>string</td><td>No</td><td>チャンネルの名前。</td></tr>
         <tr><td></td><td colspan="1">リソースURI</td><td>resource</td><td>string</td><td>No</td><td>送られてきたメッセージのリソースへのURI。<br>メッセージが指定されていない時は省略されない。</td></tr>
         <tr><td></td><td colspan="1">MimeType</td><td>mimeType</td><td>string</td><td>No</td><td>リソースのタイプ。<br>メッセージが指定されていない時は省略されない。</td></tr>
@@ -107,6 +108,7 @@ one-shot
     "messengerType" : "facebook",
     "from" : "abcdef",
     "timeStamp" : 1234567890,
+    "timeStampString" : "2015-05-17T10:02:20+09:00",
     "channelId" : "1",
     "text" : "ライトをつけて",
     "resource" : "http://www.gclue.io/a.png",
@@ -182,6 +184,7 @@ one-shot
         <tr><td></td><td colspan="1">送信元ID</td><td>from</td><td>long</td><td>Yes</td><td></td></tr>
         <tr><td></td><td colspan="1">チャンネルID</td><td>channelId</td><td>string</td><td>Yes</td><td>チャンネルを識別するID。</td></tr>
         <tr><td></td><td colspan="1">投稿した時間</td><td>timeStamp</td><td>long</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">投稿した時間の文字列</td><td>timeStampString</td><td>dateTime</td><td>Yes</td><td>投稿した時間をRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
         <tr><td></td><td colspan="1">チャンネル名</td><td>text</td><td>string</td><td>No</td><td>チャンネルの名前。</td></tr>
         <tr><td></td><td colspan="1">リソースURI</td><td>resource</td><td>string</td><td>No</td><td>送られてきたメッセージのリソースへのURI。<br>メッセージが指定されていない時は省略されない。</td></tr>
         <tr><td></td><td colspan="1">MimeType</td><td>mimeType</td><td>string</td><td>No</td><td>リソースのタイプ。<br>メッセージが指定されていない時は省略されない。</td></tr>
@@ -198,6 +201,7 @@ one-shot
     "messengerType" : "xxxx",
     "from" : "abcdef",
     "timeStamp" : 1234567890,
+    "timeStampString" : "2015-05-17T10:02:20+09:00",
     "channelId" : "1",
     "text" : "ライトをつけて",
     "resource" : "http://org.deviceconnect/test.png",
@@ -254,6 +258,7 @@ event
         <tr><td></td><td colspan="1">送信元ID</td><td>from</td><td>long</td><td>Yes</td><td></td></tr>
         <tr><td></td><td colspan="1">チャンネルID</td><td>channelId</td><td>string</td><td>Yes</td><td>チャンネルを識別するID。</td></tr>
         <tr><td></td><td colspan="1">投稿した時間</td><td>timeStamp</td><td>long</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">投稿した時間の文字列</td><td>timeStampString</td><td>dateTime</td><td>Yes</td><td>投稿した時間をRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
         <tr><td></td><td colspan="1">チャンネル名</td><td>text</td><td>string</td><td>No</td><td>チャンネルの名前。</td></tr>
         <tr><td></td><td colspan="1">リソースURI</td><td>resource</td><td>string</td><td>No</td><td>送られてきたメッセージのリソースへのURI。<br>メッセージが指定されていない時は省略されない。</td></tr>
         <tr><td></td><td colspan="1">MimeType</td><td>mimeType</td><td>string</td><td>No</td><td>リソースのタイプ。<br>メッセージが指定されていない時は省略されない。</td></tr>
@@ -270,6 +275,7 @@ event
     "messengerType" : "xxxx",
     "from" : "abcdef",
     "timeStamp" : 1234567890,
+    "timeStampString" : "2015-05-17T10:02:20+09:00",
     "channelId" : "1",
     "text" : "ライトをつけて",
     "resource" : "http://org.deviceconnect/test.png",

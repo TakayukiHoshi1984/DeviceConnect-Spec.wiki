@@ -203,7 +203,7 @@ one-shot
         <tr><td></td><td colspan="1">MimeType</td><td>mimeType</td><td>string</td><td>Yes</td><td>fileのエンコードするタイプ。</td></tr>
         <tr><td></td><td colspan="1">ファイルの種別</td><td>fileType</td><td>string</td><td>Yes</td><td>0: ファイル<br>1: ディレクトリ</td></tr>
         <tr><td></td><td colspan="1">ファイルの名前</td><td>fileName</td><td>string</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">更新時間</td><td>updateDate</td><td>string</td><td>Yes</td><td>RFC 3339</td></tr>
+        <tr><td></td><td colspan="1">更新時間</td><td>updateDate</td><td>dateTime</td><td>Yes</td><td>RFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
         <tr><td></td><td colspan="1">ファイルサイズ</td><td>fileSize</td><td>integer</td><td>Yes</td><td>単位はbyte。</td></tr>
     </tbody>
 </table>
@@ -218,7 +218,7 @@ one-shot
     "path" : "/test/file1.txt",
     "fileName" : "file1.txt",
     "mimeType" : "text/plain",
-    "updateDate" : "2014-05-02 T10:32:10+0900",
+    "updateDate" : "2015-05-17T10:02:20+09:00",
     "fileSize" : 123,
     "fileType" : 0
   } ]
@@ -366,7 +366,7 @@ one-shot
         <tr><td></td><td colspan="1">MimeType</td><td>mimeType</td><td>string</td><td>Yes</td><td>fileのエンコードするタイプ。</td></tr>
         <tr><td></td><td colspan="1">ファイルの種別</td><td>fileType</td><td>string</td><td>Yes</td><td>0: ファイル<br>1: ディレクトリ</td></tr>
         <tr><td></td><td colspan="1">ファイルの名前</td><td>fileName</td><td>string</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">更新時間</td><td>updateDate</td><td>string</td><td>Yes</td><td>RFC 3339</td></tr>
+        <tr><td></td><td colspan="1">更新時間</td><td>updateDate</td><td>dateTime</td><td>Yes</td><td>RFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
         <tr><td></td><td colspan="1">ファイルサイズ</td><td>fileSize</td><td>integer</td><td>Yes</td><td>単位はbyte。</td></tr>
     </tbody>
 </table>
@@ -381,7 +381,7 @@ one-shot
     "path" : "/test/file1.txt",
     "fileName" : "file1.txt",
     "mimeType" : "text/plain",
-    "updateDate" : "2014-05-02 T10:32:10+0900",
+    "updateDate" : "2015-05-17T10:02:20+09:00",
     "fileSize" : 123,
     "fileType" : 0
   } ]

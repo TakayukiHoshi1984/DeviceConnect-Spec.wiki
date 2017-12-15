@@ -43,7 +43,7 @@ one-shot
         <tr><td></td><td colspan="1">距離</td><td>distance</td><td>double</td><td>No</td><td>距離。単位はkm。</td></tr>
         <tr><td></td><td colspan="1">左右バランス</td><td>balance</td><td>double</td><td>Yes</td><td>左右のバランス。1に近いほど左右のバランスが良い。<br>-1.0〜1.0</td></tr>
         <tr><td></td><td colspan="1">タイムスタンプ (Unix時刻)</td><td>timeStamp</td><td>long</td><td>Yes</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
-        <tr><td></td><td colspan="1">タイムスタンプ (日付)</td><td>timeStampString</td><td>string</td><td>Yes</td><td>タイムスタンプと同じタイムスタンプを「YYYYMMDDHHMMSS.sss+/-HHMM」の形式で返す。</td></tr>
+        <tr><td></td><td colspan="1">タイムスタンプ (日付)</td><td>timeStampString</td><td>dateTime</td><td>Yes</td><td>タイムスタンプと同じタイムスタンプをRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
     </tbody>
 </table>
 
@@ -59,7 +59,7 @@ one-shot
     "distance" : 12.3456,
     "balance" : 0.16,
     "timeStamp" : 1483241696789,
-    "timeStampString" : "20170101123456.789+0900"
+    "timeStampString" : "2015-05-17T10:02:20+09:00"
   }
 }</pre>
 
@@ -113,7 +113,7 @@ event
         <tr><td></td><td colspan="1">距離</td><td>distance</td><td>double</td><td>No</td><td>距離。単位はkm。</td></tr>
         <tr><td></td><td colspan="1">左右バランス</td><td>balance</td><td>double</td><td>Yes</td><td>左右のバランス。1に近いほど左右のバランスが良い。<br>-1.0〜1.0</td></tr>
         <tr><td></td><td colspan="1">タイムスタンプ (Unix時刻)</td><td>timeStamp</td><td>long</td><td>Yes</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
-        <tr><td></td><td colspan="1">タイムスタンプ (日付)</td><td>timeStampString</td><td>string</td><td>Yes</td><td>タイムスタンプと同じタイムスタンプを「YYYYMMDDHHMMSS.sss+/-HHMM」の形式で返す。</td></tr>
+        <tr><td></td><td colspan="1">タイムスタンプ (日付)</td><td>timeStampString</td><td>dateTime</td><td>Yes</td><td>タイムスタンプと同じタイムスタンプをRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
     </tbody>
 </table>
 
@@ -129,7 +129,7 @@ event
     "distance" : 12.3456,
     "balance" : 0.16,
     "timeStamp" : 1483241696789,
-    "timeStampString" : "20170101123456.789+0900"
+    "timeStampString" : "2015-05-17T10:02:20+09:00"
   }
 }</pre>
 

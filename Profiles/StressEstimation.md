@@ -41,7 +41,7 @@ one-shot
         <tr><td colspan="2">ストレス情報</td><td>stress</td><td>object</td><td>Yes</td><td></td></tr>
         <tr><td></td><td colspan="1">LFHF値</td><td>lfhf</td><td>float</td><td>Yes</td><td>ターゲットデバイスによって測定されたLFHF値。</td></tr>
         <tr><td></td><td colspan="1">タイムスタンプ (Unix時刻)</td><td>timeStamp</td><td>long</td><td>Yes</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
-        <tr><td></td><td colspan="1">タイムスタンプ (日付)</td><td>timeStampString</td><td>string</td><td>Yes</td><td>タイムスタンプと同じタイムスタンプを「YYYYMMDDHHMMSS.sss+/-HHMM」の形式で返す。</td></tr>
+        <tr><td></td><td colspan="1">タイムスタンプ (日付)</td><td>timeStampString</td><td>dateTime</td><td>Yes</td><td>タイムスタンプと同じタイムスタンプをRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
     </tbody>
 </table>
 
@@ -53,7 +53,7 @@ one-shot
   "stress" : {
     "lfhf" : 0.5,
     "timeStamp" : 1483241696789,
-    "timeStampString" : "20170101123456.789+0900"
+    "timeStampString" : "2015-05-17T10:02:20+09:00"
   }
 }</pre>
 
@@ -103,7 +103,7 @@ event
         <tr><td colspan="2">ストレス情報</td><td>stress</td><td>object</td><td>Yes</td><td></td></tr>
         <tr><td></td><td colspan="1">LFHF値</td><td>lfhf</td><td>float</td><td>Yes</td><td>ターゲットデバイスによって測定されたLFHF値。</td></tr>
         <tr><td></td><td colspan="1">タイムスタンプ (Unix時刻)</td><td>timeStamp</td><td>long</td><td>Yes</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
-        <tr><td></td><td colspan="1">タイムスタンプ (日付)</td><td>timeStampString</td><td>string</td><td>Yes</td><td>タイムスタンプと同じタイムスタンプを「YYYYMMDDHHMMSS.sss+/-HHMM」の形式で返す。</td></tr>
+        <tr><td></td><td colspan="1">タイムスタンプ (日付)</td><td>timeStampString</td><td>dateTime</td><td>Yes</td><td>タイムスタンプと同じタイムスタンプをRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
     </tbody>
 </table>
 
@@ -115,7 +115,7 @@ event
   "stress" : {
     "lfhf" : 0.5,
     "timeStamp" : 1483241696789,
-    "timeStampString" : "20170101123456.789+0900"
+    "timeStampString" : "2015-05-17T10:02:20+09:00"
   }
 }</pre>
 

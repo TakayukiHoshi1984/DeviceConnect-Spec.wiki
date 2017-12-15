@@ -35,6 +35,8 @@ one-shot
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
         <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
         <tr><td colspan="1">湿度</td><td>humidity</td><td>float</td><td>Yes</td><td>湿度センサーが検知した湿度を通知する。<br>範囲: 0.0 ~ 1.0</td></tr>
+        <tr><td colspan="1">湿度のタイムスタンプ</td><td>timeStamp</td><td>long</td><td>No</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
+        <tr><td colspan="1">湿度のタイムスタンプ文字列</td><td>timeStampString</td><td>dateTime</td><td>No</td><td>タイムスタンプと同じタイムスタンプをRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
     </tbody>
 </table>
 
@@ -43,5 +45,7 @@ one-shot
   "result" : 0,
   "product" : "Example System",
   "version" : "1.0.0",
-  "humidity" : 0.1
+  "humidity" : 0.1,
+  "timeStamp" : 1431856940275,
+  "timeStampString" : "2015-05-17T10:02:20+09:00"
 }</pre>

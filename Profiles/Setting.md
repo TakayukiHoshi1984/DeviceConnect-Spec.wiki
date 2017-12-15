@@ -41,7 +41,7 @@ one-shot
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
         <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
-        <tr><td colspan="1">日付</td><td>date</td><td>dateTime</td><td>Yes</td><td>RFC3339形式の日付。 例: 2014-01-01T00:00:00+0900</td></tr>
+        <tr><td colspan="1">日付</td><td>date</td><td>dateTime</td><td>Yes</td><td>RFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式の日付。 例: 2015-05-17T10:02:20+09:00</td></tr>
     </tbody>
 </table>
 
@@ -50,7 +50,7 @@ one-shot
   "result" : 0,
   "product" : "Example System",
   "version" : "1.0.0",
-  "date" : "2017-01-01 12:34:56+0900"
+  "date" : "2015-05-17T10:02:20+09:00"
 }</pre>
 
 ## <a name="settingDatePut">PUT /gotapi/setting/date</a>
@@ -66,7 +66,7 @@ one-shot
     <tbody>
         <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
         <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。</td></tr>
-        <tr><td>date</td><td>dateTime</td><td>Yes</td><td>RFC3339形式の日付。 例: 2014-01-01T00:00:00+0900</td></tr>
+        <tr><td>date</td><td>dateTime</td><td>Yes</td><td>RFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式の日付。 例: 2015-05-17T10:02:20+09:00</td></tr>
     </tbody>
 </table>
 

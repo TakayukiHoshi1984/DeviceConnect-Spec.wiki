@@ -49,7 +49,7 @@ one-shot
         <tr><td></td><td></td><td colspan="1">方角</td><td>heading</td><td>float</td><td>No</td><td>0～359<br>単位：degree<br>真北に対して右回りで 0 ≦ heading ＜ 360</td></tr>
         <tr><td></td><td></td><td colspan="1">速度</td><td>speed</td><td>float</td><td>No</td><td>単位：m/Sec</td></tr>
         <tr><td></td><td colspan="2">測位時刻</td><td>timeStamp</td><td>float</td><td>Yes</td><td>エポックからのミリ秒</td></tr>
-        <tr><td></td><td colspan="2">測位時刻 (文字列)</td><td>timeStampString</td><td>string</td><td>Yes</td><td>測位時刻を文字列表記<br>[YYYYMMDDHHMMSS.sss+/-HHMM]形式</td></tr>
+        <tr><td></td><td colspan="2">測位時刻 (文字列)</td><td>timeStampString</td><td>dateTime</td><td>Yes</td><td>測位時刻を文字列表記<br>RFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式</td></tr>
     </tbody>
 </table>
 
@@ -69,7 +69,7 @@ one-shot
       "speed" : 0
     },
     "timeStamp" : 1483241696789,
-    "timeStampString" : "20170101123456.789+0900"
+    "timeStampString" : "2015-05-17T10:02:20+09:00"
   }
 }</pre>
 
@@ -109,7 +109,7 @@ one-shot
         <tr><td></td><td></td><td colspan="1">方角</td><td>heading</td><td>float</td><td>No</td><td>0～359<br>単位：degree<br>真北に対して右回りで 0 ≦ heading ＜ 360</td></tr>
         <tr><td></td><td></td><td colspan="1">速度</td><td>speed</td><td>float</td><td>No</td><td>単位：m/Sec</td></tr>
         <tr><td></td><td colspan="2">測位時刻</td><td>timeStamp</td><td>float</td><td>Yes</td><td>エポックからのミリ秒</td></tr>
-        <tr><td></td><td colspan="2">測位時刻 (文字列)</td><td>timeStampString</td><td>string</td><td>Yes</td><td>測位時刻を文字列表記<br>[YYYYMMDDHHMMSS.sss+/-HHMM]形式</td></tr>
+        <tr><td></td><td colspan="2">測位時刻 (文字列)</td><td>timeStampString</td><td>dateTime</td><td>Yes</td><td>測位時刻を文字列表記<br>RFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式</td></tr>
     </tbody>
 </table>
 
@@ -129,7 +129,7 @@ one-shot
       "speed" : 0
     },
     "timeStamp" : 1483241696789,
-    "timeStampString" : "20170101123456.789+0900"
+    "timeStampString" : "2015-05-17T10:02:20+09:00"
   }
 }</pre>
 
@@ -187,7 +187,7 @@ event
         <tr><td></td><td></td><td colspan="1">方角</td><td>heading</td><td>float</td><td>No</td><td>0～359<br>単位：degree<br>真北に対して右回りで 0 ≦ heading ＜ 360</td></tr>
         <tr><td></td><td></td><td colspan="1">速度</td><td>speed</td><td>float</td><td>No</td><td>単位：m/Sec</td></tr>
         <tr><td></td><td colspan="2">測位時刻</td><td>timeStamp</td><td>float</td><td>Yes</td><td>エポックからのミリ秒</td></tr>
-        <tr><td></td><td colspan="2">測位時刻 (文字列)</td><td>timeStampString</td><td>string</td><td>Yes</td><td>測位時刻を文字列表記<br>[YYYYMMDDHHMMSS.sss+/-HHMM]形式</td></tr>
+        <tr><td></td><td colspan="2">測位時刻 (文字列)</td><td>timeStampString</td><td>dateTime</td><td>Yes</td><td>測位時刻を文字列表記<br>RFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式</td></tr>
     </tbody>
 </table>
 
@@ -207,7 +207,7 @@ event
       "speed" : 0
     },
     "timeStamp" : 1483241696789,
-    "timeStampString" : "20170101123456.789+0900"
+    "timeStampString" : "2015-05-17T10:02:20+09:00"
   }
 }</pre>
 

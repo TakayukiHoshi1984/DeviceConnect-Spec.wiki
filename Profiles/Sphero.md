@@ -56,7 +56,8 @@ Spheroの衝突イベントを取得する。
         <tr><td></td><td></td><td colspan="1">x成分</td><td>x</td><td>float</td><td>Yes</td><td>x成分。</td></tr>
         <tr><td></td><td></td><td colspan="1">y成分</td><td>y</td><td>float</td><td>Yes</td><td>y成分。</td></tr>
         <tr><td></td><td colspan="2">衝突速度</td><td>impactSpeed</td><td>float</td><td>No</td><td>衝突速度(単位: cm/s)</td></tr>
-        <tr><td></td><td colspan="2">衝突時刻</td><td>impactTimestamp</td><td>long</td><td>No</td><td>衝突した時間のタイムスタンプ(単位: ミリ秒)</td></tr>
+        <tr><td></td><td colspan="2">衝突時刻</td><td>impactTimeStamp</td><td>long</td><td>No</td><td>衝突した時間のタイムスタンプ(単位: ミリ秒)</td></tr>
+        <tr><td></td><td colspan="2">衝突時刻の文字列</td><td>impactTimeStampString</td><td>dateTime</td><td>No</td><td>衝突した時間のタイムスタンプをRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
     </tbody>
 </table>
 
@@ -76,6 +77,7 @@ Spheroの衝突イベントを取得する。
     },
     "impactSpeed" : 0,
     "impactTimestamp" : 1483241696789,
+    "impactTimeStampString" : "2015-05-17T10:02:20+09:00",
     "impactAcceleration" : {
       "x" : -1.57421875,
       "y" : -1.53076171875,
@@ -139,7 +141,8 @@ Spheroの衝突イベントの受信を開始する。
         <tr><td></td><td></td><td colspan="1">x成分</td><td>x</td><td>float</td><td>Yes</td><td>x成分。</td></tr>
         <tr><td></td><td></td><td colspan="1">y成分</td><td>y</td><td>float</td><td>Yes</td><td>y成分。</td></tr>
         <tr><td></td><td colspan="2">衝突速度</td><td>impactSpeed</td><td>float</td><td>No</td><td>衝突速度(単位: cm/s)</td></tr>
-        <tr><td></td><td colspan="2">衝突時刻</td><td>impactTimestamp</td><td>long</td><td>No</td><td>衝突した時間のタイムスタンプ(単位: ミリ秒)</td></tr>
+        <tr><td></td><td colspan="2">衝突時刻</td><td>impactTimeStamp</td><td>long</td><td>No</td><td>衝突した時間のタイムスタンプ(単位: ミリ秒)</td></tr>
+        <tr><td></td><td colspan="2">衝突時刻の文字列</td><td>impactTimeStampString</td><td>dateTime</td><td>No</td><td>衝突した時間のタイムスタンプをRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
     </tbody>
 </table>
 
@@ -159,7 +162,8 @@ Spheroの衝突イベントの受信を開始する。
       "y" : 75
     },
     "impactSpeed" : 0,
-    "impactTimestamp" : 1483241696789,
+    "impactTimeStamp" : 1483241696789,
+    "impactTimeStampString" : "2015-05-17T10:02:20+09:00",
     "impactAcceleration" : {
       "x" : -1.57421875,
       "y" : -1.53076171875,

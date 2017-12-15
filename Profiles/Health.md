@@ -53,7 +53,7 @@ one-shot
         <tr><td></td><td></td><td colspan="1">心拍数の単位</td><td>unit</td><td>string</td><td>Yes</td><td>「beat per min」のように人間がわかるように単位を返す。取得できない場合は、空文字を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">心拍数の単位コード</td><td>unitCode</td><td>string</td><td>Yes</td><td>「264864」という「beat per min」を意味するコードを返す。取得できない場合は、空文字を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">心拍数のタイムスタンプ</td><td>timeStamp</td><td>long</td><td>Yes</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
-        <tr><td></td><td></td><td colspan="1">心拍数のタイムスタンプ文字列</td><td>timeStampString</td><td>string</td><td>Yes</td><td>タイムスタンプと同じタイムスタンプを「YYYYMMDDHHMMSS.sss+/-HHMM」の形式で返す。</td></tr>
+        <tr><td></td><td></td><td colspan="1">心拍数のタイムスタンプ文字列</td><td>timeStampString</td><td>dateTime</td><td>Yes</td><td>タイムスタンプと同じタイムスタンプをRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
         <tr><td></td><td colspan="2">RR間隔オブジェクト</td><td>rr</td><td>object</td><td>No</td><td>RR間隔値の情報を持つ。</td></tr>
         <tr><td></td><td></td><td colspan="1">RR間隔値</td><td>value</td><td>integer</td><td>No</td><td>ターゲットデバイスで測定したRR間隔を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">RR間隔のMDER Float値</td><td>mderFloat</td><td>string</td><td>No</td><td>RR間隔値のMDERFloat値を返す。</td></tr>
@@ -62,7 +62,7 @@ one-shot
         <tr><td></td><td></td><td colspan="1">RR間隔の単位</td><td>unit</td><td>string</td><td>No</td><td>RR間隔の単位を表す「ms」を返す。取得できない場合は、空文字を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">RR間隔の単位コード</td><td>unitCode</td><td>string</td><td>No</td><td>RR間隔の単位であるmsを表す「264338」を返す。取得できない場合は、空文字を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">RR間隔のタイムスタンプ</td><td>timeStamp</td><td>long</td><td>No</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
-        <tr><td></td><td></td><td colspan="1">RR間隔のタイムスタンプ文字列</td><td>timeStampString</td><td>string</td><td>No</td><td>タイムスタンプと同じタイムスタンプを「YYYYMMDDHHMMSS.sss+/-HHMM」の形式で返す。</td></tr>
+        <tr><td></td><td></td><td colspan="1">RR間隔のタイムスタンプ文字列</td><td>timeStampString</td><td>dateTime</td><td>No</td><td>タイムスタンプと同じタイムスタンプをRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
         <tr><td></td><td colspan="2">消費エネルギーオブジェクト</td><td>energy</td><td>object</td><td>No</td><td>消費エネルギーの情報を持つ。</td></tr>
         <tr><td></td><td></td><td colspan="1">消費エネルギー</td><td>value</td><td>integer</td><td>No</td><td>ターゲットデバイスで測定した消費エネルギー値を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">消費エネルギーのMDER Float値</td><td>mderFloat</td><td>string</td><td>No</td><td>消費エネルギー値のMDERFloat値を返す。</td></tr>
@@ -71,7 +71,7 @@ one-shot
         <tr><td></td><td></td><td colspan="1">消費エネルギーの単位</td><td>unit</td><td>string</td><td>No</td><td>消費エネルギー値の単位を表す「Calories」を返す。取得できない場合は、空文字を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">消費エネルギーの単位コード</td><td>unitCode</td><td>string</td><td>No</td><td>消費エネルギー値の単位であるCaloriesを表す「6784」を返す。取得できない場合は、空文字を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">消費エネルギーのタイムスタンプ</td><td>timeStamp</td><td>long</td><td>No</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
-        <tr><td></td><td></td><td colspan="1">消費エネルギーのタイムスタンプ文字列</td><td>timeStampString</td><td>string</td><td>No</td><td>タイムスタンプと同じタイムスタンプを「YYYYMMDDHHMMSS.sss+/-HHMM」の形式で返す。</td></tr>
+        <tr><td></td><td></td><td colspan="1">消費エネルギーのタイムスタンプ文字列</td><td>timeStampString</td><td>dateTime</td><td>No</td><td>タイムスタンプと同じタイムスタンプをRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
         <tr><td></td><td colspan="2">デバイスオブジェクト</td><td>device</td><td>object</td><td>Yes</td><td>健康機器の情報を持つ。</td></tr>
         <tr><td></td><td></td><td colspan="1">プロダクト名</td><td>productName</td><td>string</td><td>Yes</td><td>ターゲットデバイスの製品名。取得できない時は任意のアルゴリズムでデバイス名を生成。</td></tr>
         <tr><td></td><td></td><td colspan="1">メーカ名</td><td>manufacturerName</td><td>string</td><td>Yes</td><td>ターゲットデバイスのメーカ名。取得できない場合は空文字を指定。</td></tr>
@@ -101,7 +101,7 @@ one-shot
       "unit" : "beat per min",
       "unitCode" : 264864,
       "timeStamp" : 1483241696789,
-      "timeStampString" : "20170101123456.789+0900"
+      "timeStampString" : "2015-05-17T10:02:20+09:00"
     },
     "rr" : {
       "value" : 909.1796875,
@@ -111,7 +111,7 @@ one-shot
       "unit" : "ms",
       "unitCode" : 264338,
       "timeStamp" : 1483241696789,
-      "timeStampString" : "20170101123456.789+0900"
+      "timeStampString" : "2015-05-17T10:02:20+09:00"
     },
     "energy" : {
       "value" : 0,
@@ -121,7 +121,7 @@ one-shot
       "unit" : "Calories",
       "unitCode" : 6784,
       "timeStamp" : 1483241696789,
-      "timeStampString" : "20170101123456.789+0900"
+      "timeStampString" : "2015-05-17T10:02:20+09:00"
     },
     "device" : {
       "productName" : "DUMMY DEVICE",
@@ -193,7 +193,7 @@ event
         <tr><td></td><td></td><td colspan="1">心拍数の単位</td><td>unit</td><td>string</td><td>Yes</td><td>「beat per min」のように人間がわかるように単位を返す。取得できない場合は、空文字を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">心拍数の単位コード</td><td>unitCode</td><td>string</td><td>Yes</td><td>「264864」という「beat per min」を意味するコードを返す。取得できない場合は、空文字を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">心拍数のタイムスタンプ</td><td>timeStamp</td><td>long</td><td>Yes</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
-        <tr><td></td><td></td><td colspan="1">心拍数のタイムスタンプ文字列</td><td>timeStampString</td><td>string</td><td>Yes</td><td>タイムスタンプと同じタイムスタンプを「YYYYMMDDHHMMSS.sss+/-HHMM」の形式で返す。</td></tr>
+        <tr><td></td><td></td><td colspan="1">心拍数のタイムスタンプ文字列</td><td>timeStampString</td><td>dateTime</td><td>Yes</td><td>タイムスタンプと同じタイムスタンプをRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
         <tr><td></td><td colspan="2">RR間隔オブジェクト</td><td>rr</td><td>object</td><td>No</td><td>RR間隔値の情報を持つ。</td></tr>
         <tr><td></td><td></td><td colspan="1">RR間隔値</td><td>value</td><td>integer</td><td>No</td><td>ターゲットデバイスで測定したRR間隔を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">RR間隔のMDER Float値</td><td>mderFloat</td><td>string</td><td>No</td><td>RR間隔値のMDERFloat値を返す。</td></tr>
@@ -202,7 +202,7 @@ event
         <tr><td></td><td></td><td colspan="1">RR間隔の単位</td><td>unit</td><td>string</td><td>No</td><td>RR間隔の単位を表す「ms」を返す。取得できない場合は、空文字を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">RR間隔の単位コード</td><td>unitCode</td><td>string</td><td>No</td><td>RR間隔の単位であるmsを表す「264338」を返す。取得できない場合は、空文字を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">RR間隔のタイムスタンプ</td><td>timeStamp</td><td>long</td><td>No</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
-        <tr><td></td><td></td><td colspan="1">RR間隔のタイムスタンプ文字列</td><td>timeStampString</td><td>string</td><td>No</td><td>タイムスタンプと同じタイムスタンプを「YYYYMMDDHHMMSS.sss+/-HHMM」の形式で返す。</td></tr>
+        <tr><td></td><td></td><td colspan="1">RR間隔のタイムスタンプ文字列</td><td>timeStampString</td><td>dateTime</td><td>No</td><td>タイムスタンプと同じタイムスタンプをRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
         <tr><td></td><td colspan="2">消費エネルギーオブジェクト</td><td>energy</td><td>object</td><td>No</td><td>消費エネルギーの情報を持つ。</td></tr>
         <tr><td></td><td></td><td colspan="1">消費エネルギー</td><td>value</td><td>integer</td><td>No</td><td>ターゲットデバイスで測定した消費エネルギー値を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">消費エネルギーのMDER Float値</td><td>mderFloat</td><td>string</td><td>No</td><td>消費エネルギー値のMDERFloat値を返す。</td></tr>
@@ -211,7 +211,7 @@ event
         <tr><td></td><td></td><td colspan="1">消費エネルギーの単位</td><td>unit</td><td>string</td><td>No</td><td>消費エネルギー値の単位を表す「Calories」を返す。取得できない場合は、空文字を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">消費エネルギーの単位コード</td><td>unitCode</td><td>string</td><td>No</td><td>消費エネルギー値の単位であるCaloriesを表す「6784」を返す。取得できない場合は、空文字を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">消費エネルギーのタイムスタンプ</td><td>timeStamp</td><td>long</td><td>No</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
-        <tr><td></td><td></td><td colspan="1">消費エネルギーのタイムスタンプ文字列</td><td>timeStampString</td><td>string</td><td>No</td><td>タイムスタンプと同じタイムスタンプを「YYYYMMDDHHMMSS.sss+/-HHMM」の形式で返す。</td></tr>
+        <tr><td></td><td></td><td colspan="1">消費エネルギーのタイムスタンプ文字列</td><td>timeStampString</td><td>dateTime</td><td>No</td><td>タイムスタンプと同じタイムスタンプをRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
         <tr><td></td><td colspan="2">デバイスオブジェクト</td><td>device</td><td>object</td><td>Yes</td><td>健康機器の情報を持つ。</td></tr>
         <tr><td></td><td></td><td colspan="1">プロダクト名</td><td>productName</td><td>string</td><td>Yes</td><td>ターゲットデバイスの製品名。取得できない時は任意のアルゴリズムでデバイス名を生成。</td></tr>
         <tr><td></td><td></td><td colspan="1">メーカ名</td><td>manufacturerName</td><td>string</td><td>Yes</td><td>ターゲットデバイスのメーカ名。取得できない場合は空文字を指定。</td></tr>
@@ -241,7 +241,7 @@ event
       "unit" : "beat per min",
       "unitCode" : 264864,
       "timeStamp" : 1483241696789,
-      "timeStampString" : "20170101123456.789+0900"
+      "timeStampString" : "2015-05-17T10:02:20+09:00"
     },
     "rr" : {
       "value" : 909.1796875,
@@ -251,7 +251,7 @@ event
       "unit" : "ms",
       "unitCode" : 264338,
       "timeStamp" : 1483241696789,
-      "timeStampString" : "20170101123456.789+0900"
+      "timeStampString" : "2015-05-17T10:02:20+09:00"
     },
     "energy" : {
       "value" : 0,
@@ -261,7 +261,7 @@ event
       "unit" : "Calories",
       "unitCode" : 6784,
       "timeStamp" : 1483241696789,
-      "timeStampString" : "20170101123456.789+0900"
+      "timeStampString" : "2015-05-17T10:02:20+09:00"
     },
     "device" : {
       "productName" : "DUMMY DEVICE",
@@ -480,7 +480,7 @@ one-shot
         <tr><td></td><td></td><td colspan="1">心拍数の単位</td><td>unit</td><td>string</td><td>Yes</td><td>「beat per min」のように人間がわかるように単位を返す。取得できない場合は、空文字を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">心拍数の単位コード</td><td>unitCode</td><td>string</td><td>Yes</td><td>「264864」という「beat per min」を意味するコードを返す。取得できない場合は、空文字を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">心拍数のタイムスタンプ</td><td>timeStamp</td><td>long</td><td>Yes</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
-        <tr><td></td><td></td><td colspan="1">心拍数のタイムスタンプ文字列</td><td>timeStampString</td><td>string</td><td>Yes</td><td>タイムスタンプと同じタイムスタンプを「YYYYMMDDHHMMSS.sss+/-HHMM」の形式で返す。</td></tr>
+        <tr><td></td><td></td><td colspan="1">心拍数のタイムスタンプ文字列</td><td>timeStampString</td><td>dateTime</td><td>Yes</td><td>タイムスタンプと同じタイムスタンプをRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
         <tr><td></td><td colspan="2">RR間隔オブジェクト</td><td>rr</td><td>object</td><td>No</td><td>RR間隔値の情報を持つ。</td></tr>
         <tr><td></td><td></td><td colspan="1">RR間隔値</td><td>value</td><td>integer</td><td>No</td><td>ターゲットデバイスで測定したRR間隔を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">RR間隔のMDER Float値</td><td>mderFloat</td><td>string</td><td>No</td><td>RR間隔値のMDERFloat値を返す。</td></tr>
@@ -489,7 +489,7 @@ one-shot
         <tr><td></td><td></td><td colspan="1">RR間隔の単位</td><td>unit</td><td>string</td><td>No</td><td>RR間隔の単位を表す「ms」を返す。取得できない場合は、空文字を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">RR間隔の単位コード</td><td>unitCode</td><td>string</td><td>No</td><td>RR間隔の単位であるmsを表す「264338」を返す。取得できない場合は、空文字を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">RR間隔のタイムスタンプ</td><td>timeStamp</td><td>long</td><td>No</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
-        <tr><td></td><td></td><td colspan="1">RR間隔のタイムスタンプ文字列</td><td>timeStampString</td><td>string</td><td>No</td><td>タイムスタンプと同じタイムスタンプを「YYYYMMDDHHMMSS.sss+/-HHMM」の形式で返す。</td></tr>
+        <tr><td></td><td></td><td colspan="1">RR間隔のタイムスタンプ文字列</td><td>timeStampString</td><td>dateTime</td><td>No</td><td>タイムスタンプと同じタイムスタンプをRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
         <tr><td></td><td colspan="2">消費エネルギーオブジェクト</td><td>energy</td><td>object</td><td>No</td><td>消費エネルギーの情報を持つ。</td></tr>
         <tr><td></td><td></td><td colspan="1">消費エネルギー</td><td>value</td><td>integer</td><td>No</td><td>ターゲットデバイスで測定した消費エネルギー値を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">消費エネルギーのMDER Float値</td><td>mderFloat</td><td>string</td><td>No</td><td>消費エネルギー値のMDERFloat値を返す。</td></tr>
@@ -498,7 +498,7 @@ one-shot
         <tr><td></td><td></td><td colspan="1">消費エネルギーの単位</td><td>unit</td><td>string</td><td>No</td><td>消費エネルギー値の単位を表す「Calories」を返す。取得できない場合は、空文字を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">消費エネルギーの単位コード</td><td>unitCode</td><td>string</td><td>No</td><td>消費エネルギー値の単位であるCaloriesを表す「6784」を返す。取得できない場合は、空文字を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">消費エネルギーのタイムスタンプ</td><td>timeStamp</td><td>long</td><td>No</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
-        <tr><td></td><td></td><td colspan="1">消費エネルギーのタイムスタンプ文字列</td><td>timeStampString</td><td>string</td><td>No</td><td>タイムスタンプと同じタイムスタンプを「YYYYMMDDHHMMSS.sss+/-HHMM」の形式で返す。</td></tr>
+        <tr><td></td><td></td><td colspan="1">消費エネルギーのタイムスタンプ文字列</td><td>timeStampString</td><td>dateTime</td><td>No</td><td>タイムスタンプと同じタイムスタンプをRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
         <tr><td></td><td colspan="2">デバイスオブジェクト</td><td>device</td><td>object</td><td>Yes</td><td>健康機器の情報を持つ。</td></tr>
         <tr><td></td><td></td><td colspan="1">プロダクト名</td><td>productName</td><td>string</td><td>Yes</td><td>ターゲットデバイスの製品名。取得できない時は任意のアルゴリズムでデバイス名を生成。</td></tr>
         <tr><td></td><td></td><td colspan="1">メーカ名</td><td>manufacturerName</td><td>string</td><td>Yes</td><td>ターゲットデバイスのメーカ名。取得できない場合は空文字を指定。</td></tr>
@@ -528,7 +528,7 @@ one-shot
       "unit" : "beat per min",
       "unitCode" : 264864,
       "timeStamp" : 1483241696789,
-      "timeStampString" : "20170101123456.789+0900"
+      "timeStampString" : "2015-05-17T10:02:20+09:00"
     },
     "rr" : {
       "value" : 909.1796875,
@@ -538,7 +538,7 @@ one-shot
       "unit" : "ms",
       "unitCode" : 264338,
       "timeStamp" : 1483241696789,
-      "timeStampString" : "20170101123456.789+0900"
+      "timeStampString" : "2015-05-17T10:02:20+09:00"
     },
     "energy" : {
       "value" : 0,
@@ -548,7 +548,7 @@ one-shot
       "unit" : "Calories",
       "unitCode" : 6784,
       "timeStamp" : 1483241696789,
-      "timeStampString" : "20170101123456.789+0900"
+      "timeStampString" : "2015-05-17T10:02:20+09:00"
     },
     "device" : {
       "productName" : "DUMMY DEVICE",
@@ -620,7 +620,7 @@ event
         <tr><td></td><td></td><td colspan="1">心拍数の単位</td><td>unit</td><td>string</td><td>Yes</td><td>「beat per min」のように人間がわかるように単位を返す。取得できない場合は、空文字を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">心拍数の単位コード</td><td>unitCode</td><td>string</td><td>Yes</td><td>「264864」という「beat per min」を意味するコードを返す。取得できない場合は、空文字を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">心拍数のタイムスタンプ</td><td>timeStamp</td><td>long</td><td>Yes</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
-        <tr><td></td><td></td><td colspan="1">心拍数のタイムスタンプ文字列</td><td>timeStampString</td><td>string</td><td>Yes</td><td>タイムスタンプと同じタイムスタンプを「YYYYMMDDHHMMSS.sss+/-HHMM」の形式で返す。</td></tr>
+        <tr><td></td><td></td><td colspan="1">心拍数のタイムスタンプ文字列</td><td>timeStampString</td><td>dateTime</td><td>Yes</td><td>タイムスタンプと同じタイムスタンプをRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
         <tr><td></td><td colspan="2">RR間隔オブジェクト</td><td>rr</td><td>object</td><td>No</td><td>RR間隔値の情報を持つ。</td></tr>
         <tr><td></td><td></td><td colspan="1">RR間隔値</td><td>value</td><td>integer</td><td>No</td><td>ターゲットデバイスで測定したRR間隔を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">RR間隔のMDER Float値</td><td>mderFloat</td><td>string</td><td>No</td><td>RR間隔値のMDERFloat値を返す。</td></tr>
@@ -629,7 +629,7 @@ event
         <tr><td></td><td></td><td colspan="1">RR間隔の単位</td><td>unit</td><td>string</td><td>No</td><td>RR間隔の単位を表す「ms」を返す。取得できない場合は、空文字を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">RR間隔の単位コード</td><td>unitCode</td><td>string</td><td>No</td><td>RR間隔の単位であるmsを表す「264338」を返す。取得できない場合は、空文字を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">RR間隔のタイムスタンプ</td><td>timeStamp</td><td>long</td><td>No</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
-        <tr><td></td><td></td><td colspan="1">RR間隔のタイムスタンプ文字列</td><td>timeStampString</td><td>string</td><td>No</td><td>タイムスタンプと同じタイムスタンプを「YYYYMMDDHHMMSS.sss+/-HHMM」の形式で返す。</td></tr>
+        <tr><td></td><td></td><td colspan="1">RR間隔のタイムスタンプ文字列</td><td>timeStampString</td><td>dateTime</td><td>No</td><td>タイムスタンプと同じタイムスタンプをRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
         <tr><td></td><td colspan="2">消費エネルギーオブジェクト</td><td>energy</td><td>object</td><td>No</td><td>消費エネルギーの情報を持つ。</td></tr>
         <tr><td></td><td></td><td colspan="1">消費エネルギー</td><td>value</td><td>integer</td><td>No</td><td>ターゲットデバイスで測定した消費エネルギー値を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">消費エネルギーのMDER Float値</td><td>mderFloat</td><td>string</td><td>No</td><td>消費エネルギー値のMDERFloat値を返す。</td></tr>
@@ -638,7 +638,7 @@ event
         <tr><td></td><td></td><td colspan="1">消費エネルギーの単位</td><td>unit</td><td>string</td><td>No</td><td>消費エネルギー値の単位を表す「Calories」を返す。取得できない場合は、空文字を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">消費エネルギーの単位コード</td><td>unitCode</td><td>string</td><td>No</td><td>消費エネルギー値の単位であるCaloriesを表す「6784」を返す。取得できない場合は、空文字を返す。</td></tr>
         <tr><td></td><td></td><td colspan="1">消費エネルギーのタイムスタンプ</td><td>timeStamp</td><td>long</td><td>No</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
-        <tr><td></td><td></td><td colspan="1">消費エネルギーのタイムスタンプ文字列</td><td>timeStampString</td><td>string</td><td>No</td><td>タイムスタンプと同じタイムスタンプを「YYYYMMDDHHMMSS.sss+/-HHMM」の形式で返す。</td></tr>
+        <tr><td></td><td></td><td colspan="1">消費エネルギーのタイムスタンプ文字列</td><td>timeStampString</td><td>dateTime</td><td>No</td><td>タイムスタンプと同じタイムスタンプをRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
         <tr><td></td><td colspan="2">デバイスオブジェクト</td><td>device</td><td>object</td><td>Yes</td><td>健康機器の情報を持つ。</td></tr>
         <tr><td></td><td></td><td colspan="1">プロダクト名</td><td>productName</td><td>string</td><td>Yes</td><td>ターゲットデバイスの製品名。取得できない時は任意のアルゴリズムでデバイス名を生成。</td></tr>
         <tr><td></td><td></td><td colspan="1">メーカ名</td><td>manufacturerName</td><td>string</td><td>Yes</td><td>ターゲットデバイスのメーカ名。取得できない場合は空文字を指定。</td></tr>
@@ -668,7 +668,7 @@ event
       "unit" : "beat per min",
       "unitCode" : 264864,
       "timeStamp" : 1483241696789,
-      "timeStampString" : "20170101123456.789+0900"
+      "timeStampString" : "2015-05-17T10:02:20+09:00"
     },
     "rr" : {
       "value" : 909.1796875,
@@ -678,7 +678,7 @@ event
       "unit" : "ms",
       "unitCode" : 264338,
       "timeStamp" : 1483241696789,
-      "timeStampString" : "20170101123456.789+0900"
+      "timeStampString" : "2015-05-17T10:02:20+09:00"
     },
     "energy" : {
       "value" : 0,
@@ -688,7 +688,7 @@ event
       "unit" : "Calories",
       "unitCode" : 6784,
       "timeStamp" : 1483241696789,
-      "timeStampString" : "20170101123456.789+0900"
+      "timeStampString" : "2015-05-17T10:02:20+09:00"
     },
     "device" : {
       "productName" : "DUMMY DEVICE",

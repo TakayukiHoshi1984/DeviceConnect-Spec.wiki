@@ -40,6 +40,8 @@ typeはそれぞれ、1:摂氏、2:華氏を表している。
         <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
         <tr><td colspan="1">温度</td><td>tempareture</td><td>float</td><td>Yes</td><td>温度の値。</td></tr>
         <tr><td colspan="1">単位</td><td>type</td><td>integer</td><td>Yes</td><td>1:摂氏、2:華氏</td></tr>
+        <tr><td colspan="1">温度のタイムスタンプ</td><td>timeStamp</td><td>long</td><td>No</td><td>測定が行われた測定時間。ミリ秒のUnixタイムスタンプで返す。</td></tr>
+        <tr><td colspan="1">温度のタイムスタンプ文字列</td><td>timeStampString</td><td>dateTime</td><td>No</td><td>タイムスタンプと同じタイムスタンプをRFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」の形式で返す。</td></tr>
     </tbody>
 </table>
 
@@ -49,7 +51,9 @@ typeはそれぞれ、1:摂氏、2:華氏を表している。
   "version" : "1.0",
   "result" : 0,
   "temperature" : 25,
-  "type" : 1
+  "type" : 1,
+  "timeStamp" : 1431856940275,
+  "timeStampString" : "2015-05-17T10:02:20+09:00"
 }</pre>
 
 ## <a name="temperaturePut">PUT /gotapi/temperature</a>

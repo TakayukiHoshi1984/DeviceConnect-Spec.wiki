@@ -217,7 +217,7 @@ one-shot
     <tbody>
         <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
         <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。<br>取得対象スマートデバイス</td></tr>
-        <tr><td>date</td><td>dateTime</td><td>No</td><td>取得日付。<br>RFC 3339 例: 2014-01-01T00:00:00+0900<br>省略時はAPI実行日時が指定される</td></tr>
+        <tr><td>date</td><td>dateTime</td><td>No</td><td>取得日付。<br>RFC3339「yyyy-MM-dd'T'HH:mm:ssZZZZZ」形式<br>省略時はAPI実行日時が指定される</td></tr>
         <tr><td>unit</td><td>string</td><td>No</td><td>積算電力量単位。積算電力量の単位を指定。<br>省略時は'Wh'</td></tr>
         <tr><td>count</td><td>integer</td><td>No</td><td>積算電力量コマ数。24時間分の積算電力量を指定数で返す。<br>24: 24分割＝１時間単位（デフォルト）<br>48: 48分割＝30分単位</td></tr>
         <tr><td>powerFlow</td><td>string</td><td>No</td><td>積算電力量方向指定。取得する積算電力量の方向を指定。<br>normal : 正方向<br>reverse : 逆方向<br>省略時はnormal (正方向)</td></tr>
