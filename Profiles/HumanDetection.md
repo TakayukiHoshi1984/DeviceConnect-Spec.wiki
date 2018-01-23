@@ -376,7 +376,7 @@ one-shot
         <tr><td>faceDirectionThreshold</td><td>float</td><td>No</td><td>顔向き推定しきい値。省略時はデバイス初期値。<br>設定できる値の範囲:0.0~1.0</td></tr>
         <tr><td>gazeThreshold</td><td>float</td><td>No</td><td>視線推定しきい値。省略時はデバイス初期値。<br>設定できる値の範囲:0.0~1.0</td></tr>
         <tr><td>expressionThreshold</td><td>float</td><td>No</td><td>表情推定しきい値。省略時はデバイス初期値。<br>設定できる値の範囲:0.0~1.0</td></tr>
-        <tr><td>options</td><td>array(string)</td><td>No</td><td>利用するオプション機能。利用するオプション機能を指定する。複数指定可能。省略時は指定なし。<br>※使用できるオプションは無し。</td></tr>
+        <tr><td>options</td><td>array(string)</td><td>No</td><td>利用するオプション機能。利用するオプション機能を指定する。複数指定可能。省略時は指定なし。<br>※使用できるオプションはデバイスプラグインによって違う。<br>例)eye, nose, mouth, blink,age,gender,faceDirection,gaze,expressionをカンマ区切りで指定することで、それぞれの検出値がある場合はレスポンスに含めることができる。ただし、デバイスによって対応していない値がある。</td></tr>
     </tbody>
 </table>
 
@@ -389,6 +389,11 @@ one-shot
         <tr><td colspan="3">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
         <tr><td colspan="3">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
         <tr><td colspan="3">顔検出リスト</td><td>faceDetects</td><td>array(object)</td><td>Yes</td><td>検出された数分出現する。</td></tr>
+        <tr><td></td><td colspan="2">検出領域の中心X座標</td><td>x</td><td>float</td><td>Yes</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="2">検出領域の中心Y座標</td><td>y</td><td>float</td><td>Yes</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="2">検出領域のX方向の幅</td><td>width</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="2">検出領域のY方向の幅</td><td>height</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="2">解析の信頼度</td><td>confidence</td><td>float</td><td>Yes</td><td>0.0~1.0</td></tr>
         <tr><td></td><td colspan="2">目検出情報</td><td>eyePoints</td><td>object</td><td>No</td><td></td></tr>
         <tr><td></td><td></td><td colspan="1">左目の中心座標(x)</td><td>leftEyeX</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
         <tr><td></td><td></td><td colspan="1">左目の中心座標(y)</td><td>leftEyeY</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
@@ -442,6 +447,11 @@ one-shot
   "product" : "Example System",
   "version" : "1.0.0",
   "faceDetects" : [ {
+    "x" : 0.9515625,
+    "y" : 0.9592592592592593,
+    "width" : 0.03177083333333333,
+    "height" : 0.05648148148148148,
+    "confidence" : 0.619,
     "ageResults" : {
       "age" : "35",
       "confidence" : "0.82"
@@ -487,7 +497,7 @@ event
         <tr><td>gazeThreshold</td><td>float</td><td>No</td><td>視線推定しきい値。省略時はデバイス初期値。<br>設定できる値の範囲:0.0~1.0</td></tr>
         <tr><td>expressionThreshold</td><td>float</td><td>No</td><td>表情推定しきい値。省略時はデバイス初期値。<br>設定できる値の範囲:0.0~1.0</td></tr>
         <tr><td>interval</td><td>long</td><td>No</td><td>デバイスプラグインがイベントを送信する間隔。</td></tr>
-        <tr><td>options</td><td>array(string)</td><td>No</td><td>利用するオプション機能。利用するオプション機能を指定する。複数指定可能。省略時は指定なし。<br>※使用できるオプションは無し。</td></tr>
+        <tr><td>options</td><td>array(string)</td><td>No</td><td>利用するオプション機能。利用するオプション機能を指定する。複数指定可能。省略時は指定なし。<br>※使用できるオプションはデバイスプラグインによって違う。<br>例)eye, nose, mouth, blink,age,gender,faceDirection,gaze,expressionをカンマ区切りで指定することで、それぞれの検出値がある場合はレスポンスに含めることができる。ただし、デバイスによって対応していない値がある。</td></tr>
     </tbody>
 </table>
 
@@ -518,6 +528,11 @@ event
         <tr><td colspan="3">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
         <tr><td colspan="3">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
         <tr><td colspan="3">顔検出リスト</td><td>faceDetects</td><td>array(object)</td><td>Yes</td><td>検出された数分出現する。</td></tr>
+        <tr><td></td><td colspan="2">検出領域の中心X座標</td><td>x</td><td>float</td><td>Yes</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="2">検出領域の中心Y座標</td><td>y</td><td>float</td><td>Yes</td><td>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="2">検出領域のX方向の幅</td><td>width</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="2">検出領域のY方向の幅</td><td>height</td><td>float</td><td>No</td><td>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td></tr>
+        <tr><td></td><td colspan="2">解析の信頼度</td><td>confidence</td><td>float</td><td>Yes</td><td>0.0~1.0</td></tr>
         <tr><td></td><td colspan="2">目検出情報</td><td>eyePoints</td><td>object</td><td>No</td><td></td></tr>
         <tr><td></td><td></td><td colspan="1">左目の中心座標(x)</td><td>leftEyeX</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
         <tr><td></td><td></td><td colspan="1">左目の中心座標(y)</td><td>leftEyeY</td><td>float</td><td>No</td><td>0.0~1.0</td></tr>
@@ -571,6 +586,11 @@ event
   "profile" : "humandetection",
   "attribute" : "onfacedetection",
   "faceDetects" : [ {
+    "x" : 0.9515625,
+    "y" : 0.9592592592592593,
+    "width" : 0.03177083333333333,
+    "height" : 0.05648148148148148,
+    "confidence" : 0.619,
     "ageResults" : {
       "age" : "35",
       "confidence" : "0.82"
