@@ -41,7 +41,7 @@ one-shot
         <tr><td>type</td><td>integer</td><td>Yes</td><td>通知タイプ。通知のタイプを識別する。<br>0: 音声通話着信<br>1: メール着信<br>2: SMS着信<br>3: イベント</td></tr>
         <tr><td>dir</td><td>string</td><td>No</td><td>向き。メッセージの文字の向き。<br>auto: 自動<br>rtl: 右から左<br>ltr: 左から右</td></tr>
         <tr><td>lang</td><td>string</td><td>No</td><td>言語。メッセージの言語。 ref. BCP47</td></tr>
-        <tr><td>body</td><td>string</td><td>No</td><td>サービスID。取得対象スマートデバイス</td></tr>
+        <tr><td>body</td><td>string</td><td>No</td><td>表示させる文字列。</td></tr>
         <tr><td>tag</td><td>string</td><td>No</td><td>タグ。任意タグ文字列 カンマ(,)区切りで任意個数指定。</td></tr>
         <tr><td>uri</td><td>string</td><td>No</td><td>アイコン。アイコンファイルのURI。</td></tr>
     </tbody>
