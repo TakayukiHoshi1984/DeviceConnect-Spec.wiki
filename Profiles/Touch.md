@@ -14,6 +14,9 @@
         <tr><td><a href="#touchOnTouchCancelGet">GET /gotapi/touch/onTouchCancel</a></td><td>デバイスでタッチがキャンセルされたイベントを取得する。</td></tr>
         <tr><td><a href="#touchOnTouchCancelPut">PUT /gotapi/touch/onTouchCancel</a></td><td>デバイスでタッチがキャンセルされたイベントの受信を開始する。</td></tr>
         <tr><td><a href="#touchOnTouchCancelDelete">DELETE /gotapi/touch/onTouchCancel</a></td><td>当該イベントの通知を停止する。</td></tr>
+        <tr><td><a href="#touchOnTouchChangeGet">GET /gotapi/touch/onTouchChange</a></td><td>デバイスでタッチされた座標と状態をイベントとして取得する。</td></tr>
+        <tr><td><a href="#touchOnTouchChangePut">PUT /gotapi/touch/onTouchChange</a></td><td>デバイスでタッチされた座標と状態をイベントとしての受信を開始する。</td></tr>
+        <tr><td><a href="#touchOnTouchChangeDelete">DELETE /gotapi/touch/onTouchChange</a></td><td>当該イベントの通知を停止する。</td></tr>
         <tr><td><a href="#touchOnTouchEndGet">GET /gotapi/touch/onTouchEnd</a></td><td>デバイスでタッチが終了したイベントを取得する。</td></tr>
         <tr><td><a href="#touchOnTouchEndPut">PUT /gotapi/touch/onTouchEnd</a></td><td>デバイスでタッチが終了したイベントの受信を開始する。</td></tr>
         <tr><td><a href="#touchOnTouchEndDelete">DELETE /gotapi/touch/onTouchEnd</a></td><td>当該イベントの通知を停止する。</td></tr>
@@ -459,6 +462,161 @@ event
 }</pre>
 
 ## <a name="touchOnTouchCancelDelete">DELETE /gotapi/touch/onTouchCancel</a>
+
+### 種別
+event
+
+### 概要
+当該イベントの通知を停止する。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0"
+}</pre>
+
+## <a name="touchOnTouchChangeGet">GET /gotapi/touch/onTouchChange</a>
+
+### 種別
+one-shot
+
+### 概要
+デバイスでタッチされた座標と状態をイベントとして取得する。
+
+プラグイン側でキャッシュしている最新のイベントメッセージを1つ取得する。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">タッチの状態</td><td>state</td><td>string</td><td>No</td><td>start:タッチを開始した。<br>end:タッチが終了した。<br>doubletap:ダブルタップが行われた。<br>move:タッチされ続けている。<br>cancel:タッチが中断された。<br></td></tr>
+        <tr><td colspan="2">タッチ情報の配列</td><td>touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
+        <tr><td></td><td colspan="1">ID</td><td>id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
+        <tr><td></td><td colspan="1">x座標</td><td>x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
+        <tr><td></td><td colspan="1">y座標</td><td>y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0",
+  "touch" : {
+    "touches" : [ {
+      "x" : 192,
+      "y" : 168,
+      "id" : 0
+    }, {
+      "x" : 54,
+      "y" : 200,
+      "id" : 1
+    } ]
+  }
+}</pre>
+
+## <a name="touchOnTouchChangePut">PUT /gotapi/touch/onTouchChange</a>
+
+### 種別
+event
+
+### 概要
+デバイスでタッチされた座標と状態をイベントとしての受信を開始する。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。</td></tr>
+        <tr><td>interval</td><td>long</td><td>No</td><td>イベント受信間隔。単位：mSec</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0"
+}</pre>
+
+### イベント
+<table>
+    <tbody>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="2">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="2">タッチの状態</td><td>state</td><td>string</td><td>No</td><td>start:タッチを開始した。<br>end:タッチが終了した。<br>doubletap:ダブルタップが行われた。<br>move:タッチされ続けている。<br>cancel:タッチが中断された。<br></td></tr>
+        <tr><td colspan="2">タッチ情報の配列</td><td>touches</td><td>array(object)</td><td>Yes</td><td>各タッチに関する情報の配列。</td></tr>
+        <tr><td></td><td colspan="1">ID</td><td>id</td><td>integer</td><td>Yes</td><td>タッチを開始すると割り振られる、ユニーク（唯一）な識別番号。</td></tr>
+        <tr><td></td><td colspan="1">x座標</td><td>x</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたx座標。</td></tr>
+        <tr><td></td><td colspan="1">y座標</td><td>y</td><td>integer</td><td>Yes</td><td>デバイスが持つ空間の左上を原点としたy座標。</td></tr>
+    </tbody>
+</table>
+
+### イベントサンプル
+<pre>{
+  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "profile" : "touch",
+  "attribute" : "ondoubletap",
+  "touch" : {
+    "touches" : [ {
+      "x" : 192,
+      "y" : 168,
+      "id" : 0
+    }, {
+      "x" : 54,
+      "y" : 200,
+      "id" : 1
+    } ]
+  }
+}</pre>
+
+## <a name="touchOnTouchChangeDelete">DELETE /gotapi/touch/onTouchChange</a>
 
 ### 種別
 event

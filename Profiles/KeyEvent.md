@@ -186,7 +186,7 @@ one-shot
         <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
         <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
         <tr><td colspan="2">KeyEvent</td><td>keyevent</td><td>object</td><td>Yes</td><td>KeyEventのオブジェクト。</td></tr>
-        <tr><td></td><td colspan="1">押されたKeyのID</td><td>state</td><td>string</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">押された、もしくは離された時の状態</td><td>state</td><td>string</td><td>Yes</td><td>up:Keyが離された。<br>down:Keyが押された。</td></tr>
         <tr><td></td><td colspan="1">押された、もしくは離された時のKeyのID</td><td>id</td><td>integer</td><td>Yes</td><td></td></tr>
         <tr><td></td><td colspan="1">押された、もしくは離された時のKeyのConfig</td><td>config</td><td>string</td><td>No</td><td></td></tr>
     </tbody>
@@ -249,7 +249,7 @@ event
         <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
         <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
         <tr><td colspan="2">KeyEvent</td><td>keyevent</td><td>object</td><td>Yes</td><td>KeyEventのオブジェクト。</td></tr>
-        <tr><td></td><td colspan="1">押されたKeyのID</td><td>state</td><td>string</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">押された、もしくは離された時の状態</td><td>state</td><td>string</td><td>Yes</td><td>up:Keyが離された。<br>down:Keyが押された。</td></tr>
         <tr><td></td><td colspan="1">押された、もしくは離された時のKeyのID</td><td>id</td><td>integer</td><td>Yes</td><td></td></tr>
         <tr><td></td><td colspan="1">押された、もしくは離された時のKeyのConfig</td><td>config</td><td>string</td><td>No</td><td></td></tr>
     </tbody>

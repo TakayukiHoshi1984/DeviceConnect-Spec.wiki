@@ -728,6 +728,9 @@ streaming
         <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
         <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
         <tr><td colspan="2">プレビュー配信URI</td><td>uri</td><td>string</td><td>Yes</td><td>開始したプレビューの配信用URI。形式はMotionJPEGとする。</td></tr>
+        <tr><td colspan="2">ストリームのリスト</td><td>streams</td><td>array(object)</td><td>No</td><td>ストリーム情報の配列。</td></tr>
+        <tr><td></td><td colspan="1">ストリームのMIMEType</td><td>mimeType</td><td>string</td><td>Yes</td><td>ストリームのMIMEType。</td></tr>
+        <tr><td></td><td colspan="1">ストリームのURI</td><td>uri</td><td>string</td><td>Yes</td><td>ストリームのURI。</td></tr>
         <tr><td colspan="2">音声配信情報</td><td>audio</td><td>object</td><td>No</td><td>音声配信に関する情報。音声のみの配信をサポートしない場合は省略可。</td></tr>
         <tr><td></td><td colspan="1">音声配信URI</td><td>uri</td><td>string</td><td>Yes</td><td>音声配信URI。</td></tr>
     </tbody>
@@ -735,6 +738,13 @@ streaming
 
 ### レスポンスサンプル
 <pre>{
+  "streams" : [ {
+    "mimeType" : "video/x-mjpeg",
+    "uri" : "http://localhost:9000/xxxxxx"
+  }, {
+    "mimeType" : "video/x-rtp",
+    "uri" : "rtsp://localhost:8086"
+  } ],
   "result" : 0,
   "product" : "Example System",
   "version" : "1.0.0",
