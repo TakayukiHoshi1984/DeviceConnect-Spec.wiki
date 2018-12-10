@@ -5,20 +5,20 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#healthHeartGet">GET /gotapi/health/heart</a></td><td>デバイスの心拍数計測通知イベントを取得する。</td></tr>
-        <tr><td><a href="#healthHeartPut">PUT /gotapi/health/heart</a></td><td>デバイスの心拍数計測通知イベントを開始する。</td></tr>
-        <tr><td><a href="#healthHeartDelete">DELETE /gotapi/health/heart</a></td><td>デバイスの心拍数計測通知イベントを停止する。</td></tr>
-        <tr><td><a href="#healthHeartRateGet">GET /gotapi/health/heartRate</a></td><td>デバイスの心拍数計測通知イベントを取得する。</td></tr>
-        <tr><td><a href="#healthHeartRatePut">PUT /gotapi/health/heartRate</a></td><td>デバイスの心拍数計測通知イベントを開始する。</td></tr>
-        <tr><td><a href="#healthHeartRateDelete">DELETE /gotapi/health/heartRate</a></td><td>デバイスの心拍数計測通知イベントを停止する。</td></tr>
-        <tr><td><a href="#healthOnheartGet">GET /gotapi/health/onheart</a></td><td>デバイスの心拍数計測通知イベントを取得する。</td></tr>
-        <tr><td><a href="#healthOnheartPut">PUT /gotapi/health/onheart</a></td><td>デバイスの心拍数計測通知イベントを開始する。</td></tr>
-        <tr><td><a href="#healthOnheartDelete">DELETE /gotapi/health/onheart</a></td><td>デバイスの心拍数計測通知イベントを停止する。</td></tr>
+        <tr><td><a href="#get-gotapihealthheart">GET /gotapi/health/heart</a></td><td>デバイスの心拍数計測通知イベントを取得する。</td></tr>
+        <tr><td><a href="#put-gotapihealthheart">PUT /gotapi/health/heart</a></td><td>デバイスの心拍数計測通知イベントを開始する。</td></tr>
+        <tr><td><a href="#delete-gotapihealthheart">DELETE /gotapi/health/heart</a></td><td>デバイスの心拍数計測通知イベントを停止する。</td></tr>
+        <tr><td><a href="#get-gotapihealthheartrate">GET /gotapi/health/heartRate</a></td><td>デバイスの心拍数計測通知イベントを取得する。</td></tr>
+        <tr><td><a href="#put-gotapihealthheartrate">PUT /gotapi/health/heartRate</a></td><td>デバイスの心拍数計測通知イベントを開始する。</td></tr>
+        <tr><td><a href="#delete-gotapihealthheartrate">DELETE /gotapi/health/heartRate</a></td><td>デバイスの心拍数計測通知イベントを停止する。</td></tr>
+        <tr><td><a href="#get-gotapihealthonheart">GET /gotapi/health/onheart</a></td><td>デバイスの心拍数計測通知イベントを取得する。</td></tr>
+        <tr><td><a href="#put-gotapihealthonheart">PUT /gotapi/health/onheart</a></td><td>デバイスの心拍数計測通知イベントを開始する。</td></tr>
+        <tr><td><a href="#delete-gotapihealthonheart">DELETE /gotapi/health/onheart</a></td><td>デバイスの心拍数計測通知イベントを停止する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="healthHeartGet">GET /gotapi/health/heart</a>
+## <a id="get-gotapihealthheart">GET /gotapi/health/heart</a>
 
 ### 種別
 one-shot
@@ -139,7 +139,7 @@ one-shot
   }
 }</pre>
 
-## <a name="healthHeartPut">PUT /gotapi/health/heart</a>
+## <a id="put-gotapihealthheart">PUT /gotapi/health/heart</a>
 
 ### 種別
 event
@@ -279,7 +279,7 @@ event
   }
 }</pre>
 
-## <a name="healthHeartDelete">DELETE /gotapi/health/heart</a>
+## <a id="delete-gotapihealthheart">DELETE /gotapi/health/heart</a>
 
 ### 種別
 event
@@ -315,7 +315,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="healthHeartRateGet">GET /gotapi/health/heartRate</a>
+## <a id="get-gotapihealthheartrate">GET /gotapi/health/heartRate</a>
 
 ### 種別
 one-shot
@@ -352,7 +352,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="healthHeartRatePut">PUT /gotapi/health/heartRate</a>
+## <a id="put-gotapihealthheartrate">PUT /gotapi/health/heartRate</a>
 
 ### 種別
 event
@@ -409,7 +409,7 @@ event
   "heartRate" : 80
 }</pre>
 
-## <a name="healthHeartRateDelete">DELETE /gotapi/health/heartRate</a>
+## <a id="delete-gotapihealthheartrate">DELETE /gotapi/health/heartRate</a>
 
 ### 種別
 event
@@ -445,7 +445,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="healthOnheartGet">GET /gotapi/health/onheart</a>
+## <a id="get-gotapihealthonheart">GET /gotapi/health/onheart</a>
 
 ### 種別
 one-shot
@@ -566,7 +566,7 @@ one-shot
   }
 }</pre>
 
-## <a name="healthOnheartPut">PUT /gotapi/health/onheart</a>
+## <a id="put-gotapihealthonheart">PUT /gotapi/health/onheart</a>
 
 ### 種別
 event
@@ -706,7 +706,7 @@ event
   }
 }</pre>
 
-## <a name="healthOnheartDelete">DELETE /gotapi/health/onheart</a>
+## <a id="delete-gotapihealthonheart">DELETE /gotapi/health/onheart</a>
 
 ### 種別
 event

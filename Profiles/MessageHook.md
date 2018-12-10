@@ -5,17 +5,17 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#messageHookChannelGet">GET /gotapi/messageHook/channel</a></td><td>チャンネル一覧を取得する。</td></tr>
-        <tr><td><a href="#messageHookMessageGet">GET /gotapi/messageHook/message</a></td><td>直近に受信したメッセージの一覧を取得する。</td></tr>
-        <tr><td><a href="#messageHookMessagePost">POST /gotapi/messageHook/message</a></td><td>メッセージを投稿する。</td></tr>
-        <tr><td><a href="#messageHookOnMessageGet">GET /gotapi/messageHook/onMessage</a></td><td>直近に受信したメッセージの一覧を取得する。</td></tr>
-        <tr><td><a href="#messageHookOnMessagePut">PUT /gotapi/messageHook/onMessage</a></td><td>直近に受信したメッセージ取得イベントを開始する。</td></tr>
-        <tr><td><a href="#messageHookOnMessageDelete">DELETE /gotapi/messageHook/onMessage</a></td><td>直近に受信したメッセージ取得イベントを停止する。</td></tr>
+        <tr><td><a href="#get-gotapimessagehookchannel">GET /gotapi/messageHook/channel</a></td><td>チャンネル一覧を取得する。</td></tr>
+        <tr><td><a href="#get-gotapimessagehookmessage">GET /gotapi/messageHook/message</a></td><td>直近に受信したメッセージの一覧を取得する。</td></tr>
+        <tr><td><a href="#post-gotapimessagehookmessage">POST /gotapi/messageHook/message</a></td><td>メッセージを投稿する。</td></tr>
+        <tr><td><a href="#get-gotapimessagehookonmessage">GET /gotapi/messageHook/onMessage</a></td><td>直近に受信したメッセージの一覧を取得する。</td></tr>
+        <tr><td><a href="#put-gotapimessagehookonmessage">PUT /gotapi/messageHook/onMessage</a></td><td>直近に受信したメッセージ取得イベントを開始する。</td></tr>
+        <tr><td><a href="#delete-gotapimessagehookonmessage">DELETE /gotapi/messageHook/onMessage</a></td><td>直近に受信したメッセージ取得イベントを停止する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="messageHookChannelGet">GET /gotapi/messageHook/channel</a>
+## <a id="get-gotapimessagehookchannel">GET /gotapi/messageHook/channel</a>
 
 ### 種別
 one-shot
@@ -62,7 +62,7 @@ one-shot
   } ]
 }</pre>
 
-## <a name="messageHookMessageGet">GET /gotapi/messageHook/message</a>
+## <a id="get-gotapimessagehookmessage">GET /gotapi/messageHook/message</a>
 
 ### 種別
 one-shot
@@ -117,7 +117,7 @@ one-shot
   } ]
 }</pre>
 
-## <a name="messageHookMessagePost">POST /gotapi/messageHook/message</a>
+## <a id="post-gotapimessagehookmessage">POST /gotapi/messageHook/message</a>
 
 ### 種別
 one-shot
@@ -155,7 +155,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="messageHookOnMessageGet">GET /gotapi/messageHook/onMessage</a>
+## <a id="get-gotapimessagehookonmessage">GET /gotapi/messageHook/onMessage</a>
 
 ### 種別
 one-shot
@@ -210,7 +210,7 @@ one-shot
   }
 }</pre>
 
-## <a name="messageHookOnMessagePut">PUT /gotapi/messageHook/onMessage</a>
+## <a id="put-gotapimessagehookonmessage">PUT /gotapi/messageHook/onMessage</a>
 
 ### 種別
 event
@@ -284,7 +284,7 @@ event
   }
 }</pre>
 
-## <a name="messageHookOnMessageDelete">DELETE /gotapi/messageHook/onMessage</a>
+## <a id="delete-gotapimessagehookonmessage">DELETE /gotapi/messageHook/onMessage</a>
 
 ### 種別
 event

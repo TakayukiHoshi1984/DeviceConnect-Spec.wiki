@@ -5,13 +5,13 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#remoteControllerGet">GET /gotapi/remoteController</a></td><td>スマートデバイスが保持する赤外線などの信号を取得する。</td></tr>
-        <tr><td><a href="#remoteControllerPost">POST /gotapi/remoteController</a></td><td>スマートデバイスに対して赤外線などの信号送信依頼を送る。</td></tr>
+        <tr><td><a href="#get-gotapiremotecontroller">GET /gotapi/remoteController</a></td><td>スマートデバイスが保持する赤外線などの信号を取得する。</td></tr>
+        <tr><td><a href="#post-gotapiremotecontroller">POST /gotapi/remoteController</a></td><td>スマートデバイスに対して赤外線などの信号送信依頼を送る。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="remoteControllerGet">GET /gotapi/remoteController</a>
+## <a id="get-gotapiremotecontroller">GET /gotapi/remoteController</a>
 
 ### 種別
 one-shot
@@ -47,7 +47,7 @@ one-shot
   "message" : "{data[18031,8755,1190,1190,1190,3341,1190,3341,1190,3341,1190,1190,1190,3341,1190,3341,1190,334 1,1190,3341,1190,3341,1190,3341,1190,1190,1190,1190,1190,1190,1190,1190,1190,3341,1190,3341,1190,1190,1190,3 341,1190,1190,1190,1190,1190,1190,1190,1190,1190,1190,1190,1190,1190,1190,1190,1190,1190,3341,1190,3341,1190 ,3341,1190,3341,1190,3341,1190,65535,0,9379,18031,4400,1190]}"
 }</pre>
 
-## <a name="remoteControllerPost">POST /gotapi/remoteController</a>
+## <a id="post-gotapiremotecontroller">POST /gotapi/remoteController</a>
 
 ### 種別
 one-shot

@@ -5,14 +5,14 @@ DeviceConnectシステム上のサービス検索機能を提供するAPI。
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#serviceDiscoveryGet">GET /gotapi/serviceDiscovery</a></td><td>DeviceConnectサービスの検索を行う。</td></tr>
-        <tr><td><a href="#serviceDiscoveryOnServiceChangePut">PUT /gotapi/serviceDiscovery/onServiceChange</a></td><td>DeviceConnectサービス一覧の変更通知を受領する。</td></tr>
-        <tr><td><a href="#serviceDiscoveryOnServiceChangeDelete">DELETE /gotapi/serviceDiscovery/onServiceChange</a></td><td>DeviceConnectサービス一覧の変更通知の受領を停止する。</td></tr>
+        <tr><td><a href="#get-gotapiservicediscovery">GET /gotapi/serviceDiscovery</a></td><td>DeviceConnectサービスの検索を行う。</td></tr>
+        <tr><td><a href="#put-gotapiservicediscoveryonservicechange">PUT /gotapi/serviceDiscovery/onServiceChange</a></td><td>DeviceConnectサービス一覧の変更通知を受領する。</td></tr>
+        <tr><td><a href="#delete-gotapiservicediscoveryonservicechange">DELETE /gotapi/serviceDiscovery/onServiceChange</a></td><td>DeviceConnectサービス一覧の変更通知の受領を停止する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="serviceDiscoveryGet">GET /gotapi/serviceDiscovery</a>
+## <a id="get-gotapiservicediscovery">GET /gotapi/serviceDiscovery</a>
 
 ### 種別
 one-shot
@@ -58,7 +58,7 @@ DeviceConnectサービス検索機能を提供するAPI。 取得できる情報
   } ]
 }</pre>
 
-## <a name="serviceDiscoveryOnServiceChangePut">PUT /gotapi/serviceDiscovery/onServiceChange</a>
+## <a id="put-gotapiservicediscoveryonservicechange">PUT /gotapi/serviceDiscovery/onServiceChange</a>
 
 ### 種別
 event
@@ -124,7 +124,7 @@ DeviceConnectサービスの追加・削除・利用可能状態変更を通知�
   }
 }</pre>
 
-## <a name="serviceDiscoveryOnServiceChangeDelete">DELETE /gotapi/serviceDiscovery/onServiceChange</a>
+## <a id="delete-gotapiservicediscoveryonservicechange">DELETE /gotapi/serviceDiscovery/onServiceChange</a>
 
 ### 種別
 event

@@ -5,13 +5,13 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#devicePairingPost">POST /gotapi/device/pairing</a></td><td>スマートデバイスとペアリングする。</td></tr>
-        <tr><td><a href="#devicePairingDelete">DELETE /gotapi/device/pairing</a></td><td>スマートデバイスとペアリングを解除する。</td></tr>
+        <tr><td><a href="#post-gotapidevicepairing">POST /gotapi/device/pairing</a></td><td>スマートデバイスとペアリングする。</td></tr>
+        <tr><td><a href="#delete-gotapidevicepairing">DELETE /gotapi/device/pairing</a></td><td>スマートデバイスとペアリングを解除する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="devicePairingPost">POST /gotapi/device/pairing</a>
+## <a id="post-gotapidevicepairing">POST /gotapi/device/pairing</a>
 
 ### 種別
 one-shot
@@ -45,7 +45,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="devicePairingDelete">DELETE /gotapi/device/pairing</a>
+## <a id="delete-gotapidevicepairing">DELETE /gotapi/device/pairing</a>
 
 ### 種別
 one-shot

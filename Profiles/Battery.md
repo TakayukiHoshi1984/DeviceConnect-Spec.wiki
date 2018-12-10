@@ -5,22 +5,22 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#batteryGet">GET /gotapi/battery</a></td><td>スマートデバイスのバッテリー情報を取得する。</td></tr>
-        <tr><td><a href="#batteryChargingGet">GET /gotapi/battery/charging</a></td><td>スマートデバイスの充電状態フラグを取得する。</td></tr>
-        <tr><td><a href="#batteryChargingTimeGet">GET /gotapi/battery/chargingTime</a></td><td>スマートデバイスの充電完了時間を取得する。</td></tr>
-        <tr><td><a href="#batteryDischargingTimeGet">GET /gotapi/battery/dischargingTime</a></td><td>スマートデバイスの放電完了時間を取得する。</td></tr>
-        <tr><td><a href="#batteryLevelGet">GET /gotapi/battery/level</a></td><td>スマートデバイスのバッテリー残量を取得する。</td></tr>
-        <tr><td><a href="#batteryOnBatteryChangeGet">GET /gotapi/battery/onBatteryChange</a></td><td>スマートデバイスのバッテリー状態変化通知イベントを取得する。</td></tr>
-        <tr><td><a href="#batteryOnBatteryChangePut">PUT /gotapi/battery/onBatteryChange</a></td><td>スマートデバイスのバッテリーの状態が変化したことを通知する。</td></tr>
-        <tr><td><a href="#batteryOnBatteryChangeDelete">DELETE /gotapi/battery/onBatteryChange</a></td><td>当該イベントの通知を停止する。</td></tr>
-        <tr><td><a href="#batteryOnChargingChangeGet">GET /gotapi/battery/onChargingChange</a></td><td>スマートデバイスのバッテリー充電状態変化通知イベントを取得する。</td></tr>
-        <tr><td><a href="#batteryOnChargingChangePut">PUT /gotapi/battery/onChargingChange</a></td><td>スマートフォンもしくは周辺機器へ他方のスマートデバイスのバッテリーの充電状態が変化したことを通知する。</td></tr>
-        <tr><td><a href="#batteryOnChargingChangeDelete">DELETE /gotapi/battery/onChargingChange</a></td><td>当該イベントの通知を停止する。</td></tr>
+        <tr><td><a href="#get-gotapibattery">GET /gotapi/battery</a></td><td>スマートデバイスのバッテリー情報を取得する。</td></tr>
+        <tr><td><a href="#get-gotapibatterycharging">GET /gotapi/battery/charging</a></td><td>スマートデバイスの充電状態フラグを取得する。</td></tr>
+        <tr><td><a href="#get-gotapibatterychargingtime">GET /gotapi/battery/chargingTime</a></td><td>スマートデバイスの充電完了時間を取得する。</td></tr>
+        <tr><td><a href="#get-gotapibatterydischargingtime">GET /gotapi/battery/dischargingTime</a></td><td>スマートデバイスの放電完了時間を取得する。</td></tr>
+        <tr><td><a href="#get-gotapibatterylevel">GET /gotapi/battery/level</a></td><td>スマートデバイスのバッテリー残量を取得する。</td></tr>
+        <tr><td><a href="#get-gotapibatteryonbatterychange">GET /gotapi/battery/onBatteryChange</a></td><td>スマートデバイスのバッテリー状態変化通知イベントを取得する。</td></tr>
+        <tr><td><a href="#put-gotapibatteryonbatterychange">PUT /gotapi/battery/onBatteryChange</a></td><td>スマートデバイスのバッテリーの状態が変化したことを通知する。</td></tr>
+        <tr><td><a href="#delete-gotapibatteryonbatterychange">DELETE /gotapi/battery/onBatteryChange</a></td><td>当該イベントの通知を停止する。</td></tr>
+        <tr><td><a href="#get-gotapibatteryonchargingchange">GET /gotapi/battery/onChargingChange</a></td><td>スマートデバイスのバッテリー充電状態変化通知イベントを取得する。</td></tr>
+        <tr><td><a href="#put-gotapibatteryonchargingchange">PUT /gotapi/battery/onChargingChange</a></td><td>スマートフォンもしくは周辺機器へ他方のスマートデバイスのバッテリーの充電状態が変化したことを通知する。</td></tr>
+        <tr><td><a href="#delete-gotapibatteryonchargingchange">DELETE /gotapi/battery/onChargingChange</a></td><td>当該イベントの通知を停止する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="batteryGet">GET /gotapi/battery</a>
+## <a id="get-gotapibattery">GET /gotapi/battery</a>
 
 ### 種別
 one-shot
@@ -64,7 +64,7 @@ one-shot
   "level" : 0.8
 }</pre>
 
-## <a name="batteryChargingGet">GET /gotapi/battery/charging</a>
+## <a id="get-gotapibatterycharging">GET /gotapi/battery/charging</a>
 
 ### 種別
 one-shot
@@ -100,7 +100,7 @@ one-shot
   "charging" : true
 }</pre>
 
-## <a name="batteryChargingTimeGet">GET /gotapi/battery/chargingTime</a>
+## <a id="get-gotapibatterychargingtime">GET /gotapi/battery/chargingTime</a>
 
 ### 種別
 one-shot
@@ -136,7 +136,7 @@ one-shot
   "chargingTime" : 10
 }</pre>
 
-## <a name="batteryDischargingTimeGet">GET /gotapi/battery/dischargingTime</a>
+## <a id="get-gotapibatterydischargingtime">GET /gotapi/battery/dischargingTime</a>
 
 ### 種別
 one-shot
@@ -172,7 +172,7 @@ one-shot
   "dischargingTime" : 0
 }</pre>
 
-## <a name="batteryLevelGet">GET /gotapi/battery/level</a>
+## <a id="get-gotapibatterylevel">GET /gotapi/battery/level</a>
 
 ### 種別
 one-shot
@@ -208,7 +208,7 @@ one-shot
   "level" : 0.8
 }</pre>
 
-## <a name="batteryOnBatteryChangeGet">GET /gotapi/battery/onBatteryChange</a>
+## <a id="get-gotapibatteryonbatterychange">GET /gotapi/battery/onBatteryChange</a>
 
 ### 種別
 one-shot
@@ -253,7 +253,7 @@ one-shot
   }
 }</pre>
 
-## <a name="batteryOnBatteryChangePut">PUT /gotapi/battery/onBatteryChange</a>
+## <a id="put-gotapibatteryonbatterychange">PUT /gotapi/battery/onBatteryChange</a>
 
 ### 種別
 event
@@ -317,7 +317,7 @@ event
   }
 }</pre>
 
-## <a name="batteryOnBatteryChangeDelete">DELETE /gotapi/battery/onBatteryChange</a>
+## <a id="delete-gotapibatteryonbatterychange">DELETE /gotapi/battery/onBatteryChange</a>
 
 ### 種別
 event
@@ -351,7 +351,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="batteryOnChargingChangeGet">GET /gotapi/battery/onChargingChange</a>
+## <a id="get-gotapibatteryonchargingchange">GET /gotapi/battery/onChargingChange</a>
 
 ### 種別
 one-shot
@@ -392,7 +392,7 @@ one-shot
   }
 }</pre>
 
-## <a name="batteryOnChargingChangePut">PUT /gotapi/battery/onChargingChange</a>
+## <a id="put-gotapibatteryonchargingchange">PUT /gotapi/battery/onChargingChange</a>
 
 ### 種別
 event
@@ -452,7 +452,7 @@ event
   }
 }</pre>
 
-## <a name="batteryOnChargingChangeDelete">DELETE /gotapi/battery/onChargingChange</a>
+## <a id="delete-gotapibatteryonchargingchange">DELETE /gotapi/battery/onChargingChange</a>
 
 ### 種別
 event

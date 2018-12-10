@@ -5,12 +5,12 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#humidityGet">GET /gotapi/humidity</a></td><td>スマートデバイスの湿度を取得する機能を提供する。</td></tr>
+        <tr><td><a href="#get-gotapihumidity">GET /gotapi/humidity</a></td><td>スマートデバイスの湿度を取得する機能を提供する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="humidityGet">GET /gotapi/humidity</a>
+## <a id="get-gotapihumidity">GET /gotapi/humidity</a>
 
 ### 種別
 one-shot

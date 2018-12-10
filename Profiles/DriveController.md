@@ -5,14 +5,14 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#driveControllerMovePost">POST /gotapi/driveController/move</a></td><td>スマートデバイスを指定された方向に移動開始する。</td></tr>
-        <tr><td><a href="#driveControllerRotatePut">PUT /gotapi/driveController/rotate</a></td><td>スマートデバイスを指定された向きに回転を行う。</td></tr>
-        <tr><td><a href="#driveControllerStopDelete">DELETE /gotapi/driveController/stop</a></td><td>スマートデバイスに移動停止リクエストを送る。</td></tr>
+        <tr><td><a href="#post-gotapidrivecontrollermove">POST /gotapi/driveController/move</a></td><td>スマートデバイスを指定された方向に移動開始する。</td></tr>
+        <tr><td><a href="#put-gotapidrivecontrollerrotate">PUT /gotapi/driveController/rotate</a></td><td>スマートデバイスを指定された向きに回転を行う。</td></tr>
+        <tr><td><a href="#delete-gotapidrivecontrollerstop">DELETE /gotapi/driveController/stop</a></td><td>スマートデバイスに移動停止リクエストを送る。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="driveControllerMovePost">POST /gotapi/driveController/move</a>
+## <a id="post-gotapidrivecontrollermove">POST /gotapi/driveController/move</a>
 
 ### 種別
 one-shot
@@ -48,7 +48,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="driveControllerRotatePut">PUT /gotapi/driveController/rotate</a>
+## <a id="put-gotapidrivecontrollerrotate">PUT /gotapi/driveController/rotate</a>
 
 ### 種別
 one-shot
@@ -83,7 +83,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="driveControllerStopDelete">DELETE /gotapi/driveController/stop</a>
+## <a id="delete-gotapidrivecontrollerstop">DELETE /gotapi/driveController/stop</a>
 
 ### 種別
 one-shot

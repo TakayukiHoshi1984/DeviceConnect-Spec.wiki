@@ -5,21 +5,21 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#tvGet">GET /gotapi/tv</a></td><td>スマートデバイスの電源状態を取得する。</td></tr>
-        <tr><td><a href="#tvPut">PUT /gotapi/tv</a></td><td>スマートデバイスの電源をオンにする。</td></tr>
-        <tr><td><a href="#tvDelete">DELETE /gotapi/tv</a></td><td>スマートデバイスの電源をオフにする。</td></tr>
-        <tr><td><a href="#tvBroadcastWavePut">PUT /gotapi/tv/broadcastWave</a></td><td>スマートデバイスの選択放送波を変更する。</td></tr>
-        <tr><td><a href="#tvChannelPut">PUT /gotapi/tv/channel</a></td><td>スマートデバイスのチャンネルを変更する。</td></tr>
-        <tr><td><a href="#tvEnlPropertyGet">GET /gotapi/tv/enlProperty</a></td><td>スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティの設定内容を取得する（必須プロパティのみ）。</td></tr>
-        <tr><td><a href="#tvEnlPropertyPut">PUT /gotapi/tv/enlProperty</a></td><td>スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティに設定を行う（必須プロパティのみ）。</td></tr>
-        <tr><td><a href="#tvMutePut">PUT /gotapi/tv/mute</a></td><td>スマートデバイスのミュートをオンにする。</td></tr>
-        <tr><td><a href="#tvMuteDelete">DELETE /gotapi/tv/mute</a></td><td>スマートデバイスのミュートをオフにする。</td></tr>
-        <tr><td><a href="#tvVolumePut">PUT /gotapi/tv/volume</a></td><td>スマートデバイスの音量を変更する。</td></tr>
+        <tr><td><a href="#get-gotapitv">GET /gotapi/tv</a></td><td>スマートデバイスの電源状態を取得する。</td></tr>
+        <tr><td><a href="#put-gotapitv">PUT /gotapi/tv</a></td><td>スマートデバイスの電源をオンにする。</td></tr>
+        <tr><td><a href="#delete-gotapitv">DELETE /gotapi/tv</a></td><td>スマートデバイスの電源をオフにする。</td></tr>
+        <tr><td><a href="#put-gotapitvbroadcastwave">PUT /gotapi/tv/broadcastWave</a></td><td>スマートデバイスの選択放送波を変更する。</td></tr>
+        <tr><td><a href="#put-gotapitvchannel">PUT /gotapi/tv/channel</a></td><td>スマートデバイスのチャンネルを変更する。</td></tr>
+        <tr><td><a href="#get-gotapitvenlproperty">GET /gotapi/tv/enlProperty</a></td><td>スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティの設定内容を取得する（必須プロパティのみ）。</td></tr>
+        <tr><td><a href="#put-gotapitvenlproperty">PUT /gotapi/tv/enlProperty</a></td><td>スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティに設定を行う（必須プロパティのみ）。</td></tr>
+        <tr><td><a href="#put-gotapitvmute">PUT /gotapi/tv/mute</a></td><td>スマートデバイスのミュートをオンにする。</td></tr>
+        <tr><td><a href="#delete-gotapitvmute">DELETE /gotapi/tv/mute</a></td><td>スマートデバイスのミュートをオフにする。</td></tr>
+        <tr><td><a href="#put-gotapitvvolume">PUT /gotapi/tv/volume</a></td><td>スマートデバイスの音量を変更する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="tvGet">GET /gotapi/tv</a>
+## <a id="get-gotapitv">GET /gotapi/tv</a>
 
 ### 種別
 one-shot
@@ -54,7 +54,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="tvPut">PUT /gotapi/tv</a>
+## <a id="put-gotapitv">PUT /gotapi/tv</a>
 
 ### 種別
 one-shot
@@ -88,7 +88,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="tvDelete">DELETE /gotapi/tv</a>
+## <a id="delete-gotapitv">DELETE /gotapi/tv</a>
 
 ### 種別
 one-shot
@@ -122,7 +122,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="tvBroadcastWavePut">PUT /gotapi/tv/broadcastWave</a>
+## <a id="put-gotapitvbroadcastwave">PUT /gotapi/tv/broadcastWave</a>
 
 ### 種別
 one-shot
@@ -157,7 +157,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="tvChannelPut">PUT /gotapi/tv/channel</a>
+## <a id="put-gotapitvchannel">PUT /gotapi/tv/channel</a>
 
 ### 種別
 one-shot
@@ -193,7 +193,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="tvEnlPropertyGet">GET /gotapi/tv/enlProperty</a>
+## <a id="get-gotapitvenlproperty">GET /gotapi/tv/enlProperty</a>
 
 ### 種別
 one-shot
@@ -240,7 +240,7 @@ one-shot
   } ]
 }</pre>
 
-## <a name="tvEnlPropertyPut">PUT /gotapi/tv/enlProperty</a>
+## <a id="put-gotapitvenlproperty">PUT /gotapi/tv/enlProperty</a>
 
 ### 種別
 one-shot
@@ -280,7 +280,7 @@ one-shot
   "value" : "49"
 }</pre>
 
-## <a name="tvMutePut">PUT /gotapi/tv/mute</a>
+## <a id="put-gotapitvmute">PUT /gotapi/tv/mute</a>
 
 ### 種別
 one-shot
@@ -314,7 +314,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="tvMuteDelete">DELETE /gotapi/tv/mute</a>
+## <a id="delete-gotapitvmute">DELETE /gotapi/tv/mute</a>
 
 ### 種別
 one-shot
@@ -348,7 +348,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="tvVolumePut">PUT /gotapi/tv/volume</a>
+## <a id="put-gotapitvvolume">PUT /gotapi/tv/volume</a>
 
 ### 種別
 one-shot

@@ -5,13 +5,13 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#temperatureGet">GET /gotapi/temperature</a></td><td>スマートデバイスの温度設定値を取得する。</td></tr>
-        <tr><td><a href="#temperaturePut">PUT /gotapi/temperature</a></td><td>スマートデバイスの温度設定値を設定する。</td></tr>
+        <tr><td><a href="#get-gotapitemperature">GET /gotapi/temperature</a></td><td>スマートデバイスの温度設定値を取得する。</td></tr>
+        <tr><td><a href="#put-gotapitemperature">PUT /gotapi/temperature</a></td><td>スマートデバイスの温度設定値を設定する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="temperatureGet">GET /gotapi/temperature</a>
+## <a id="get-gotapitemperature">GET /gotapi/temperature</a>
 
 ### 種別
 one-shot
@@ -56,7 +56,7 @@ typeはそれぞれ、1:摂氏、2:華氏を表している。
   "timeStampString" : "2015-05-17T10:02:20+09:00"
 }</pre>
 
-## <a name="temperaturePut">PUT /gotapi/temperature</a>
+## <a id="put-gotapitemperature">PUT /gotapi/temperature</a>
 
 ### 種別
 one-shot

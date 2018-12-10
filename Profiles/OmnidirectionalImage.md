@@ -5,14 +5,14 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#omnidirectionalImageRoiPut">PUT /gotapi/omnidirectionalImage/roi</a></td><td>ROI画像の受信を開始するAPI。</td></tr>
-        <tr><td><a href="#omnidirectionalImageRoiDelete">DELETE /gotapi/omnidirectionalImage/roi</a></td><td>ROI画像の受信を終了する。</td></tr>
-        <tr><td><a href="#omnidirectionalImageRoiSettingsPut">PUT /gotapi/omnidirectionalImage/roi/settings</a></td><td>ROI画像の設定を変更する。</td></tr>
+        <tr><td><a href="#put-gotapiomnidirectionalimageroi">PUT /gotapi/omnidirectionalImage/roi</a></td><td>ROI画像の受信を開始するAPI。</td></tr>
+        <tr><td><a href="#delete-gotapiomnidirectionalimageroi">DELETE /gotapi/omnidirectionalImage/roi</a></td><td>ROI画像の受信を終了する。</td></tr>
+        <tr><td><a href="#put-gotapiomnidirectionalimageroisettings">PUT /gotapi/omnidirectionalImage/roi/settings</a></td><td>ROI画像の設定を変更する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="omnidirectionalImageRoiPut">PUT /gotapi/omnidirectionalImage/roi</a>
+## <a id="put-gotapiomnidirectionalimageroi">PUT /gotapi/omnidirectionalImage/roi</a>
 
 ### 種別
 streaming
@@ -51,7 +51,7 @@ ROI画像の受信を開始するAPI。
   "uri" : "Dummy Preview URI"
 }</pre>
 
-## <a name="omnidirectionalImageRoiDelete">DELETE /gotapi/omnidirectionalImage/roi</a>
+## <a id="delete-gotapiomnidirectionalimageroi">DELETE /gotapi/omnidirectionalImage/roi</a>
 
 ### 種別
 streaming
@@ -86,7 +86,7 @@ ROI画像の受信を終了する。
   "version" : "1.0.0"
 }</pre>
 
-## <a name="omnidirectionalImageRoiSettingsPut">PUT /gotapi/omnidirectionalImage/roi/settings</a>
+## <a id="put-gotapiomnidirectionalimageroisettings">PUT /gotapi/omnidirectionalImage/roi/settings</a>
 
 ### 種別
 one-shot

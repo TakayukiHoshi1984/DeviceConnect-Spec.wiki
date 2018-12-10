@@ -5,12 +5,12 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#atmosphericPressureGet">GET /gotapi/atmosphericPressure</a></td><td>スマートデバイスの気圧情報を取得する。</td></tr>
+        <tr><td><a href="#get-gotapiatmosphericpressure">GET /gotapi/atmosphericPressure</a></td><td>スマートデバイスの気圧情報を取得する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="atmosphericPressureGet">GET /gotapi/atmosphericPressure</a>
+## <a id="get-gotapiatmosphericpressure">GET /gotapi/atmosphericPressure</a>
 
 ### 種別
 one-shot

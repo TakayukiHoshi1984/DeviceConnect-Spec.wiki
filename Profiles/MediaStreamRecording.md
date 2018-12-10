@@ -5,30 +5,30 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#mediaStreamRecordingMediaRecorderGet">GET /gotapi/mediaStreamRecording/mediaRecorder</a></td><td>スマートデバイスから使用可能なレコーダーの一覧を取得する。</td></tr>
-        <tr><td><a href="#mediaStreamRecordingMuteTrackPut">PUT /gotapi/mediaStreamRecording/muteTrack</a></td><td>スマートデバイスに対して動画撮影や音声録音のミュート依頼を送る。</td></tr>
-        <tr><td><a href="#mediaStreamRecordingOnPhotoGet">GET /gotapi/mediaStreamRecording/onPhoto</a></td><td>スマートデバイスの写真撮影通知イベントを取得する。</td></tr>
-        <tr><td><a href="#mediaStreamRecordingOnPhotoPut">PUT /gotapi/mediaStreamRecording/onPhoto</a></td><td>スマートデバイスの写真撮影通知イベントを開始する。</td></tr>
-        <tr><td><a href="#mediaStreamRecordingOnPhotoDelete">DELETE /gotapi/mediaStreamRecording/onPhoto</a></td><td>スマートデバイスの写真撮影通知イベントを停止する。</td></tr>
-        <tr><td><a href="#mediaStreamRecordingOnRecordingChangeGet">GET /gotapi/mediaStreamRecording/onRecordingChange</a></td><td>スマートデバイスでの写真撮影、動画撮影または音声録音の状態変化通知イベントを取得する。</td></tr>
-        <tr><td><a href="#mediaStreamRecordingOnRecordingChangePut">PUT /gotapi/mediaStreamRecording/onRecordingChange</a></td><td>スマートデバイスでの写真撮影、動画撮影または音声録音の状態変化通知イベントを開始する。</td></tr>
-        <tr><td><a href="#mediaStreamRecordingOnRecordingChangeDelete">DELETE /gotapi/mediaStreamRecording/onRecordingChange</a></td><td>スマートデバイスでの写真撮影、動画撮影または音声録音の状態変化通知イベントを停止する。</td></tr>
-        <tr><td><a href="#mediaStreamRecordingOptionsGet">GET /gotapi/mediaStreamRecording/options</a></td><td>スマートデバイスからサポートしている写真撮影、動画撮影や音声録音のオプションを取得する。</td></tr>
-        <tr><td><a href="#mediaStreamRecordingOptionsPut">PUT /gotapi/mediaStreamRecording/options</a></td><td>スマートデバイスからサポートしている写真撮影、動画撮影や音声録音のオプションを設定する。</td></tr>
-        <tr><td><a href="#mediaStreamRecordingPausePut">PUT /gotapi/mediaStreamRecording/pause</a></td><td>スマートデバイスに対して動画撮影または音声録音の一時停止依頼を送る。</td></tr>
-        <tr><td><a href="#mediaStreamRecordingPreviewGet">GET /gotapi/mediaStreamRecording/preview</a></td><td>スマートデバイスでの動画撮影中に、動画のプレビュー画像を取得する。</td></tr>
-        <tr><td><a href="#mediaStreamRecordingPreviewPut">PUT /gotapi/mediaStreamRecording/preview</a></td><td>スマートデバイスでの動画撮影中に、動画のプレビュー画像を受信を開始する。</td></tr>
-        <tr><td><a href="#mediaStreamRecordingPreviewDelete">DELETE /gotapi/mediaStreamRecording/preview</a></td><td>スマートデバイスでの動画撮影中に、動画のプレビュー画像を受信を停止する。</td></tr>
-        <tr><td><a href="#mediaStreamRecordingRecordPost">POST /gotapi/mediaStreamRecording/record</a></td><td>スマートデバイスに対して、動画撮影や音声録音の開始リクエストを送る。</td></tr>
-        <tr><td><a href="#mediaStreamRecordingResumePut">PUT /gotapi/mediaStreamRecording/resume</a></td><td>スマートデバイスに対して一時停止状態にある動画撮影または音声録音の再開リクエストを送る。</td></tr>
-        <tr><td><a href="#mediaStreamRecordingStopPut">PUT /gotapi/mediaStreamRecording/stop</a></td><td>スマートデバイスに対して動画撮影または音声録音の終了リクエストを送る。</td></tr>
-        <tr><td><a href="#mediaStreamRecordingTakePhotoPost">POST /gotapi/mediaStreamRecording/takePhoto</a></td><td>スマートデバイスに対して写真撮影リクエストを送る。</td></tr>
-        <tr><td><a href="#mediaStreamRecordingUnmuteTrackPut">PUT /gotapi/mediaStreamRecording/unmuteTrack</a></td><td>スマートデバイスに対して動画撮影や音声録音のミュート解除依頼を送る。</td></tr>
+        <tr><td><a href="#get-gotapimediastreamrecordingmediarecorder">GET /gotapi/mediaStreamRecording/mediaRecorder</a></td><td>スマートデバイスから使用可能なレコーダーの一覧を取得する。</td></tr>
+        <tr><td><a href="#put-gotapimediastreamrecordingmutetrack">PUT /gotapi/mediaStreamRecording/muteTrack</a></td><td>スマートデバイスに対して動画撮影や音声録音のミュート依頼を送る。</td></tr>
+        <tr><td><a href="#get-gotapimediastreamrecordingonphoto">GET /gotapi/mediaStreamRecording/onPhoto</a></td><td>スマートデバイスの写真撮影通知イベントを取得する。</td></tr>
+        <tr><td><a href="#put-gotapimediastreamrecordingonphoto">PUT /gotapi/mediaStreamRecording/onPhoto</a></td><td>スマートデバイスの写真撮影通知イベントを開始する。</td></tr>
+        <tr><td><a href="#delete-gotapimediastreamrecordingonphoto">DELETE /gotapi/mediaStreamRecording/onPhoto</a></td><td>スマートデバイスの写真撮影通知イベントを停止する。</td></tr>
+        <tr><td><a href="#get-gotapimediastreamrecordingonrecordingchange">GET /gotapi/mediaStreamRecording/onRecordingChange</a></td><td>スマートデバイスでの写真撮影、動画撮影または音声録音の状態変化通知イベントを取得する。</td></tr>
+        <tr><td><a href="#put-gotapimediastreamrecordingonrecordingchange">PUT /gotapi/mediaStreamRecording/onRecordingChange</a></td><td>スマートデバイスでの写真撮影、動画撮影または音声録音の状態変化通知イベントを開始する。</td></tr>
+        <tr><td><a href="#delete-gotapimediastreamrecordingonrecordingchange">DELETE /gotapi/mediaStreamRecording/onRecordingChange</a></td><td>スマートデバイスでの写真撮影、動画撮影または音声録音の状態変化通知イベントを停止する。</td></tr>
+        <tr><td><a href="#get-gotapimediastreamrecordingoptions">GET /gotapi/mediaStreamRecording/options</a></td><td>スマートデバイスからサポートしている写真撮影、動画撮影や音声録音のオプションを取得する。</td></tr>
+        <tr><td><a href="#put-gotapimediastreamrecordingoptions">PUT /gotapi/mediaStreamRecording/options</a></td><td>スマートデバイスからサポートしている写真撮影、動画撮影や音声録音のオプションを設定する。</td></tr>
+        <tr><td><a href="#put-gotapimediastreamrecordingpause">PUT /gotapi/mediaStreamRecording/pause</a></td><td>スマートデバイスに対して動画撮影または音声録音の一時停止依頼を送る。</td></tr>
+        <tr><td><a href="#get-gotapimediastreamrecordingpreview">GET /gotapi/mediaStreamRecording/preview</a></td><td>スマートデバイスでの動画撮影中に、動画のプレビュー画像を取得する。</td></tr>
+        <tr><td><a href="#put-gotapimediastreamrecordingpreview">PUT /gotapi/mediaStreamRecording/preview</a></td><td>スマートデバイスでの動画撮影中に、動画のプレビュー画像を受信を開始する。</td></tr>
+        <tr><td><a href="#delete-gotapimediastreamrecordingpreview">DELETE /gotapi/mediaStreamRecording/preview</a></td><td>スマートデバイスでの動画撮影中に、動画のプレビュー画像を受信を停止する。</td></tr>
+        <tr><td><a href="#post-gotapimediastreamrecordingrecord">POST /gotapi/mediaStreamRecording/record</a></td><td>スマートデバイスに対して、動画撮影や音声録音の開始リクエストを送る。</td></tr>
+        <tr><td><a href="#put-gotapimediastreamrecordingresume">PUT /gotapi/mediaStreamRecording/resume</a></td><td>スマートデバイスに対して一時停止状態にある動画撮影または音声録音の再開リクエストを送る。</td></tr>
+        <tr><td><a href="#put-gotapimediastreamrecordingstop">PUT /gotapi/mediaStreamRecording/stop</a></td><td>スマートデバイスに対して動画撮影または音声録音の終了リクエストを送る。</td></tr>
+        <tr><td><a href="#post-gotapimediastreamrecordingtakephoto">POST /gotapi/mediaStreamRecording/takePhoto</a></td><td>スマートデバイスに対して写真撮影リクエストを送る。</td></tr>
+        <tr><td><a href="#put-gotapimediastreamrecordingunmutetrack">PUT /gotapi/mediaStreamRecording/unmuteTrack</a></td><td>スマートデバイスに対して動画撮影や音声録音のミュート解除依頼を送る。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="mediaStreamRecordingMediaRecorderGet">GET /gotapi/mediaStreamRecording/mediaRecorder</a>
+## <a id="get-gotapimediastreamrecordingmediarecorder">GET /gotapi/mediaStreamRecording/mediaRecorder</a>
 
 ### 種別
 one-shot
@@ -134,7 +134,7 @@ one-shot
   } ]
 }</pre>
 
-## <a name="mediaStreamRecordingMuteTrackPut">PUT /gotapi/mediaStreamRecording/muteTrack</a>
+## <a id="put-gotapimediastreamrecordingmutetrack">PUT /gotapi/mediaStreamRecording/muteTrack</a>
 
 ### 種別
 one-shot
@@ -171,7 +171,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="mediaStreamRecordingOnPhotoGet">GET /gotapi/mediaStreamRecording/onPhoto</a>
+## <a id="get-gotapimediastreamrecordingonphoto">GET /gotapi/mediaStreamRecording/onPhoto</a>
 
 ### 種別
 one-shot
@@ -211,7 +211,7 @@ one-shot
   "path" : "Dummy Path"
 }</pre>
 
-## <a name="mediaStreamRecordingOnPhotoPut">PUT /gotapi/mediaStreamRecording/onPhoto</a>
+## <a id="put-gotapimediastreamrecordingonphoto">PUT /gotapi/mediaStreamRecording/onPhoto</a>
 
 ### 種別
 event
@@ -273,7 +273,7 @@ event
   }
 }</pre>
 
-## <a name="mediaStreamRecordingOnPhotoDelete">DELETE /gotapi/mediaStreamRecording/onPhoto</a>
+## <a id="delete-gotapimediastreamrecordingonphoto">DELETE /gotapi/mediaStreamRecording/onPhoto</a>
 
 ### 種別
 event
@@ -307,7 +307,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="mediaStreamRecordingOnRecordingChangeGet">GET /gotapi/mediaStreamRecording/onRecordingChange</a>
+## <a id="get-gotapimediastreamrecordingonrecordingchange">GET /gotapi/mediaStreamRecording/onRecordingChange</a>
 
 ### 種別
 one-shot
@@ -352,7 +352,7 @@ one-shot
   }
 }</pre>
 
-## <a name="mediaStreamRecordingOnRecordingChangePut">PUT /gotapi/mediaStreamRecording/onRecordingChange</a>
+## <a id="put-gotapimediastreamrecordingonrecordingchange">PUT /gotapi/mediaStreamRecording/onRecordingChange</a>
 
 ### 種別
 event
@@ -416,7 +416,7 @@ event
   }
 }</pre>
 
-## <a name="mediaStreamRecordingOnRecordingChangeDelete">DELETE /gotapi/mediaStreamRecording/onRecordingChange</a>
+## <a id="delete-gotapimediastreamrecordingonrecordingchange">DELETE /gotapi/mediaStreamRecording/onRecordingChange</a>
 
 ### 種別
 event
@@ -450,7 +450,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="mediaStreamRecordingOptionsGet">GET /gotapi/mediaStreamRecording/options</a>
+## <a id="get-gotapimediastreamrecordingoptions">GET /gotapi/mediaStreamRecording/options</a>
 
 ### 種別
 one-shot
@@ -585,7 +585,7 @@ one-shot
   "mimeType" : [ "image/png" ]
 }</pre>
 
-## <a name="mediaStreamRecordingOptionsPut">PUT /gotapi/mediaStreamRecording/options</a>
+## <a id="put-gotapimediastreamrecordingoptions">PUT /gotapi/mediaStreamRecording/options</a>
 
 ### 種別
 one-shot
@@ -626,7 +626,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="mediaStreamRecordingPausePut">PUT /gotapi/mediaStreamRecording/pause</a>
+## <a id="put-gotapimediastreamrecordingpause">PUT /gotapi/mediaStreamRecording/pause</a>
 
 ### 種別
 one-shot
@@ -661,7 +661,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="mediaStreamRecordingPreviewGet">GET /gotapi/mediaStreamRecording/preview</a>
+## <a id="get-gotapimediastreamrecordingpreview">GET /gotapi/mediaStreamRecording/preview</a>
 
 ### 種別
 one-shot
@@ -700,7 +700,7 @@ one-shot
   "uri" : "Dummy Preview URI"
 }</pre>
 
-## <a name="mediaStreamRecordingPreviewPut">PUT /gotapi/mediaStreamRecording/preview</a>
+## <a id="put-gotapimediastreamrecordingpreview">PUT /gotapi/mediaStreamRecording/preview</a>
 
 ### 種別
 streaming
@@ -751,7 +751,7 @@ streaming
   "uri" : "Dummy Preview URI"
 }</pre>
 
-## <a name="mediaStreamRecordingPreviewDelete">DELETE /gotapi/mediaStreamRecording/preview</a>
+## <a id="delete-gotapimediastreamrecordingpreview">DELETE /gotapi/mediaStreamRecording/preview</a>
 
 ### 種別
 streaming
@@ -788,7 +788,7 @@ streaming
   "version" : "1.0.0"
 }</pre>
 
-## <a name="mediaStreamRecordingRecordPost">POST /gotapi/mediaStreamRecording/record</a>
+## <a id="post-gotapimediastreamrecordingrecord">POST /gotapi/mediaStreamRecording/record</a>
 
 ### 種別
 one-shot
@@ -830,7 +830,7 @@ MediaStreamRecording Stopされない場合は各デバイスが撮影できる�
   "path" : "Dummy Path"
 }</pre>
 
-## <a name="mediaStreamRecordingResumePut">PUT /gotapi/mediaStreamRecording/resume</a>
+## <a id="put-gotapimediastreamrecordingresume">PUT /gotapi/mediaStreamRecording/resume</a>
 
 ### 種別
 one-shot
@@ -865,7 +865,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="mediaStreamRecordingStopPut">PUT /gotapi/mediaStreamRecording/stop</a>
+## <a id="put-gotapimediastreamrecordingstop">PUT /gotapi/mediaStreamRecording/stop</a>
 
 ### 種別
 one-shot
@@ -902,7 +902,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="mediaStreamRecordingTakePhotoPost">POST /gotapi/mediaStreamRecording/takePhoto</a>
+## <a id="post-gotapimediastreamrecordingtakephoto">POST /gotapi/mediaStreamRecording/takePhoto</a>
 
 ### 種別
 one-shot
@@ -941,7 +941,7 @@ one-shot
   "path" : "Dummy Path"
 }</pre>
 
-## <a name="mediaStreamRecordingUnmuteTrackPut">PUT /gotapi/mediaStreamRecording/unmuteTrack</a>
+## <a id="put-gotapimediastreamrecordingunmutetrack">PUT /gotapi/mediaStreamRecording/unmuteTrack</a>
 
 ### 種別
 one-shot

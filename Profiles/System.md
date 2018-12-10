@@ -5,15 +5,15 @@ DeviceConnectシステム情報を提供するAPI。
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#systemGet">GET /gotapi/system</a></td><td>DeviceConnectシステム情報を提供するAPI。</td></tr>
-        <tr><td><a href="#systemDeviceWakeupPut">PUT /gotapi/system/device/wakeup</a></td><td>デバイスプラグインの機能を有効にする。</td></tr>
-        <tr><td><a href="#systemEventsDelete">DELETE /gotapi/system/events</a></td><td>リクエスト送信元のオリジンに紐づくイベントを一挙に解除する。</td></tr>
-        <tr><td><a href="#systemKeywordPut">PUT /gotapi/system/keyword</a></td><td>DeviceConnectシステムに対し、ユーザーが登録したキーワードの表示要求をする。</td></tr>
+        <tr><td><a href="#get-gotapisystem">GET /gotapi/system</a></td><td>DeviceConnectシステム情報を提供するAPI。</td></tr>
+        <tr><td><a href="#put-gotapisystemdevicewakeup">PUT /gotapi/system/device/wakeup</a></td><td>デバイスプラグインの機能を有効にする。</td></tr>
+        <tr><td><a href="#delete-gotapisystemevents">DELETE /gotapi/system/events</a></td><td>リクエスト送信元のオリジンに紐づくイベントを一挙に解除する。</td></tr>
+        <tr><td><a href="#put-gotapisystemkeyword">PUT /gotapi/system/keyword</a></td><td>DeviceConnectシステムに対し、ユーザーが登録したキーワードの表示要求をする。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="systemGet">GET /gotapi/system</a>
+## <a id="get-gotapisystem">GET /gotapi/system</a>
 
 ### 種別
 one-shot
@@ -48,7 +48,7 @@ DeviceConnectシステムのバージョンやサポートするAPI一覧、イ�
     </tbody>
 </table>
 
-## <a name="systemDeviceWakeupPut">PUT /gotapi/system/device/wakeup</a>
+## <a id="put-gotapisystemdevicewakeup">PUT /gotapi/system/device/wakeup</a>
 
 ### 種別
 one-shot
@@ -77,7 +77,7 @@ one-shot
     </tbody>
 </table>
 
-## <a name="systemEventsDelete">DELETE /gotapi/system/events</a>
+## <a id="delete-gotapisystemevents">DELETE /gotapi/system/events</a>
 
 ### 種別
 one-shot
@@ -103,7 +103,7 @@ one-shot
     </tbody>
 </table>
 
-## <a name="systemKeywordPut">PUT /gotapi/system/keyword</a>
+## <a id="put-gotapisystemkeyword">PUT /gotapi/system/keyword</a>
 
 ### 種別
 one-shot

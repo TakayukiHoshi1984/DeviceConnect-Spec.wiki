@@ -5,12 +5,12 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#illuminanceGet">GET /gotapi/illuminance</a></td><td>スマートデバイスの照度を取得する機能を提供する。</td></tr>
+        <tr><td><a href="#get-gotapiilluminance">GET /gotapi/illuminance</a></td><td>スマートデバイスの照度を取得する機能を提供する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="illuminanceGet">GET /gotapi/illuminance</a>
+## <a id="get-gotapiilluminance">GET /gotapi/illuminance</a>
 
 ### 種別
 one-shot

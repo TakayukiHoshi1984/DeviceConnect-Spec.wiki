@@ -5,14 +5,14 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#powerGet">GET /gotapi/power</a></td><td>機器の電源の状態を取得する。</td></tr>
-        <tr><td><a href="#powerPut">PUT /gotapi/power</a></td><td>機器の電源をONにする。</td></tr>
-        <tr><td><a href="#powerDelete">DELETE /gotapi/power</a></td><td>機器の電源をOFFにする。</td></tr>
+        <tr><td><a href="#get-gotapipower">GET /gotapi/power</a></td><td>機器の電源の状態を取得する。</td></tr>
+        <tr><td><a href="#put-gotapipower">PUT /gotapi/power</a></td><td>機器の電源をONにする。</td></tr>
+        <tr><td><a href="#delete-gotapipower">DELETE /gotapi/power</a></td><td>機器の電源をOFFにする。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="powerGet">GET /gotapi/power</a>
+## <a id="get-gotapipower">GET /gotapi/power</a>
 
 ### 種別
 one-shot
@@ -48,7 +48,7 @@ one-shot
   "powerstatus" : "OFF"
 }</pre>
 
-## <a name="powerPut">PUT /gotapi/power</a>
+## <a id="put-gotapipower">PUT /gotapi/power</a>
 
 ### 種別
 one-shot
@@ -82,7 +82,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="powerDelete">DELETE /gotapi/power</a>
+## <a id="delete-gotapipower">DELETE /gotapi/power</a>
 
 ### 種別
 one-shot

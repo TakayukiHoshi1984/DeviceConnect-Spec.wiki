@@ -5,14 +5,14 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#stressEstimationOnStressEstimationGet">GET /gotapi/stressEstimation/onStressEstimation</a></td><td>デバイスのストレス推定計測イベントを取得する。</td></tr>
-        <tr><td><a href="#stressEstimationOnStressEstimationPut">PUT /gotapi/stressEstimation/onStressEstimation</a></td><td>デバイスのストレス推定計測イベントの受信を開始する。</td></tr>
-        <tr><td><a href="#stressEstimationOnStressEstimationDelete">DELETE /gotapi/stressEstimation/onStressEstimation</a></td><td>当該イベントの通知を停止する。</td></tr>
+        <tr><td><a href="#get-gotapistressestimationonstressestimation">GET /gotapi/stressEstimation/onStressEstimation</a></td><td>デバイスのストレス推定計測イベントを取得する。</td></tr>
+        <tr><td><a href="#put-gotapistressestimationonstressestimation">PUT /gotapi/stressEstimation/onStressEstimation</a></td><td>デバイスのストレス推定計測イベントの受信を開始する。</td></tr>
+        <tr><td><a href="#delete-gotapistressestimationonstressestimation">DELETE /gotapi/stressEstimation/onStressEstimation</a></td><td>当該イベントの通知を停止する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="stressEstimationOnStressEstimationGet">GET /gotapi/stressEstimation/onStressEstimation</a>
+## <a id="get-gotapistressestimationonstressestimation">GET /gotapi/stressEstimation/onStressEstimation</a>
 
 ### 種別
 one-shot
@@ -57,7 +57,7 @@ one-shot
   }
 }</pre>
 
-## <a name="stressEstimationOnStressEstimationPut">PUT /gotapi/stressEstimation/onStressEstimation</a>
+## <a id="put-gotapistressestimationonstressestimation">PUT /gotapi/stressEstimation/onStressEstimation</a>
 
 ### 種別
 event
@@ -119,7 +119,7 @@ event
   }
 }</pre>
 
-## <a name="stressEstimationOnStressEstimationDelete">DELETE /gotapi/stressEstimation/onStressEstimation</a>
+## <a id="delete-gotapistressestimationonstressestimation">DELETE /gotapi/stressEstimation/onStressEstimation</a>
 
 ### 種別
 event

@@ -5,17 +5,17 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#proximityOnDeviceProximityGet">GET /gotapi/proximity/onDeviceProximity</a></td><td>スマートデバイスの近接センサーの物の検知を通知するイベントを取得する。</td></tr>
-        <tr><td><a href="#proximityOnDeviceProximityPut">PUT /gotapi/proximity/onDeviceProximity</a></td><td>スマートデバイスの近接センサーの物の検知を通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#proximityOnDeviceProximityDelete">DELETE /gotapi/proximity/onDeviceProximity</a></td><td>スマートデバイスの近接センサーの物の検知を通知するイベントを停止する。</td></tr>
-        <tr><td><a href="#proximityOnUserProximityGet">GET /gotapi/proximity/onUserProximity</a></td><td>スマートデバイスの近接センサーのユーザ検知を通知するイベントを取得する。</td></tr>
-        <tr><td><a href="#proximityOnUserProximityPut">PUT /gotapi/proximity/onUserProximity</a></td><td>スマートデバイスの近接センサーのユーザ検知を通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#proximityOnUserProximityDelete">DELETE /gotapi/proximity/onUserProximity</a></td><td>スマートデバイスの近接センサーのユーザ検知を通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#get-gotapiproximityondeviceproximity">GET /gotapi/proximity/onDeviceProximity</a></td><td>スマートデバイスの近接センサーの物の検知を通知するイベントを取得する。</td></tr>
+        <tr><td><a href="#put-gotapiproximityondeviceproximity">PUT /gotapi/proximity/onDeviceProximity</a></td><td>スマートデバイスの近接センサーの物の検知を通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#delete-gotapiproximityondeviceproximity">DELETE /gotapi/proximity/onDeviceProximity</a></td><td>スマートデバイスの近接センサーの物の検知を通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#get-gotapiproximityonuserproximity">GET /gotapi/proximity/onUserProximity</a></td><td>スマートデバイスの近接センサーのユーザ検知を通知するイベントを取得する。</td></tr>
+        <tr><td><a href="#put-gotapiproximityonuserproximity">PUT /gotapi/proximity/onUserProximity</a></td><td>スマートデバイスの近接センサーのユーザ検知を通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#delete-gotapiproximityonuserproximity">DELETE /gotapi/proximity/onUserProximity</a></td><td>スマートデバイスの近接センサーのユーザ検知を通知するイベントを停止する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="proximityOnDeviceProximityGet">GET /gotapi/proximity/onDeviceProximity</a>
+## <a id="get-gotapiproximityondeviceproximity">GET /gotapi/proximity/onDeviceProximity</a>
 
 ### 種別
 one-shot
@@ -64,7 +64,7 @@ one-shot
   }
 }</pre>
 
-## <a name="proximityOnDeviceProximityPut">PUT /gotapi/proximity/onDeviceProximity</a>
+## <a id="put-gotapiproximityondeviceproximity">PUT /gotapi/proximity/onDeviceProximity</a>
 
 ### 種別
 event
@@ -132,7 +132,7 @@ event
   }
 }</pre>
 
-## <a name="proximityOnDeviceProximityDelete">DELETE /gotapi/proximity/onDeviceProximity</a>
+## <a id="delete-gotapiproximityondeviceproximity">DELETE /gotapi/proximity/onDeviceProximity</a>
 
 ### 種別
 event
@@ -168,24 +168,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-### イベント
-<table>
-    <tbody>
-        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
-        <tr><td colspan="2">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
-        <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="2">近接イベント</td><td>proximity</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">近接距離</td><td>value</td><td>integer</td><td>No</td><td>cm単位の距離。</td></tr>
-        <tr><td></td><td colspan="1">近接距離最小値</td><td>min</td><td>integer</td><td>No</td><td>cm単位の距離。</td></tr>
-        <tr><td></td><td colspan="1">近接距離最大値</td><td>max</td><td>integer</td><td>No</td><td>cm単位の距離。</td></tr>
-        <tr><td></td><td colspan="1">閾値</td><td>threshold</td><td>integer</td><td>No</td><td>cm単位の距離の閾値。</td></tr>
-        <tr><td></td><td colspan="1">距離識別子</td><td>range</td><td>string</td><td>No</td><td>距離を示す文字列。</td></tr>
-    </tbody>
-</table>
-
-## <a name="proximityOnUserProximityGet">GET /gotapi/proximity/onUserProximity</a>
+## <a id="get-gotapiproximityonuserproximity">GET /gotapi/proximity/onUserProximity</a>
 
 ### 種別
 one-shot
@@ -226,7 +209,7 @@ one-shot
   }
 }</pre>
 
-## <a name="proximityOnUserProximityPut">PUT /gotapi/proximity/onUserProximity</a>
+## <a id="put-gotapiproximityonuserproximity">PUT /gotapi/proximity/onUserProximity</a>
 
 ### 種別
 event
@@ -286,7 +269,7 @@ event
   }
 }</pre>
 
-## <a name="proximityOnUserProximityDelete">DELETE /gotapi/proximity/onUserProximity</a>
+## <a id="delete-gotapiproximityonuserproximity">DELETE /gotapi/proximity/onUserProximity</a>
 
 ### 種別
 event
@@ -321,16 +304,3 @@ event
   "product" : "Example System",
   "version" : "1.0.0"
 }</pre>
-
-### イベント
-<table>
-    <tbody>
-        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
-        <tr><td colspan="2">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
-        <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="2">近接イベント</td><td>proximity</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">近接の有無</td><td>near</td><td>boolean</td><td>Yes</td><td>ユーザがデバイスに近接しているかどうか。<br>true: 近接している<br>false: 近接していない</td></tr>
-    </tbody>
-</table>

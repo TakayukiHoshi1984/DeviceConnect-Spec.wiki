@@ -5,12 +5,12 @@ DeviceConnectシステム上の特定のサービスに関する情報を提供�
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#serviceInformationGet">GET /gotapi/serviceInformation</a></td><td>DeviceConnectシステム上の特定のサービスに関する情報を提供するAPI。</td></tr>
+        <tr><td><a href="#get-gotapiserviceinformation">GET /gotapi/serviceInformation</a></td><td>DeviceConnectシステム上の特定のサービスに関する情報を提供するAPI。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="serviceInformationGet">GET /gotapi/serviceInformation</a>
+## <a id="get-gotapiserviceinformation">GET /gotapi/serviceInformation</a>
 
 ### 種別
 one-shot

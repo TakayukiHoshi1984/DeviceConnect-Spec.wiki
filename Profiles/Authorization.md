@@ -5,13 +5,13 @@ Local OAuthのクライアントを操作する機能を提供するAPI。
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#authorizationAccessTokenGet">GET /gotapi/authorization/accessToken</a></td><td>DeviceConnectManagerにLocal OAuthを行うためのアクセストークンの作成要求を行う。</td></tr>
-        <tr><td><a href="#authorizationGrantGet">GET /gotapi/authorization/grant</a></td><td>Device Connect ManagerにLocal OAuthを行うためのクライアントの作成要求を行う。</td></tr>
+        <tr><td><a href="#get-gotapiauthorizationaccesstoken">GET /gotapi/authorization/accessToken</a></td><td>DeviceConnectManagerにLocal OAuthを行うためのアクセストークンの作成要求を行う。</td></tr>
+        <tr><td><a href="#get-gotapiauthorizationgrant">GET /gotapi/authorization/grant</a></td><td>Device Connect ManagerにLocal OAuthを行うためのクライアントの作成要求を行う。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="authorizationAccessTokenGet">GET /gotapi/authorization/accessToken</a>
+## <a id="get-gotapiauthorizationaccesstoken">GET /gotapi/authorization/accessToken</a>
 
 ### 種別
 one-shot
@@ -63,7 +63,7 @@ DeviceConnectManagerにLocal OAuthを行うためのアクセストークンの�
   "expire" : 1431856940275
 }</pre>
 
-## <a name="authorizationGrantGet">GET /gotapi/authorization/grant</a>
+## <a id="get-gotapiauthorizationgrant">GET /gotapi/authorization/grant</a>
 
 ### 種別
 one-shot

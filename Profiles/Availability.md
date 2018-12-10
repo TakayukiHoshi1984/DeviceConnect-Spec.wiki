@@ -5,12 +5,12 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#availabilityGet">GET /gotapi/availability</a></td><td>Device Connect Managerが起動しているかどうかを確認する。</td></tr>
+        <tr><td><a href="#get-gotapiavailability">GET /gotapi/availability</a></td><td>Device Connect Managerが起動しているかどうかを確認する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="availabilityGet">GET /gotapi/availability</a>
+## <a id="get-gotapiavailability">GET /gotapi/availability</a>
 
 ### 種別
 one-shot

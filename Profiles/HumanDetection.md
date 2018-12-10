@@ -5,23 +5,23 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#humanDetectionOnBodyDetectionGet">GET /gotapi/humanDetection/onBodyDetection</a></td><td>体を検出したときの通知イベントを取得する。</td></tr>
-        <tr><td><a href="#humanDetectionOnBodyDetectionPut">PUT /gotapi/humanDetection/onBodyDetection</a></td><td>体を検出したときの通知イベントを開始する。</td></tr>
-        <tr><td><a href="#humanDetectionOnBodyDetectionDelete">DELETE /gotapi/humanDetection/onBodyDetection</a></td><td>体を検出したときの通知イベントを停止する。</td></tr>
-        <tr><td><a href="#humanDetectionOnDetectionGet">GET /gotapi/humanDetection/onDetection</a></td><td>人を検出したときの通知イベントを取得する。</td></tr>
-        <tr><td><a href="#humanDetectionOnDetectionPut">PUT /gotapi/humanDetection/onDetection</a></td><td>人を検出したときの通知イベントを開始する。</td></tr>
-        <tr><td><a href="#humanDetectionOnDetectionDelete">DELETE /gotapi/humanDetection/onDetection</a></td><td>人を検出したときの通知イベントを停止する。</td></tr>
-        <tr><td><a href="#humanDetectionOnFaceDetectionGet">GET /gotapi/humanDetection/onFaceDetection</a></td><td>顔を検出したときの通知イベントを取得する。</td></tr>
-        <tr><td><a href="#humanDetectionOnFaceDetectionPut">PUT /gotapi/humanDetection/onFaceDetection</a></td><td>顔を検出したときの通知イベントを開始する。</td></tr>
-        <tr><td><a href="#humanDetectionOnFaceDetectionDelete">DELETE /gotapi/humanDetection/onFaceDetection</a></td><td>顔を検出したときの通知イベントを停止する。</td></tr>
-        <tr><td><a href="#humanDetectionOnHandDetectionGet">GET /gotapi/humanDetection/onHandDetection</a></td><td>手を検出したときの通知イベントを取得する。</td></tr>
-        <tr><td><a href="#humanDetectionOnHandDetectionPut">PUT /gotapi/humanDetection/onHandDetection</a></td><td>手を検出したときの通知イベントを開始する。</td></tr>
-        <tr><td><a href="#humanDetectionOnHandDetectionDelete">DELETE /gotapi/humanDetection/onHandDetection</a></td><td>手を検出したときの通知イベントを停止する。</td></tr>
+        <tr><td><a href="#get-gotapihumandetectiononbodydetection">GET /gotapi/humanDetection/onBodyDetection</a></td><td>体を検出したときの通知イベントを取得する。</td></tr>
+        <tr><td><a href="#put-gotapihumandetectiononbodydetection">PUT /gotapi/humanDetection/onBodyDetection</a></td><td>体を検出したときの通知イベントを開始する。</td></tr>
+        <tr><td><a href="#delete-gotapihumandetectiononbodydetection">DELETE /gotapi/humanDetection/onBodyDetection</a></td><td>体を検出したときの通知イベントを停止する。</td></tr>
+        <tr><td><a href="#get-gotapihumandetectionondetection">GET /gotapi/humanDetection/onDetection</a></td><td>人を検出したときの通知イベントを取得する。</td></tr>
+        <tr><td><a href="#put-gotapihumandetectionondetection">PUT /gotapi/humanDetection/onDetection</a></td><td>人を検出したときの通知イベントを開始する。</td></tr>
+        <tr><td><a href="#delete-gotapihumandetectionondetection">DELETE /gotapi/humanDetection/onDetection</a></td><td>人を検出したときの通知イベントを停止する。</td></tr>
+        <tr><td><a href="#get-gotapihumandetectiononfacedetection">GET /gotapi/humanDetection/onFaceDetection</a></td><td>顔を検出したときの通知イベントを取得する。</td></tr>
+        <tr><td><a href="#put-gotapihumandetectiononfacedetection">PUT /gotapi/humanDetection/onFaceDetection</a></td><td>顔を検出したときの通知イベントを開始する。</td></tr>
+        <tr><td><a href="#delete-gotapihumandetectiononfacedetection">DELETE /gotapi/humanDetection/onFaceDetection</a></td><td>顔を検出したときの通知イベントを停止する。</td></tr>
+        <tr><td><a href="#get-gotapihumandetectiononhanddetection">GET /gotapi/humanDetection/onHandDetection</a></td><td>手を検出したときの通知イベントを取得する。</td></tr>
+        <tr><td><a href="#put-gotapihumandetectiononhanddetection">PUT /gotapi/humanDetection/onHandDetection</a></td><td>手を検出したときの通知イベントを開始する。</td></tr>
+        <tr><td><a href="#delete-gotapihumandetectiononhanddetection">DELETE /gotapi/humanDetection/onHandDetection</a></td><td>手を検出したときの通知イベントを停止する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="humanDetectionOnBodyDetectionGet">GET /gotapi/humanDetection/onBodyDetection</a>
+## <a id="get-gotapihumandetectiononbodydetection">GET /gotapi/humanDetection/onBodyDetection</a>
 
 ### 種別
 one-shot
@@ -88,7 +88,7 @@ one-shot
   } ]
 }</pre>
 
-## <a name="humanDetectionOnBodyDetectionPut">PUT /gotapi/humanDetection/onBodyDetection</a>
+## <a id="put-gotapihumandetectiononbodydetection">PUT /gotapi/humanDetection/onBodyDetection</a>
 
 ### 種別
 event
@@ -174,7 +174,7 @@ event
   } ]
 }</pre>
 
-## <a name="humanDetectionOnBodyDetectionDelete">DELETE /gotapi/humanDetection/onBodyDetection</a>
+## <a id="delete-gotapihumandetectiononbodydetection">DELETE /gotapi/humanDetection/onBodyDetection</a>
 
 ### 種別
 event
@@ -210,7 +210,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="humanDetectionOnDetectionGet">GET /gotapi/humanDetection/onDetection</a>
+## <a id="get-gotapihumandetectionondetection">GET /gotapi/humanDetection/onDetection</a>
 
 ### 種別
 one-shot
@@ -251,7 +251,7 @@ one-shot
   }
 }</pre>
 
-## <a name="humanDetectionOnDetectionPut">PUT /gotapi/humanDetection/onDetection</a>
+## <a id="put-gotapihumandetectionondetection">PUT /gotapi/humanDetection/onDetection</a>
 
 ### 種別
 event
@@ -311,7 +311,7 @@ event
   }
 }</pre>
 
-## <a name="humanDetectionOnDetectionDelete">DELETE /gotapi/humanDetection/onDetection</a>
+## <a id="delete-gotapihumandetectionondetection">DELETE /gotapi/humanDetection/onDetection</a>
 
 ### 種別
 event
@@ -347,7 +347,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="humanDetectionOnFaceDetectionGet">GET /gotapi/humanDetection/onFaceDetection</a>
+## <a id="get-gotapihumandetectiononfacedetection">GET /gotapi/humanDetection/onFaceDetection</a>
 
 ### 種別
 one-shot
@@ -467,7 +467,7 @@ one-shot
   } ]
 }</pre>
 
-## <a name="humanDetectionOnFaceDetectionPut">PUT /gotapi/humanDetection/onFaceDetection</a>
+## <a id="put-gotapihumandetectiononfacedetection">PUT /gotapi/humanDetection/onFaceDetection</a>
 
 ### 種別
 event
@@ -606,7 +606,7 @@ event
   } ]
 }</pre>
 
-## <a name="humanDetectionOnFaceDetectionDelete">DELETE /gotapi/humanDetection/onFaceDetection</a>
+## <a id="delete-gotapihumandetectiononfacedetection">DELETE /gotapi/humanDetection/onFaceDetection</a>
 
 ### 種別
 event
@@ -642,7 +642,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="humanDetectionOnHandDetectionGet">GET /gotapi/humanDetection/onHandDetection</a>
+## <a id="get-gotapihumandetectiononhanddetection">GET /gotapi/humanDetection/onHandDetection</a>
 
 ### 種別
 one-shot
@@ -697,7 +697,7 @@ one-shot
   } ]
 }</pre>
 
-## <a name="humanDetectionOnHandDetectionPut">PUT /gotapi/humanDetection/onHandDetection</a>
+## <a id="put-gotapihumandetectiononhanddetection">PUT /gotapi/humanDetection/onHandDetection</a>
 
 ### 種別
 event
@@ -771,7 +771,7 @@ event
   } ]
 }</pre>
 
-## <a name="humanDetectionOnHandDetectionDelete">DELETE /gotapi/humanDetection/onHandDetection</a>
+## <a id="delete-gotapihumandetectiononhanddetection">DELETE /gotapi/humanDetection/onHandDetection</a>
 
 ### 種別
 event

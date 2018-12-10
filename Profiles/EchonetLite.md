@@ -5,13 +5,13 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#echonetLitePropertyGet">GET /gotapi/echonetLite/property</a></td><td>スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティの設定内容を取得する。</td></tr>
-        <tr><td><a href="#echonetLitePropertyPut">PUT /gotapi/echonetLite/property</a></td><td>スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティに設定を行う。</td></tr>
+        <tr><td><a href="#get-gotapiechonetliteproperty">GET /gotapi/echonetLite/property</a></td><td>スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティの設定内容を取得する。</td></tr>
+        <tr><td><a href="#put-gotapiechonetliteproperty">PUT /gotapi/echonetLite/property</a></td><td>スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティに設定を行う。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="echonetLitePropertyGet">GET /gotapi/echonetLite/property</a>
+## <a id="get-gotapiechonetliteproperty">GET /gotapi/echonetLite/property</a>
 
 ### 種別
 one-shot
@@ -58,7 +58,7 @@ EPC:ECHONET Property Code
   } ]
 }</pre>
 
-## <a name="echonetLitePropertyPut">PUT /gotapi/echonetLite/property</a>
+## <a id="put-gotapiechonetliteproperty">PUT /gotapi/echonetLite/property</a>
 
 ### 種別
 one-shot

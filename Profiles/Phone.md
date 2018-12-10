@@ -5,16 +5,16 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#phoneCallPost">POST /gotapi/phone/call</a></td><td>スマートフォンに対して電話発信要求をリクエストする。</td></tr>
-        <tr><td><a href="#phoneOnConnectGet">GET /gotapi/phone/onConnect</a></td><td>スマートフォンに対して行った電話発信要求によるスマートフォン上での通話の開始、通話の失敗、通話の終了状態を、周辺機器に通知するイベントを取得する。</td></tr>
-        <tr><td><a href="#phoneOnConnectPut">PUT /gotapi/phone/onConnect</a></td><td>スマートフォンに対して行った電話発信要求によるスマートフォン上での通話の開始、通話の失敗、通話の終了状態を、周辺機器に通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#phoneOnConnectDelete">DELETE /gotapi/phone/onConnect</a></td><td>スマートフォンに対して行った電話発信要求によるスマートフォン上での通話の開始、通話の失敗、通話の終了状態を、周辺機器に通知するイベントを停止する。</td></tr>
-        <tr><td><a href="#phoneSetPut">PUT /gotapi/phone/set</a></td><td>スマートフォンに対して電話に関する設定項目(サイレント・マナー・音あり)の設定をリクエストする。</td></tr>
+        <tr><td><a href="#post-gotapiphonecall">POST /gotapi/phone/call</a></td><td>スマートフォンに対して電話発信要求をリクエストする。</td></tr>
+        <tr><td><a href="#get-gotapiphoneonconnect">GET /gotapi/phone/onConnect</a></td><td>スマートフォンに対して行った電話発信要求によるスマートフォン上での通話の開始、通話の失敗、通話の終了状態を、周辺機器に通知するイベントを取得する。</td></tr>
+        <tr><td><a href="#put-gotapiphoneonconnect">PUT /gotapi/phone/onConnect</a></td><td>スマートフォンに対して行った電話発信要求によるスマートフォン上での通話の開始、通話の失敗、通話の終了状態を、周辺機器に通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#delete-gotapiphoneonconnect">DELETE /gotapi/phone/onConnect</a></td><td>スマートフォンに対して行った電話発信要求によるスマートフォン上での通話の開始、通話の失敗、通話の終了状態を、周辺機器に通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#put-gotapiphoneset">PUT /gotapi/phone/set</a></td><td>スマートフォンに対して電話に関する設定項目(サイレント・マナー・音あり)の設定をリクエストする。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="phoneCallPost">POST /gotapi/phone/call</a>
+## <a id="post-gotapiphonecall">POST /gotapi/phone/call</a>
 
 ### 種別
 one-shot
@@ -49,7 +49,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="phoneOnConnectGet">GET /gotapi/phone/onConnect</a>
+## <a id="get-gotapiphoneonconnect">GET /gotapi/phone/onConnect</a>
 
 ### 種別
 one-shot
@@ -90,7 +90,7 @@ one-shot
   }
 }</pre>
 
-## <a name="phoneOnConnectPut">PUT /gotapi/phone/onConnect</a>
+## <a id="put-gotapiphoneonconnect">PUT /gotapi/phone/onConnect</a>
 
 ### 種別
 event
@@ -150,7 +150,7 @@ event
   }
 }</pre>
 
-## <a name="phoneOnConnectDelete">DELETE /gotapi/phone/onConnect</a>
+## <a id="delete-gotapiphoneonconnect">DELETE /gotapi/phone/onConnect</a>
 
 ### 種別
 event
@@ -184,7 +184,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="phoneSetPut">PUT /gotapi/phone/set</a>
+## <a id="put-gotapiphoneset">PUT /gotapi/phone/set</a>
 
 ### 種別
 one-shot
