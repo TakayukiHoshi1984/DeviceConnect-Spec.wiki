@@ -181,7 +181,7 @@ one-shot
         <tr><td colspan="4">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="4">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
         <tr><td colspan="4">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
-        <tr><td colspan="4">発信元情報</td><td>oncall</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td colspan="4">発信元情報一覧</td><td>oncall</td><td>array(object)</td><td>Yes</td><td></td></tr>
         <tr><td></td><td colspan="3">デバイス名</td><td>name</td><td>string</td><td>Yes</td><td>発信元のデバイス名。</td></tr>
         <tr><td></td><td colspan="3">アドレスID</td><td>addressId</td><td>string</td><td>Yes</td><td>発信元のアドレスID。</td></tr>
         <tr><td></td><td colspan="3">相手局リソース情報</td><td>remote</td><td>object</td><td>No</td><td>相手局リソース情報</td></tr>
@@ -270,7 +270,7 @@ event
         <tr><td colspan="4">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
         <tr><td colspan="4">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
         <tr><td colspan="4">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="4">発信元情報</td><td>oncall</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td colspan="4">発信元情報一覧</td><td>oncall</td><td>array(object)</td><td>Yes</td><td></td></tr>
         <tr><td></td><td colspan="3">デバイス名</td><td>name</td><td>string</td><td>Yes</td><td>発信元のデバイス名。</td></tr>
         <tr><td></td><td colspan="3">アドレスID</td><td>addressId</td><td>string</td><td>Yes</td><td>発信元のアドレスID。</td></tr>
         <tr><td></td><td colspan="3">相手局リソース情報</td><td>remote</td><td>object</td><td>No</td><td>相手局リソース情報</td></tr>
