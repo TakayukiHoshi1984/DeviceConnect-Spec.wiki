@@ -1,3 +1,4 @@
+- [[Swagger 定義|Swagger-Definitions]]
 - [[Device Connect API リファレンス|Device-Connect-API-Reference]]
   - [[AirConditioner|AirConditioner]]
   - [[AtmosphericPressure|AtmosphericPressure]]
@@ -45,4 +46,3 @@
   - [[Vibration|Vibration]]
   - [[VideoChat|VideoChat]]
   - [[WalkState|WalkState]]
-- [[Swagger 定義|Swagger-Definitions]]
