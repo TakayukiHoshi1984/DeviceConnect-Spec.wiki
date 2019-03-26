@@ -52,4 +52,4 @@ DELETE メソッドの方には記述しなくて構いません。
 
 # 制限事項
 ## パスの長さは 2 以上 4 以下 とする
-DeviceConnect の仕様上、API のパスの長さ ([basePath](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/2.0.md#swaggerBasePath) と連結後の長さ) については 2 以上 4 以下に制限されます。
+Device Connect の仕様上、API のパスの長さ ([basePath](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/2.0.md#swaggerBasePath) と連結後の長さ) については 2 以上 4 以下に制限されます。
