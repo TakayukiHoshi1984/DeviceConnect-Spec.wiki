@@ -2,6 +2,8 @@ Device Connect API の仕様は Swagger 2.0 を独自拡張した形式で定義
 以下の節で、独自拡張した部分について説明します。
 
 # 必須事項
+Swagger で Device Connect API を定義する上で、必ず記述する必要のある項目について説明します。
+
 ## operationId
 [Operation Object](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/2.0.md#operationObject) の operationId は Swagger 2.0 上では任意のパラメータですが、Device Connect API を定義する際は必ず指定してください。
 
@@ -9,7 +11,7 @@ Device Connect API の仕様は Swagger 2.0 を独自拡張した形式で定義
 - API のパスとメソッド名を連結した、キャメルケースの文字列
 - ただし、APIのパスから /gotapi は省きます。
 
-例えば、POST /gotapi/someFeature/someAttribute というAPIを定義する場合、operationId は `someFeatureSomeAttributePost` となります。
+例えば、POST /gotapi/someProfile/someAttribute というAPIを定義する場合、operationId は `someProfileSomeAttributePost` となります。
 
 ### 省略した場合の影響
 [DeviceConnectCodegen](https://github.com/DeviceConnect/DeviceConnect-Experiments/tree/master/DeviceConnectCodegen) に影響します。DeviceConnectCodegen では各APIを明確に識別するために使用します。operationId が省略された場合は不定の文字列で補完されるため、スケルトンコードの出力は可能ですが、正常な動作は担保されません。その場合は DeviceConnectCodegen が警告を標準出力します。
@@ -51,5 +53,13 @@ DELETE メソッドの方には記述しなくて構いません。
 ```
 
 # 制限事項
+Swagger の Device Connect API を定義する上で、制限を設けている項目について説明します。
+
 ## パスの長さは 2 以上 4 以下 とする
-Device Connect の仕様上、API のパスの長さ ([basePath](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/2.0.md#swaggerBasePath) と連結後の長さ) については 2 以上 4 以下に制限されます。
+Device Connect では、API のパスを、API名・プロファイル名・インターフェース名・アトリビュート名の４つの要素で定義します。
+そのため、API のパスの長さ ([basePath](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/2.0.md#swaggerBasePath) と連結後の長さ) については 2 以上 4 以下に制限されます。
+
+（例）
+- /gotapi/someProfile
+- /gotapi/someProfile/someAttribute
+- /gotapi/someProfile/someInterface/someAttribute
