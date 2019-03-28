@@ -2,10 +2,10 @@ Device Connect API の仕様は Swagger 2.0 を独自拡張した形式で定義
 以下の節で、独自拡張した部分について説明します。
 
 # 必須事項
-Swagger で Device Connect API を定義する上で、必ず記述する必要のある項目について説明します。
+Swagger 2.0 で Device Connect API を定義する上で、必ず記述する必要のある項目について説明します。
 
 ## operationId
-[Operation Object](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/2.0.md#operationObject) の operationId は Swagger 2.0 上では任意のパラメータですが、Device Connect API を定義する際は必ず指定してください。
+[Operation Object](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/2.0.md#operationObject) の operationId は API の識別子を記述するプロパティです。 Swagger 2.0 上では任意で指定可能なパラメータですが、Device Connect API を定義する際は必ず指定してください。
 
 命名規則は、以下のとおりです。
 - API のパスとメソッド名を連結した、キャメルケースの文字列
@@ -14,7 +14,7 @@ Swagger で Device Connect API を定義する上で、必ず記述する必要�
 例えば、POST /gotapi/someProfile/someAttribute というAPIを定義する場合、operationId は `someProfileSomeAttributePost` となります。
 
 ### 省略した場合の影響
-[DeviceConnectCodegen](https://github.com/DeviceConnect/DeviceConnect-Experiments/tree/master/DeviceConnectCodegen) に影響します。DeviceConnectCodegen では各APIを明確に識別するために使用します。operationId が省略された場合は不定の文字列で補完されるため、スケルトンコードの出力は可能ですが、正常な動作は担保されません。その場合は DeviceConnectCodegen が警告を標準出力します。
+現状では [DeviceConnectCodegen](https://github.com/DeviceConnect/DeviceConnect-Experiments/tree/master/DeviceConnectCodegen) に API 定義を入力する場合に影響が出ます。DeviceConnectCodegen では operationId が省略された場合は不定の文字列で補完されるため、スケルトンコードの出力自体は可能ですが、ビルド後の正常な動作は担保されません。その場合は DeviceConnectCodegen が警告を標準出力します。
 
 ## x-type
 `x-type` は API 種別を記述するためのプロパティです。[Operation Object](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/2.0.md#operationObject) の直下に記述してください。プロパティ値には以下のいずれかを指定します。
@@ -53,7 +53,7 @@ DELETE メソッドの方には記述しなくて構いません。
 ```
 
 # 制限事項
-Swagger で Device Connect API を定義する上で、制限を設けている項目について説明します。
+Swagger 2.0 で Device Connect API を定義する上で、制限を設けている項目について説明します。
 
 ## パスの長さは 2 以上 4 以下 とする
 Device Connect では、API のパスを、API名・プロファイル名・インターフェース名・アトリビュート名の４つの要素で定義します。
