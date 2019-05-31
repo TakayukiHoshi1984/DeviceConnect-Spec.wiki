@@ -7,7 +7,7 @@ DeviceConnectシステム上のサービス検索機能を提供するAPI。
         <tr><th>API</th><th>概要</th></tr>
         <tr><td><a href="#get-gotapiservicediscovery">GET /gotapi/serviceDiscovery</a></td><td>DeviceConnectサービスの検索を行う。</td></tr>
         <tr><td><a href="#put-gotapiservicediscoveryonservicechange">PUT /gotapi/serviceDiscovery/onServiceChange</a></td><td>DeviceConnectサービス一覧の変更通知を受領する。</td></tr>
-        <tr><td><a href="#delete-gotapiservicediscoveryonservicechange">DELETE /gotapi/serviceDiscovery/onServiceChange</a></td><td>DeviceConnectサービス一覧の変更通知の受領を停止する。</td></tr>
+        <tr><td><a href="#delete-gotapiservicediscoveryonservicechange">DELETE /gotapi/serviceDiscovery/onServiceChange</a></td><td>DeviceConnectサービス一覧の変更通知イベントを停止する。</td></tr>
     </tbody>
 </table>
 
@@ -20,7 +20,7 @@ one-shot
 ### 概要
 DeviceConnectサービスの検索を行う。
 
-DeviceConnectサービス検索機能を提供するAPI。 取得できる情報としては、サービスID、サービス名、ネットワーク種別、利用可能状態やデバイス固有のコンフィグ情報がある。
+DeviceConnectサービス検索機能を提供するAPI。<br> 取得できる情報としては、サービスID、サービス名、ネットワーク種別、 利用可能状態やデバイス固有のコンフィグ情報がある。
 
 ### リクエスト
 <table>
@@ -33,10 +33,10 @@ DeviceConnectサービス検索機能を提供するAPI。 取得できる情報
 <table>
     <tbody>
         <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br> 0以外:異常応答</td></tr>
         <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。<br> アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
         <tr><td colspan="2">サービス一覧</td><td>services</td><td>array(object)</td><td>Yes</td><td>DeviceConnectサービスの配列。</td></tr>
         <tr><td></td><td colspan="1">サービスID</td><td>id</td><td>string</td><td>Yes</td><td>サービスを識別するためのID。</td></tr>
         <tr><td></td><td colspan="1">サービス名</td><td>name</td><td>string</td><td>Yes</td><td>サービスの名前。</td></tr>
@@ -79,10 +79,10 @@ DeviceConnectサービスの追加・削除・利用可能状態変更を通知�
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br> 0以外:異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。<br> アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -130,7 +130,9 @@ DeviceConnectサービスの追加・削除・利用可能状態変更を通知�
 event
 
 ### 概要
-DeviceConnectサービス一覧の変更通知の受領を停止する。
+DeviceConnectサービス一覧の変更通知イベントを停止する。
+
+DeviceConnectサービスの追加・削除・利用可能状態変更を通知するためのイベント。
 
 ### リクエスト
 <table>
@@ -143,10 +145,10 @@ DeviceConnectサービス一覧の変更通知の受領を停止する。
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br> 0以外:異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。<br> アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 

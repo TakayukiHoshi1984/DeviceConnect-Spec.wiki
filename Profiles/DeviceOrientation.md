@@ -5,9 +5,9 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get-gotapideviceorientationondeviceorientation">GET /gotapi/deviceOrientation/onDeviceOrientation</a></td><td>スマートデバイスが検知した加速度や重力込みの加速度（加速度センサー）、そして角速度（ジャイロセンサー）を通知するイベントを取得する。</td></tr>
-        <tr><td><a href="#put-gotapideviceorientationondeviceorientation">PUT /gotapi/deviceOrientation/onDeviceOrientation</a></td><td>スマートデバイスが検知した加速度や重力込みの加速度（加速度センサー）、そして角速度（ジャイロセンサー）を通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#delete-gotapideviceorientationondeviceorientation">DELETE /gotapi/deviceOrientation/onDeviceOrientation</a></td><td>スマートデバイスが検知した加速度や重力込みの加速度（加速度センサー）、そして角速度（ジャイロセンサー）を通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#get-gotapideviceorientationondeviceorientation">GET /gotapi/deviceOrientation/onDeviceOrientation</a></td><td>スマートデバイスが検知した加速度や重力込みの加速度（加速度センサー）、 そして角速度（ジャイロセンサー）を通知するイベントを取得する。</td></tr>
+        <tr><td><a href="#put-gotapideviceorientationondeviceorientation">PUT /gotapi/deviceOrientation/onDeviceOrientation</a></td><td>スマートデバイスが検知した加速度や重力込みの加速度（加速度センサー）、 そして角速度（ジャイロセンサー）を通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#delete-gotapideviceorientationondeviceorientation">DELETE /gotapi/deviceOrientation/onDeviceOrientation</a></td><td>スマートデバイスが検知した加速度や重力込みの加速度（加速度センサー）、 そして角速度（ジャイロセンサー）を通知するイベントを停止する。</td></tr>
     </tbody>
 </table>
 
@@ -18,9 +18,9 @@
 one-shot
 
 ### 概要
-スマートデバイスが検知した加速度や重力込みの加速度（加速度センサー）、そして角速度（ジャイロセンサー）を通知するイベントを取得する。
+スマートデバイスが検知した加速度や重力込みの加速度（加速度センサー）、 そして角速度（ジャイロセンサー）を通知するイベントを取得する。
 
-スマートデバイスでサポートしていないパラメータがある場合には、そのパラメータを省略する。
+スマートデバイスでサポートしていないパラメータがある場合には、 そのパラメータを省略する。
 
 ### リクエスト
 <table>
@@ -37,7 +37,7 @@ one-shot
         <tr><td colspan="3">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
         <tr><td colspan="3">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="3">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="3">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="3">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
         <tr><td colspan="3">デバイスの向き</td><td>orientation</td><td>object</td><td>Yes</td><td></td></tr>
         <tr><td></td><td colspan="2">インターバル</td><td>interval</td><td>long</td><td>Yes</td><td>インターバル (単位: ミリ秒)</td></tr>
         <tr><td></td><td colspan="2">加速度</td><td>acceleration</td><td>object</td><td>No</td><td>加速度のオブジェクト。</td></tr>
@@ -86,9 +86,9 @@ one-shot
 event
 
 ### 概要
-スマートデバイスが検知した加速度や重力込みの加速度（加速度センサー）、そして角速度（ジャイロセンサー）を通知するイベントを開始する。
+スマートデバイスが検知した加速度や重力込みの加速度（加速度センサー）、 そして角速度（ジャイロセンサー）を通知するイベントを開始する。
 
-スマートデバイスでサポートしていないパラメータがある場合には、そのパラメータを省略する。
+スマートデバイスでサポートしていないパラメータがある場合には、 そのパラメータを省略する。
 
 ### リクエスト
 <table>
@@ -106,7 +106,7 @@ event
         <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -173,9 +173,9 @@ event
 event
 
 ### 概要
-スマートデバイスが検知した加速度や重力込みの加速度（加速度センサー）、そして角速度（ジャイロセンサー）を通知するイベントを停止する。
+スマートデバイスが検知した加速度や重力込みの加速度（加速度センサー）、 そして角速度（ジャイロセンサー）を通知するイベントを停止する。
 
-スマートデバイスでサポートしていないパラメータがある場合には、そのパラメータを省略する。
+スマートデバイスでサポートしていないパラメータがある場合には、 そのパラメータを省略する。
 
 ### リクエスト
 <table>
@@ -192,7 +192,7 @@ event
         <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 

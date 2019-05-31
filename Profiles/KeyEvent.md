@@ -8,7 +8,7 @@
         <tr><td><a href="#get-gotapikeyeventondown">GET /gotapi/keyEvent/onDown</a></td><td>デバイスのキーが押されたときの情報を取得する。</td></tr>
         <tr><td><a href="#put-gotapikeyeventondown">PUT /gotapi/keyEvent/onDown</a></td><td>デバイスのキーが押されたことを通知するイベントを開始する。</td></tr>
         <tr><td><a href="#delete-gotapikeyeventondown">DELETE /gotapi/keyEvent/onDown</a></td><td>デバイスのキーが押されたことを通知するイベントを停止する。</td></tr>
-        <tr><td><a href="#get-gotapikeyeventonkeychange">GET /gotapi/keyEvent/onKeyChange</a></td><td>デバイスのキーが押された、離された時の情報を取得する。</td></tr>
+        <tr><td><a href="#get-gotapikeyeventonkeychange">GET /gotapi/keyEvent/onKeyChange</a></td><td>デバイスのキーが押された時あるいは離された時の情報を取得する。</td></tr>
         <tr><td><a href="#put-gotapikeyeventonkeychange">PUT /gotapi/keyEvent/onKeyChange</a></td><td>デバイスのキーが押された、または離されたことを通知するイベントを開始する。</td></tr>
         <tr><td><a href="#delete-gotapikeyeventonkeychange">DELETE /gotapi/keyEvent/onKeyChange</a></td><td>デバイスのキーが押された、または離されたことを通知するイベントを停止する。</td></tr>
         <tr><td><a href="#get-gotapikeyeventonup">GET /gotapi/keyEvent/onUp</a></td><td>デバイスのキーが離されたときの情報を取得する。</td></tr>
@@ -40,13 +40,13 @@ one-shot
 <table>
     <tbody>
         <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br> 0以外:異常応答</td></tr>
         <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
         <tr><td colspan="2">KeyEvent</td><td>keyevent</td><td>object</td><td>Yes</td><td>KeyEventのオブジェクト。</td></tr>
-        <tr><td></td><td colspan="1">離されたKeyのID</td><td>id</td><td>integer</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">離されたKeyのConfig</td><td>config</td><td>string</td><td>No</td><td></td></tr>
+        <tr><td></td><td colspan="1">離されたKeyのID</td><td>id</td><td>integer</td><td>Yes</td><td>すでに標準化されているKeyのIDがある場合は、そちらを利用すること。</td></tr>
+        <tr><td></td><td colspan="1">離されたKeyのConfig</td><td>config</td><td>string</td><td>No</td><td>特にConfigがない場合は空文字を返すこと。</td></tr>
     </tbody>
 </table>
 
@@ -69,7 +69,7 @@ event
 ### 概要
 デバイスのキーが押されたことを通知するイベントを開始する。
 
-当該イベントの通知を開始する。
+スマートデバイスでサポートしていないパラメータがある場合には、 そのパラメータを省略する。
 
 ### リクエスト
 <table>
@@ -84,10 +84,10 @@ event
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br> 0以外:異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -107,8 +107,8 @@ event
         <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
         <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
         <tr><td colspan="2">KeyEvent</td><td>keyevent</td><td>object</td><td>Yes</td><td>KeyEventのオブジェクト。</td></tr>
-        <tr><td></td><td colspan="1">離されたKeyのID</td><td>id</td><td>integer</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">離されたKeyのConfig</td><td>config</td><td>string</td><td>No</td><td></td></tr>
+        <tr><td></td><td colspan="1">離されたKeyのID</td><td>id</td><td>integer</td><td>Yes</td><td>すでに標準化されているKeyのIDがある場合は、そちらを利用すること。</td></tr>
+        <tr><td></td><td colspan="1">離されたKeyのConfig</td><td>config</td><td>string</td><td>No</td><td>特にConfigがない場合は空文字を返すこと。</td></tr>
     </tbody>
 </table>
 
@@ -131,7 +131,7 @@ event
 ### 概要
 デバイスのキーが押されたことを通知するイベントを停止する。
 
-当該イベントの通知を停止する。
+スマートデバイスでサポートしていないパラメータがある場合には、 そのパラメータを省略する。
 
 ### リクエスト
 <table>
@@ -145,10 +145,10 @@ event
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br> 0以外:異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -165,7 +165,7 @@ event
 one-shot
 
 ### 概要
-デバイスのキーが押された、離された時の情報を取得する。
+デバイスのキーが押された時あるいは離された時の情報を取得する。
 
 プラグイン側でキャッシュしている最新のイベントメッセージを1つ取得する。
 
@@ -181,14 +181,14 @@ one-shot
 <table>
     <tbody>
         <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br> 0以外:異常応答</td></tr>
         <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
         <tr><td colspan="2">KeyEvent</td><td>keyevent</td><td>object</td><td>Yes</td><td>KeyEventのオブジェクト。</td></tr>
-        <tr><td></td><td colspan="1">押された、もしくは離された時の状態</td><td>state</td><td>string</td><td>Yes</td><td>up:Keyが離された。<br>down:Keyが押された。</td></tr>
-        <tr><td></td><td colspan="1">押された、もしくは離された時のKeyのID</td><td>id</td><td>integer</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">押された、もしくは離された時のKeyのConfig</td><td>config</td><td>string</td><td>No</td><td></td></tr>
+        <tr><td></td><td colspan="1">押された、もしくは離された時の状態</td><td>state</td><td>string</td><td>Yes</td><td>up:Keyが離された。<br> down:Keyが押された。</td></tr>
+        <tr><td></td><td colspan="1">押された、もしくは離された時のKeyのID</td><td>id</td><td>integer</td><td>Yes</td><td>すでに標準化されているKeyのIDがある場合は、そちらを利用すること。</td></tr>
+        <tr><td></td><td colspan="1">押された、もしくは離された時のKeyのConfig</td><td>config</td><td>string</td><td>No</td><td>特にConfigがない場合は空文字を返すこと。</td></tr>
     </tbody>
 </table>
 
@@ -212,7 +212,7 @@ event
 ### 概要
 デバイスのキーが押された、または離されたことを通知するイベントを開始する。
 
-当該イベントの通知を開始する。
+スマートデバイスでサポートしていないパラメータがある場合には、 そのパラメータを省略する。
 
 ### リクエスト
 <table>
@@ -226,10 +226,10 @@ event
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br> 0以外:異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -249,9 +249,9 @@ event
         <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
         <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
         <tr><td colspan="2">KeyEvent</td><td>keyevent</td><td>object</td><td>Yes</td><td>KeyEventのオブジェクト。</td></tr>
-        <tr><td></td><td colspan="1">押された、もしくは離された時の状態</td><td>state</td><td>string</td><td>Yes</td><td>up:Keyが離された。<br>down:Keyが押された。</td></tr>
-        <tr><td></td><td colspan="1">押された、もしくは離された時のKeyのID</td><td>id</td><td>integer</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">押された、もしくは離された時のKeyのConfig</td><td>config</td><td>string</td><td>No</td><td></td></tr>
+        <tr><td></td><td colspan="1">押された、もしくは離された時の状態</td><td>state</td><td>string</td><td>Yes</td><td>up:Keyが離された。<br> down:Keyが押された。</td></tr>
+        <tr><td></td><td colspan="1">押された、もしくは離された時のKeyのID</td><td>id</td><td>integer</td><td>Yes</td><td>すでに標準化されているKeyのIDがある場合は、そちらを利用すること。</td></tr>
+        <tr><td></td><td colspan="1">押された、もしくは離された時のKeyのConfig</td><td>config</td><td>string</td><td>No</td><td>特にConfigがない場合は空文字を返すこと。</td></tr>
     </tbody>
 </table>
 
@@ -275,7 +275,7 @@ event
 ### 概要
 デバイスのキーが押された、または離されたことを通知するイベントを停止する。
 
-当該イベントの通知を停止する。
+スマートデバイスでサポートしていないパラメータがある場合には、 そのパラメータを省略する。
 
 ### リクエスト
 <table>
@@ -289,10 +289,10 @@ event
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br> 0以外:異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -325,13 +325,13 @@ one-shot
 <table>
     <tbody>
         <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br> 0以外:異常応答</td></tr>
         <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
         <tr><td colspan="2">KeyEvent</td><td>keyevent</td><td>object</td><td>Yes</td><td>KeyEventのオブジェクト。</td></tr>
-        <tr><td></td><td colspan="1">押されたKeyのID</td><td>id</td><td>integer</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">押されたKeyのConfig</td><td>config</td><td>string</td><td>No</td><td></td></tr>
+        <tr><td></td><td colspan="1">押されたKeyのID</td><td>id</td><td>integer</td><td>Yes</td><td>すでに標準化されているKeyのIDがある場合は、そちらを利用すること。</td></tr>
+        <tr><td></td><td colspan="1">押されたKeyのConfig</td><td>config</td><td>string</td><td>No</td><td>特にConfigがない場合は空文字を返すこと。</td></tr>
     </tbody>
 </table>
 
@@ -354,7 +354,7 @@ event
 ### 概要
 デバイスのキーが離されたことを通知するイベントを開始する。
 
-当該イベントの通知を開始する。
+スマートデバイスでサポートしていないパラメータがある場合には、 そのパラメータを省略する。
 
 ### リクエスト
 <table>
@@ -369,10 +369,10 @@ event
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br> 0以外:異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -392,8 +392,8 @@ event
         <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
         <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
         <tr><td colspan="2">KeyEvent</td><td>keyevent</td><td>object</td><td>Yes</td><td>KeyEventのオブジェクト。</td></tr>
-        <tr><td></td><td colspan="1">押されたKeyのID</td><td>id</td><td>integer</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">押されたKeyのConfig</td><td>config</td><td>string</td><td>No</td><td></td></tr>
+        <tr><td></td><td colspan="1">押されたKeyのID</td><td>id</td><td>integer</td><td>Yes</td><td>すでに標準化されているKeyのIDがある場合は、そちらを利用すること。</td></tr>
+        <tr><td></td><td colspan="1">押されたKeyのConfig</td><td>config</td><td>string</td><td>No</td><td>特にConfigがない場合は空文字を返すこと。</td></tr>
     </tbody>
 </table>
 
@@ -416,7 +416,7 @@ event
 ### 概要
 デバイスのキーが離されたことを通知するイベントを停止する。
 
-当該イベントの通知を停止する。
+スマートデバイスでサポートしていないパラメータがある場合には、 そのパラメータを省略する。
 
 ### リクエスト
 <table>
@@ -430,10 +430,10 @@ event
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br> 0以外:異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 

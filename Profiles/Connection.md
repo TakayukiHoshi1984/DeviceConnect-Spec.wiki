@@ -19,9 +19,9 @@
         <tr><td><a href="#get-gotapiconnectiononblechange">GET /gotapi/connection/onBleChange</a></td><td>スマートデバイスのBLE機能有効状態(ON/OFF)の変化を通知するイベントを取得する。</td></tr>
         <tr><td><a href="#put-gotapiconnectiononblechange">PUT /gotapi/connection/onBleChange</a></td><td>スマートデバイスのBLE機能有効状態(ON/OFF)の変化を通知するイベントを開始する。</td></tr>
         <tr><td><a href="#delete-gotapiconnectiononblechange">DELETE /gotapi/connection/onBleChange</a></td><td>スマートデバイスのBLE機能有効状態(ON/OFF)の変化を通知するイベントを停止する。</td></tr>
-        <tr><td><a href="#get-gotapiconnectiononbluetoothchange">GET /gotapi/connection/onBluetoothChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを取得する。</td></tr>
-        <tr><td><a href="#put-gotapiconnectiononbluetoothchange">PUT /gotapi/connection/onBluetoothChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#delete-gotapiconnectiononbluetoothchange">DELETE /gotapi/connection/onBluetoothChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#get-gotapiconnectiononbluetoothchange">GET /gotapi/connection/onBluetoothChange</a></td><td>スマートデバイスのBluetooth機能有効状態(ON/OFF)の変化を通知するイベントを取得する。</td></tr>
+        <tr><td><a href="#put-gotapiconnectiononbluetoothchange">PUT /gotapi/connection/onBluetoothChange</a></td><td>スマートデバイスのBluetooth機能有効状態(ON/OFF)の変化を通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#delete-gotapiconnectiononbluetoothchange">DELETE /gotapi/connection/onBluetoothChange</a></td><td>スマートデバイスのBluetooth機能有効状態(ON/OFF)の変化を通知するイベントを停止する。</td></tr>
         <tr><td><a href="#get-gotapiconnectiononnfcchange">GET /gotapi/connection/onNfcChange</a></td><td>スマートデバイスのNFC機能有効状態(ON/OFF)の変化を通知するイベントを取得する。</td></tr>
         <tr><td><a href="#put-gotapiconnectiononnfcchange">PUT /gotapi/connection/onNfcChange</a></td><td>スマートデバイスのNFC機能有効状態(ON/OFF)の変化を通知するイベントを開始する。</td></tr>
         <tr><td><a href="#delete-gotapiconnectiononnfcchange">DELETE /gotapi/connection/onNfcChange</a></td><td>スマートデバイスのNFC機能有効状態(ON/OFF)の変化を通知するイベントを停止する。</td></tr>
@@ -43,6 +43,8 @@ one-shot
 ### 概要
 スマートデバイスのBLE機能有効状態(ON/OFF)を取得する。
 
+BLE機能有効状態取得をサポートしていない場合はエラーを返す。
+
 ### リクエスト
 <table>
     <tbody>
@@ -55,11 +57,11 @@ one-shot
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
-        <tr><td colspan="1">BLE有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>BLE機能有効状態。<br>ON : true<br>OFF : false</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">BLE有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>BLE機能有効状態。<br> ON : true<br> OFF : false</td></tr>
     </tbody>
 </table>
 
@@ -79,6 +81,8 @@ one-shot
 ### 概要
 スマートデバイスのBLE機能有効状態を有効に設定する。
 
+BLE機能有効状態の設定をサポートしていない場合はエラーを返す。
+
 ### リクエスト
 <table>
     <tbody>
@@ -91,10 +95,10 @@ one-shot
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -113,6 +117,8 @@ one-shot
 ### 概要
 スマートデバイスのBLE機能有効状態を無効に設定する。
 
+BLE機能有効の無効化をサポートしていない場合はエラーを返す。
+
 ### リクエスト
 <table>
     <tbody>
@@ -125,10 +131,10 @@ one-shot
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -147,6 +153,8 @@ one-shot
 ### 概要
 スマートデバイスのBluetooth機能有効状態(ON/OFF)を取得する。
 
+スマートデバイスでBluetooth機能有効状態がサポートされていない場合はエラーを返す。
+
 ### リクエスト
 <table>
     <tbody>
@@ -159,11 +167,11 @@ one-shot
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
-        <tr><td colspan="1">Bluetooth機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>Bluetooth機能有効状態。<br>ON : true<br>OFF : false</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">Bluetooth機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>Bluetooth機能有効状態。<br> ON : true<br> OFF : false</td></tr>
     </tbody>
 </table>
 
@@ -183,6 +191,8 @@ one-shot
 ### 概要
 スマートデバイスのBluetooth機能有効状態を有効に設定する。
 
+スマートデバイスでBluetooth機能を有効にする機能がサポートされていない場合はエラーを返す。
+
 ### リクエスト
 <table>
     <tbody>
@@ -195,10 +205,10 @@ one-shot
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -217,6 +227,8 @@ one-shot
 ### 概要
 スマートデバイスのBluetooth機能有効状態を無効に設定する。
 
+スマートデバイスでBluetooth機能有効状態を無効に設定する機能が サポートされていない場合はエラーを返す。
+
 ### リクエスト
 <table>
     <tbody>
@@ -229,10 +241,10 @@ one-shot
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -251,6 +263,8 @@ one-shot
 ### 概要
 スマートデバイスのBluetooth検索可能状態を有効に設定する。
 
+Bluetooth検索可能状態の有効がサポートされていない場合はエラーを返す。
+
 ### リクエスト
 <table>
     <tbody>
@@ -263,10 +277,10 @@ one-shot
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -285,6 +299,8 @@ one-shot
 ### 概要
 スマートデバイスのBluetooth検索可能状態を無効に設定する。
 
+Bluetooth検索可能状態の無効がサポートされていない場合はエラーを返す。
+
 ### リクエスト
 <table>
     <tbody>
@@ -297,10 +313,10 @@ one-shot
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -319,6 +335,8 @@ one-shot
 ### 概要
 スマートデバイスのNFC機能有効状態(ON/OFF)を取得する。
 
+NFC機能有効状態が取得をサポートしていない場合はエラーを返す。
+
 ### リクエスト
 <table>
     <tbody>
@@ -331,11 +349,11 @@ one-shot
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
-        <tr><td colspan="1">NFC機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>NFC機能有効状態。<br>ON : true<br>OFF : false</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">NFC機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>NFC機能有効状態。<br> ON : true<br> OFF : false</td></tr>
     </tbody>
 </table>
 
@@ -355,6 +373,8 @@ one-shot
 ### 概要
 スマートデバイスのNFC機能有効状態を有効に設定する。
 
+NFC有効状態の有効設定をサポートしていない場合はエラーを返す。
+
 ### リクエスト
 <table>
     <tbody>
@@ -367,10 +387,10 @@ one-shot
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -389,6 +409,8 @@ one-shot
 ### 概要
 スマートデバイスのNFC機能有効状態を無効に設定する。
 
+NFC有効状態の無効をサポートしていない場合はエラーを返す。
+
 ### リクエスト
 <table>
     <tbody>
@@ -401,10 +423,10 @@ one-shot
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -437,12 +459,12 @@ BLE機能有効状態がONからOFFまたはOFFからONに変化したときに�
 <table>
     <tbody>
         <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
         <tr><td colspan="2">接続情報</td><td>connectStatus</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">BLE機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>BLE機能有効状態<br>ON: true<br>OFF: false</td></tr>
+        <tr><td></td><td colspan="1">BLE機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>BLE機能有効状態<br> ON: true<br> OFF: false</td></tr>
     </tbody>
 </table>
 
@@ -479,10 +501,10 @@ BLE機能有効状態がONからOFFまたはOFFからONに変化したときに�
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -502,7 +524,7 @@ BLE機能有効状態がONからOFFまたはOFFからONに変化したときに�
         <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
         <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
         <tr><td colspan="2">接続情報</td><td>connectStatus</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">BLE機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>BLE機能有効状態<br>ON: true<br>OFF: false</td></tr>
+        <tr><td></td><td colspan="1">BLE機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>BLE機能有効状態<br> ON: true<br> OFF: false</td></tr>
     </tbody>
 </table>
 
@@ -538,10 +560,10 @@ BLE機能有効状態がONからOFFまたはOFFからONに変化したときに�
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -558,7 +580,7 @@ BLE機能有効状態がONからOFFまたはOFFからONに変化したときに�
 one-shot
 
 ### 概要
-スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを取得する。
+スマートデバイスのBluetooth機能有効状態(ON/OFF)の変化を通知するイベントを取得する。
 
 Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したときに通知される。
 
@@ -574,12 +596,12 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
 <table>
     <tbody>
         <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
         <tr><td colspan="2">接続情報</td><td>connectStatus</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">Bluetooth機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>Bluetooth機能有効状態<br>ON: true<br>OFF: false</td></tr>
+        <tr><td></td><td colspan="1">Bluetooth機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>Bluetooth機能有効状態<br> ON: true<br> OFF: false</td></tr>
     </tbody>
 </table>
 
@@ -599,7 +621,7 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
 event
 
 ### 概要
-スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを開始する。
+スマートデバイスのBluetooth機能有効状態(ON/OFF)の変化を通知するイベントを開始する。
 
 Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したときに通知される。
 
@@ -616,10 +638,10 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -639,7 +661,7 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
         <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
         <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
         <tr><td colspan="2">接続情報</td><td>connectStatus</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">Bluetooth機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>Bluetooth機能有効状態<br>ON: true<br>OFF: false</td></tr>
+        <tr><td></td><td colspan="1">Bluetooth機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>Bluetooth機能有効状態<br> ON: true<br> OFF: false</td></tr>
     </tbody>
 </table>
 
@@ -659,7 +681,7 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
 event
 
 ### 概要
-スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを停止する。
+スマートデバイスのBluetooth機能有効状態(ON/OFF)の変化を通知するイベントを停止する。
 
 Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したときに通知される。
 
@@ -675,10 +697,10 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -711,12 +733,12 @@ NFC機能有効状態がONからOFFまたはOFFからONに変化したときに�
 <table>
     <tbody>
         <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
         <tr><td colspan="2">接続情報</td><td>connectStatus</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">NFC機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>NFC機能有効状態<br>ON: true<br>OFF: false</td></tr>
+        <tr><td></td><td colspan="1">NFC機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>NFC機能有効状態<br> ON: true<br> OFF: false</td></tr>
     </tbody>
 </table>
 
@@ -753,10 +775,10 @@ NFC機能有効状態がONからOFFまたはOFFからONに変化したときに�
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -776,7 +798,7 @@ NFC機能有効状態がONからOFFまたはOFFからONに変化したときに�
         <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
         <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
         <tr><td colspan="2">接続情報</td><td>connectStatus</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">NFC機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>NFC機能有効状態<br>ON: true<br>OFF: false</td></tr>
+        <tr><td></td><td colspan="1">NFC機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>NFC機能有効状態<br> ON: true<br> OFF: false</td></tr>
     </tbody>
 </table>
 
@@ -812,10 +834,10 @@ NFC機能有効状態がONからOFFまたはOFFからONに変化したときに�
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -848,12 +870,12 @@ WIFI機能有効状態がONからOFFまたはOFFからONに変化したときに
 <table>
     <tbody>
         <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
         <tr><td colspan="2">接続情報</td><td>connectStatus</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">WIFI機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>WIFI機能有効状態<br>ON: true<br>OFF: false</td></tr>
+        <tr><td></td><td colspan="1">WIFI機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>WIFI機能有効状態<br> ON: true<br> OFF: false</td></tr>
     </tbody>
 </table>
 
@@ -890,10 +912,10 @@ WIFI機能有効状態がONからOFFまたはOFFからONに変化したときに
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -913,7 +935,7 @@ WIFI機能有効状態がONからOFFまたはOFFからONに変化したときに
         <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
         <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
         <tr><td colspan="2">接続情報</td><td>connectStatus</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">WIFI機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>WIFI機能有効状態<br>ON: true<br>OFF: false</td></tr>
+        <tr><td></td><td colspan="1">WIFI機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>WIFI機能有効状態<br> ON: true<br> OFF: false</td></tr>
     </tbody>
 </table>
 
@@ -949,10 +971,10 @@ WIFI機能有効状態がONからOFFまたはOFFからONに変化したときに
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -971,6 +993,8 @@ one-shot
 ### 概要
 スマートデバイスのWIFI機能有効状態(ON/OFF)を取得する。
 
+スマートデバイスのWIFI機能有効状態が取得できない場合はエラーを返す。
+
 ### リクエスト
 <table>
     <tbody>
@@ -983,11 +1007,11 @@ one-shot
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
-        <tr><td colspan="1">WIFI機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>WIFI機能有効状態。<br>ON : true<br>OFF : false</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">WIFI機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>WIFI機能有効状態。<br> ON : true<br> OFF : false</td></tr>
     </tbody>
 </table>
 
@@ -1007,6 +1031,8 @@ one-shot
 ### 概要
 スマートデバイスのWIFI機能有効状態を有効に設定する。
 
+スマートデバイスのWIFI機能有効状態が変更できない場合はエラーを返す。
+
 ### リクエスト
 <table>
     <tbody>
@@ -1019,10 +1045,10 @@ one-shot
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -1041,6 +1067,8 @@ one-shot
 ### 概要
 スマートデバイスのWIFI機能有効状態を無効に設定する。
 
+スマートデバイスのWIFI機能無効状態が変更できない場合はエラーを返す。
+
 ### リクエスト
 <table>
     <tbody>
@@ -1053,10 +1081,10 @@ one-shot
 <table>
     <tbody>
         <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br> 0以外: 異常応答</td></tr>
         <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
         <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。 アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
