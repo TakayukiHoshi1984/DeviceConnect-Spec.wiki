@@ -17,8 +17,8 @@
         <tr><td><a href="#get-gotapiairconditionerpowersaving">GET /gotapi/airConditioner/powerSaving</a></td><td>スマートデバイスの節電動作設定を取得する。</td></tr>
         <tr><td><a href="#put-gotapiairconditionerpowersaving">PUT /gotapi/airConditioner/powerSaving</a></td><td>スマートデバイスの節電動作設定を設定する。</td></tr>
         <tr><td><a href="#get-gotapiairconditionerroomtemperature">GET /gotapi/airConditioner/roomTemperature</a></td><td>スマートデバイスの室温計測値を取得する。</td></tr>
-        <tr><td><a href="#get-gotapiairconditionertemperature">GET /gotapi/airConditioner/temperature</a></td><td>スマートデバイスの温度設定値を取得する。</td></tr>
-        <tr><td><a href="#put-gotapiairconditionertemperature">PUT /gotapi/airConditioner/temperature</a></td><td>スマートデバイスの温度設定値を設定する。</td></tr>
+        <tr><td><a href="#get-gotapiairconditionertargettemperature">GET /gotapi/airConditioner/targetTemperature</a></td><td>スマートデバイスの温度設定値を取得する。</td></tr>
+        <tr><td><a href="#put-gotapiairconditionertargettemperature">PUT /gotapi/airConditioner/targetTemperature</a></td><td>スマートデバイスの温度設定値を設定する。</td></tr>
     </tbody>
 </table>
 
@@ -488,7 +488,7 @@ one-shot
   "roomtemperature" : "25"
 }</pre>
 
-## <a id="get-gotapiairconditionertemperature">GET /gotapi/airConditioner/temperature</a>
+## <a id="get-gotapiairconditionertargettemperature">GET /gotapi/airConditioner/targetTemperature</a>
 
 ### 種別
 one-shot
@@ -526,7 +526,7 @@ one-shot
   "temperature" : "20"
 }</pre>
 
-## <a id="put-gotapiairconditionertemperature">PUT /gotapi/airConditioner/temperature</a>
+## <a id="put-gotapiairconditionertargettemperature">PUT /gotapi/airConditioner/targetTemperature</a>
 
 ### 種別
 one-shot
