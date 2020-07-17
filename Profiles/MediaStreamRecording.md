@@ -271,7 +271,7 @@ event
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "mediastreamrecording",
   "attribute" : "onphoto",
   "photo" : {
@@ -420,7 +420,7 @@ event
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "mediastreamrecording",
   "attribute" : "onrecordingchange",
   "media" : {

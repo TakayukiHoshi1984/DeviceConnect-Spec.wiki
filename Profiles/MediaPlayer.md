@@ -390,7 +390,7 @@ one-shot
 
 ### レスポンスサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "mediaplayer",
   "attribute" : "onstatuschange",
   "mediaPlayer" : {
@@ -458,7 +458,7 @@ event
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "mediaplayer",
   "attribute" : "onstatuschange",
   "mediaPlayer" : {

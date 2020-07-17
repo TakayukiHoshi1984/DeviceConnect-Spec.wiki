@@ -3444,7 +3444,7 @@ event
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "gpio",
   "attribute" : "onchange",
   "pins" : {

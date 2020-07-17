@@ -193,7 +193,7 @@ event
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "notification",
   "attribute" : "onclick",
   "notificationId" : 123456
@@ -324,7 +324,7 @@ event
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "notification",
   "attribute" : "onclose",
   "notificationId" : 123456
@@ -455,7 +455,7 @@ event
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "notification",
   "attribute" : "onerror",
   "notificationId" : 123456
@@ -586,7 +586,7 @@ event
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "notification",
   "attribute" : "onshow",
   "notificationId" : 123456

@@ -137,7 +137,7 @@ event
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "touch",
   "attribute" : "ondoubletap",
   "touch" : {
@@ -296,7 +296,7 @@ event
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "touch",
   "attribute" : "ontouch",
   "touch" : {
@@ -455,7 +455,7 @@ event
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "touch",
   "attribute" : "ontouchcancel",
   "touch" : {
@@ -614,7 +614,7 @@ event
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "touch",
   "attribute" : "ondoubletap",
   "touch" : {
@@ -773,7 +773,7 @@ event
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "touch",
   "attribute" : "ontouchend",
   "touch" : {
@@ -932,7 +932,7 @@ event
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "touch",
   "attribute" : "ontouchmove",
   "touch" : {
@@ -1091,7 +1091,7 @@ event
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "touch",
   "attribute" : "ontouchstart",
   "touch" : {

@@ -150,7 +150,7 @@ event
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "humandetection",
   "attribute" : "onbodydetection",
   "bodyDetects" : [ {
@@ -303,7 +303,7 @@ event
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "humandetection",
   "attribute" : "ondetection",
   "humanDetect" : {
@@ -582,7 +582,7 @@ event
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "humandetection",
   "attribute" : "onfacedetection",
   "faceDetects" : [ {
@@ -759,7 +759,7 @@ event
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "humandetection",
   "attribute" : "onhanddetection",
   "handDetects" : [ {

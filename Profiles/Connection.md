@@ -530,7 +530,7 @@ BLE機能有効状態がONからOFFまたはOFFからONに変化したときに�
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "connect",
   "attribute" : "onblechange",
   "connectStatus" : {
@@ -667,7 +667,7 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "connect",
   "attribute" : "onbluetoothchange",
   "connectStatus" : {
@@ -804,7 +804,7 @@ NFC機能有効状態がONからOFFまたはOFFからONに変化したときに�
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "connect",
   "attribute" : "onnfcchange",
   "connectStatus" : {
@@ -941,7 +941,7 @@ WIFI機能有効状態がONからOFFまたはOFFからONに変化したときに
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "connect",
   "attribute" : "onwifichange",
   "connectStatus" : {

@@ -150,7 +150,7 @@ Spheroの衝突イベントの受信を開始する。
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "sphero",
   "interface" : "collision",
   "attribute" : "oncollision",
@@ -312,7 +312,7 @@ Spheroの位置と速度を通知するイベントの受信を開始する。
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "sphero",
   "interface" : "locator",
   "attribute" : "onlocator",
@@ -465,7 +465,7 @@ Spheroの四元数を通知するイベントの受信を開始する。
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "sphero",
   "interface" : "quaternion",
   "attribute" : "onquaternion",

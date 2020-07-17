@@ -124,15 +124,15 @@ one-shot
       "timeStampString" : "2015-05-17T10:02:20+09:00"
     },
     "device" : {
-      "productName" : "DUMMY DEVICE",
-      "manufacturerName" : "DUMMY MANUFACTURE NAME",
-      "modelNumber" : "DUMMY MODEL NUMBER",
-      "firmwareRevision" : "DUMMY FIRMWARE REVISION",
-      "serialNumber" : "DUMMY SERIAL NUMBER",
-      "softwareRevision" : "DUMMY SOFTWARE REVISION",
-      "hardwareRevision" : "DUMMY HARDWARE REVISION",
-      "partNumber" : "DUMMY PART NUMBER",
-      "protocolRevision" : "DUMMY PROTOCOL REVISION",
+      "productName" : "EXAMPLE DEVICE",
+      "manufacturerName" : "EXAMPLE MANUFACTURE NAME",
+      "modelNumber" : "EXAMPLE MODEL NUMBER",
+      "firmwareRevision" : "EXAMPLE FIRMWARE REVISION",
+      "serialNumber" : "EXAMPLE SERIAL NUMBER",
+      "softwareRevision" : "EXAMPLE SOFTWARE REVISION",
+      "hardwareRevision" : "EXAMPLE HARDWARE REVISION",
+      "partNumber" : "EXAMPLE PART NUMBER",
+      "protocolRevision" : "EXAMPLE PROTOCOL REVISION",
       "systemId" : "0x0",
       "batteryLevel" : -1
     }
@@ -229,7 +229,7 @@ event
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "health",
   "attribute" : "heart",
   "heart" : {
@@ -264,15 +264,15 @@ event
       "timeStampString" : "2015-05-17T10:02:20+09:00"
     },
     "device" : {
-      "productName" : "DUMMY DEVICE",
-      "manufacturerName" : "DUMMY MANUFACTURE NAME",
-      "modelNumber" : "DUMMY MODEL NUMBER",
-      "firmwareRevision" : "DUMMY FIRMWARE REVISION",
-      "serialNumber" : "DUMMY SERIAL NUMBER",
-      "softwareRevision" : "DUMMY SOFTWARE REVISION",
-      "hardwareRevision" : "DUMMY HARDWARE REVISION",
-      "partNumber" : "DUMMY PART NUMBER",
-      "protocolRevision" : "DUMMY PROTOCOL REVISION",
+      "productName" : "EXAMPLE DEVICE",
+      "manufacturerName" : "EXAMPLE MANUFACTURE NAME",
+      "modelNumber" : "EXAMPLE MODEL NUMBER",
+      "firmwareRevision" : "EXAMPLE FIRMWARE REVISION",
+      "serialNumber" : "EXAMPLE SERIAL NUMBER",
+      "softwareRevision" : "EXAMPLE SOFTWARE REVISION",
+      "hardwareRevision" : "EXAMPLE HARDWARE REVISION",
+      "partNumber" : "EXAMPLE PART NUMBER",
+      "protocolRevision" : "EXAMPLE PROTOCOL REVISION",
       "systemId" : "0x0",
       "batteryLevel" : -1
     }
@@ -403,7 +403,7 @@ event
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "health",
   "attribute" : "heartrate",
   "heartRate" : 80
@@ -551,15 +551,15 @@ one-shot
       "timeStampString" : "2015-05-17T10:02:20+09:00"
     },
     "device" : {
-      "productName" : "DUMMY DEVICE",
-      "manufacturerName" : "DUMMY MANUFACTURE NAME",
-      "modelNumber" : "DUMMY MODEL NUMBER",
-      "firmwareRevision" : "DUMMY FIRMWARE REVISION",
-      "serialNumber" : "DUMMY SERIAL NUMBER",
-      "softwareRevision" : "DUMMY SOFTWARE REVISION",
-      "hardwareRevision" : "DUMMY HARDWARE REVISION",
-      "partNumber" : "DUMMY PART NUMBER",
-      "protocolRevision" : "DUMMY PROTOCOL REVISION",
+      "productName" : "EXAMPLE DEVICE",
+      "manufacturerName" : "EXAMPLE MANUFACTURE NAME",
+      "modelNumber" : "EXAMPLE MODEL NUMBER",
+      "firmwareRevision" : "EXAMPLE FIRMWARE REVISION",
+      "serialNumber" : "EXAMPLE SERIAL NUMBER",
+      "softwareRevision" : "EXAMPLE SOFTWARE REVISION",
+      "hardwareRevision" : "EXAMPLE HARDWARE REVISION",
+      "partNumber" : "EXAMPLE PART NUMBER",
+      "protocolRevision" : "EXAMPLE PROTOCOL REVISION",
       "systemId" : "0x0",
       "batteryLevel" : -1
     }
@@ -656,7 +656,7 @@ event
 
 ### イベントサンプル
 <pre>{
-  "serviceId" : "Host.dummyId.localhost.deviceconnect.org",
+  "serviceId" : "Host.exampleId.localhost.deviceconnect.org",
   "profile" : "health",
   "attribute" : "heart",
   "heart" : {
@@ -691,15 +691,15 @@ event
       "timeStampString" : "2015-05-17T10:02:20+09:00"
     },
     "device" : {
-      "productName" : "DUMMY DEVICE",
-      "manufacturerName" : "DUMMY MANUFACTURE NAME",
-      "modelNumber" : "DUMMY MODEL NUMBER",
-      "firmwareRevision" : "DUMMY FIRMWARE REVISION",
-      "serialNumber" : "DUMMY SERIAL NUMBER",
-      "softwareRevision" : "DUMMY SOFTWARE REVISION",
-      "hardwareRevision" : "DUMMY HARDWARE REVISION",
-      "partNumber" : "DUMMY PART NUMBER",
-      "protocolRevision" : "DUMMY PROTOCOL REVISION",
+      "productName" : "EXAMPLE DEVICE",
+      "manufacturerName" : "EXAMPLE MANUFACTURE NAME",
+      "modelNumber" : "EXAMPLE MODEL NUMBER",
+      "firmwareRevision" : "EXAMPLE FIRMWARE REVISION",
+      "serialNumber" : "EXAMPLE SERIAL NUMBER",
+      "softwareRevision" : "EXAMPLE SOFTWARE REVISION",
+      "hardwareRevision" : "EXAMPLE HARDWARE REVISION",
+      "partNumber" : "EXAMPLE PART NUMBER",
+      "protocolRevision" : "EXAMPLE PROTOCOL REVISION",
       "systemId" : "0x0",
       "batteryLevel" : -1
     }
